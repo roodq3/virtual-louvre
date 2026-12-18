@@ -107,7 +107,7 @@ def check(photos=None):
     photoset = table('plates')
     assert len(photoset) == 442
     assert {(r['ARK'], r['来源']) for r in photoset} == sources.keys()
-    base = HERE.parent / 'src'
+    base = HERE.parent / 'src/rooms/nile'
     archive = json.loads((base / 'nileArchive.json').read_text())
     art = json.loads((base / 'nileArt.json').read_text())
     views = json.loads((base / 'nileViews.json').read_text())

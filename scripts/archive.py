@@ -12,7 +12,7 @@ from functools import lru_cache
 
 DIGEST = '0390fcc3f456bbd4bc9b8eeacd01dc4a4eb7a96f86a7c6e12a15c13b1c44b5f2'
 ROOT = Path(__file__).resolve().parents[1]
-src = ROOT / 'src'
+src = ROOT / 'src/catalog'
 base = 'https://collections.louvre.fr/'
 js = """import {zones} from './src/core/palace.js'
 console.log(JSON.stringify(zones.map(({key,id,n,wing,title,level})=>({key,id,n,wing,title,level}))))"""

@@ -44,7 +44,7 @@ def coverage():
     available = named | cabinet | set(singles)
     grouped = defaultdict(Counter)
     total, seen = Counter(), set()
-    with ZipFile('Louvre-inventory.zip') as bundle, bundle.open('reports/Louvre-inventory.csv') as raw:
+    with ZipFile('Louvre-inventory.zip') as bundle, bundle.open('Louvre-inventory.csv') as raw:
         for row in csv.DictReader(TextIOWrapper(raw, encoding='utf-8-sig', newline='')):
             key, group = row['ARK'], row['位置类别']
             if key in seen:

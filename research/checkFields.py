@@ -81,7 +81,7 @@ def verify_installation(room, module, selected, extra_count, photos):
     extra = json.loads((component_path(f'{module}Archive.json')).read_text())
     views = json.loads((component_path(f'{module}Views.json')).read_text())
     plates = read(f'{room}-plates.csv')
-    register = read(f'../Louvre-{room}.csv')
+    register = read(f'../reports/Louvre-{room}.csv')
     assert len(art)==selected and len(extra)==extra_count and set(art).isdisjoint(extra)
     assert set(art)|set(extra)==set(readings)=={r['ARK'] for r in register}
     assert len(plates)==sum(int(r['离线图片数']) for r in register)==photos

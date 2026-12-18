@@ -18,7 +18,7 @@ def sources():
         yield Path(f)
     for pattern in ('reports/Louvre-*.csv', 'Louvre-*.jpg'):
         yield from sorted(Path('.').glob(pattern))
-    for folder in ('src', 'scripts', 'tests', 'public', 'research', 'resources', 'docs', 'github-public'):
+    for folder in ('src', 'scripts', 'tests', 'public', 'research', 'resources', 'docs'):
         for f in sorted(Path(folder).rglob('*')):
             if not f.is_file() or '__pycache__' in f.parts:
                 continue

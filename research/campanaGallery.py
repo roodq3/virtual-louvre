@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 from campanaDirectory import directory
+from component_path import component_path
 
 
 def rows(file):
@@ -14,7 +15,7 @@ def rows(file):
 
 
 def data(file):
-    return json.loads(Path('src', file + '.json').read_bytes())
+    return json.loads(component_path(file + '.json').read_bytes())
 
 
 def check(folder, file, sha):

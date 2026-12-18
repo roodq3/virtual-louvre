@@ -17,7 +17,7 @@ from tempfile import TemporaryDirectory
 ROOT = Path(__file__).resolve().parents[1]
 INVENTORY = 'Louvre-inventory.zip'
 RECIPE = 'inventory-restore.json'
-SHEET = 'reports/Louvre-inventory.csv'
+SHEET = 'Louvre-inventory.csv'
 
 def cell(value):
     text = ' '.join(str(value or '').split())

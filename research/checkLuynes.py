@@ -22,7 +22,7 @@ def check():
     tea, luynes = data('teaArt'), data('luynesArt')
     works = {w['ark']: w for w in tea + luynes}
     assert len(works) == 28 and len(tea) == 26
-    registered = {row['档案'].split('/')[-1]: row for row in rows('../Louvre-art.csv')}
+    registered = {row['档案'].split('/')[-1]: row for row in rows('../reports/Louvre-art.csv')}
     texts = {r['ARK']: r for n in (620, 621) for r in rows(str(n) + '-readings.csv')}
     plates = rows('621-plates.csv') + rows('620-tea-plates.csv')
     views = data('luynesViews')

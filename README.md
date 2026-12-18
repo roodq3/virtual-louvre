@@ -16,7 +16,7 @@ npm run dev
 ## 修改项目
 
 - [展厅代码索引](src/rooms/README.md)按展厅或相邻展区归集布局、展品、材质和照片。场馆通用功能分别放在 [core](src/core/)、[catalog](src/catalog/) 和 [ui](src/ui/)。
-- [维护指南](CONTRIBUTING.md)介绍如何新增展厅、替换图片和核查资源。运行 `npm run test:public` 可验证公开版。完整开发测试需要恢复离线媒体。
+- [维护指南](CONTRIBUTING.md)介绍如何新增展厅、替换图片和核查资源。运行 `npm run test:public` 可验证公开版。用 `python3 tests/test_repository_paths.py` 核对跨目录引用和清单。完整开发测试需要恢复离线媒体。
 - [使用手册与更新记录](docs/TOUR.md) · [展厅与藏品登记表](reports/) · [来源和复原依据](SOURCES.md) · [研究资料](research/)
 
 ## 数据与图片
