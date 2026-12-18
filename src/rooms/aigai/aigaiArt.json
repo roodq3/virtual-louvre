@@ -1,0 +1,509 @@
+[
+  {
+    "id": 1695,
+    "n": "341",
+    "ark": "cl010279019",
+    "inv": "Ma 709",
+    "width": 0.94,
+    "height": 0.33,
+    "depth": 0.54,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 350–325 年", "350–325 BC"],
+    "title": ["埃盖王宫的多立克柱头", "Doric capital from the palace at Aigai"],
+    "description": [
+      "宽阔的方形顶板下，一道弧线逐渐收向柱颈。柱头来自埃盖王宫的围柱廊，现存部分约为原件的一半，颈部的细线脚依然清晰。",
+      "A broad square slab rests on a curve that narrows towards the neck. About half of this capital from the palace peristyle at Aigai survives, including the fine mouldings just above the shaft."
+    ],
+    "medium": ["石灰岩", "Limestone"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000279019/0000827415_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1500, 794],
+    "measuredCm": [
+      {
+        "height": 33.0,
+        "width": 94.0,
+        "thickness": 54.0
+      }
+    ]
+  },
+  {
+    "id": 1696,
+    "n": "341",
+    "ark": "cl010250665",
+    "inv": "Ma 708.1",
+    "width": 1.16,
+    "height": 0.56,
+    "depth": 0.715,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 350–325 年", "350–325 BC"],
+    "title": ["王宫门厅的爱奥尼亚柱头", "Ionic capital from the palace vestibule"],
+    "description": [
+      "两侧的涡卷围绕圆心逐层收紧。柱头中间平直的石面向下延伸，显出它与门厅方柱相接的方式。这是埃盖王宫大柱式的一部分。",
+      "The two volutes spiral tightly around their eyes. Between them a flat central face descends to meet the pier. The block belonged to the large Ionic order of the palace vestibule at Aigai."
+    ],
+    "medium": ["石灰岩", "Limestone"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000250665/0000827349_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1500, 964],
+    "measuredCm": [
+      {
+        "height": 56.0,
+        "width": 116.0,
+        "thickness": 71.5
+      }
+    ]
+  },
+  {
+    "id": 1697,
+    "n": "341",
+    "ark": "cl010250667",
+    "inv": "Ma 708.2",
+    "width": 1.22,
+    "height": 0.695,
+    "depth": 0.84,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 350–325 年", "350–325 BC"],
+    "title": ["爱奥尼亚墩柱下段", "Lower drum of an Ionic pier"],
+    "description": [
+      "正面的平整石面夹在两组竖槽之间，底部则由几层弧形线脚环绕。它与上方的柱头都来自埃盖王宫门厅。",
+      "Flutes flank a smooth central panel. Rounded mouldings wrap around the foot of the block. Like the capital above, this lower section comes from the vestibule at Aigai."
+    ],
+    "medium": ["石灰岩", "Limestone"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000250667/0000827352_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1500, 964],
+    "measuredCm": [
+      {
+        "height": 69.5,
+        "width": 122.0,
+        "thickness": 84.0
+      }
+    ]
+  },
+  {
+    "id": 1698,
+    "n": "341",
+    "ark": "cl010267649",
+    "inv": "S 7213",
+    "width": 0.23199999999999998,
+    "height": 0.27,
+    "depth": 0.066,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 315–310 年", "315–310 BC"],
+    "title": ["双棕榈叶纹瓦当", "Antefix with a double palmette"],
+    "description": [
+      "成对的卷须从莨苕叶间长出，末端开花。两层棕榈叶在上方展开，原本沿屋檐重复排列。瓦当下缘中央留有一道浅浅的缺口。",
+      "Paired tendrils emerge from acanthus leaves and end in flowers. Two tiers of palmettes fan out above them, a design repeated along a roof edge. A shallow chip interrupts the centre of the foot."
+    ],
+    "medium": ["陶土", "Terracotta"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000267649/0001031498_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1123, 1500],
+    "measuredCm": [
+      {
+        "height": 27.0,
+        "width": 23.2
+      }
+    ]
+  },
+  {
+    "id": 1699,
+    "n": "341",
+    "ark": "cl010267650",
+    "inv": "S 7214",
+    "width": 0.23,
+    "height": 0.27399999999999997,
+    "depth": 0.066,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 315–310 年", "315–310 BC"],
+    "title": ["卷草与棕榈叶纹瓦当", "Palmette antefix with floral scrolls"],
+    "description": [
+      "瓦当遮住筒瓦朝向屋檐的一端。工匠把卷草和叶脉塑成起伏的棱线，使叶片即使从屋檐下仰望也清晰可辨。两侧下角都有磕损。",
+      "An antefix covered the open end of a roof tile at the eaves. Raised scrolls and ribs made the leaves legible from the ground. Both lower corners of this example are chipped."
+    ],
+    "medium": ["陶土", "Terracotta"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000267650/0000833264_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1125, 1500],
+    "measuredCm": [
+      {
+        "height": 27.4,
+        "width": 23.0
+      }
+    ]
+  },
+  {
+    "id": 1700,
+    "n": "341",
+    "ark": "cl010275532",
+    "inv": "Ma 1417",
+    "width": 0.175,
+    "height": 0.22,
+    "depth": 0.22,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 325–300 年", "325–300 BC"],
+    "title": ["科林斯柱头残件", "Fragment of a Corinthian capital"],
+    "description": [
+      "一层层弧线从薄而平的顶板下方卷出，最外缘在末端向内收拢。这块石灰岩保留了科林斯柱头的涡卷末端和部分顶板。",
+      "Curved ridges sweep out from beneath a thin, flat slab and curl in at the tip. This limestone fragment preserves the end of a volute and part of the abacus of a Corinthian capital."
+    ],
+    "medium": ["石灰岩", "Limestone"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000275532/0000827740_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1500, 1500],
+    "measuredCm": [
+      {
+        "height": 22.0,
+        "width": 17.5,
+        "thickness": 22.0
+      }
+    ]
+  },
+  {
+    "id": 1701,
+    "n": "341",
+    "ark": "cl010275536",
+    "inv": "Ma 1420",
+    "width": 0.17,
+    "height": 0.155,
+    "depth": 0.135,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 350–325 年", "350–325 BC"],
+    "title": ["爱奥尼亚柱头的左涡卷", "Left volute of an Ionic capital"],
+    "description": [
+      "从中央的小圆眼开始，沿螺旋向外看，线条逐渐过渡到柱头上方平缓的弧面。这一小段来自埃盖的小型爱奥尼亚柱式。",
+      "Starting at the small central eye, the spiral opens into the sweeping upper edge of a capital. The fragment belonged to a small Ionic order at Aigai."
+    ],
+    "medium": ["石灰岩", "Limestone"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000275536/0000827746_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1500, 1500],
+    "measuredCm": [
+      {
+        "height": 15.5,
+        "width": 17.0,
+        "thickness": 13.5
+      }
+    ]
+  },
+  {
+    "id": 1702,
+    "n": "341",
+    "ark": "cl010275525",
+    "inv": "Ma 1408",
+    "width": 0.335,
+    "height": 0.365,
+    "depth": 0.38,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 350–325 年", "350–325 BC"],
+    "title": ["带凹槽的附柱残段", "Fragment of a fluted engaged column"],
+    "description": [
+      "半圆形柱身与扁平的壁柱连成一体。残件在断口处露出两者交接的结构，正面的竖槽在顶部的横向线脚下收住。",
+      "A rounded shaft joins a flat pilaster. The break exposes the junction between the two elements. At the front the flutes stop just below a set of horizontal mouldings."
+    ],
+    "medium": ["石灰岩", "Limestone"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000275525/0000827725_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1500, 1198],
+    "measuredCm": [
+      {
+        "height": 36.5,
+        "width": 33.5,
+        "thickness": 38.0
+      }
+    ]
+  },
+  {
+    "id": 1703,
+    "n": "341",
+    "ark": "cl010250183",
+    "inv": "Ma 765",
+    "width": 2.105,
+    "height": 0.97,
+    "depth": 0.29,
+    "lic": "Musée du Louvre",
+    "artist": ["皮德纳", "Pydna"],
+    "date": ["公元前 325–275 年", "325–275 BC"],
+    "title": ["卧犬与石床", "Funerary bed with a reclining dog"],
+    "description": [
+      "工匠用彭特利大理石将石棺雕成卧床的样子。两端的床柱刻有相向的棕榈叶，床下一只狗伏地抬头。它出自皮德纳附近的科里诺斯墓。",
+      "A sculptor carved Pentelic marble to give a sarcophagus the appearance of a bed. Opposing palmettes decorate the posts. A dog lies underneath with its head raised. The piece comes from the tomb at Korinos near Pydna."
+    ],
+    "medium": ["彭特利大理石", "Pentelic marble"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000250183/0000827442_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1500, 863],
+    "measuredCm": [
+      {
+        "height": 97.0,
+        "width": 210.5,
+        "thickness": 29.0
+      }
+    ]
+  },
+  {
+    "id": 1704,
+    "n": "341",
+    "ark": "cl010279018",
+    "inv": "Ma 706",
+    "width": 0.65,
+    "height": 2.35,
+    "depth": 0.16,
+    "lic": "Musée du Louvre",
+    "artist": ["皮德纳", "Pydna"],
+    "date": ["公元前 325–275 年", "325–275 BC"],
+    "title": ["科里诺斯墓内门", "Inner door of the tomb at Korinos"],
+    "description": [
+      "这扇石门高 2.35 米，来自皮德纳的科里诺斯墓。三条横向门带上各刻两排圆钉，石材刻出了木门加装金属件的外观。",
+      "This 2.35-metre inner door comes from the tomb at Korinos near Pydna. Three horizontal straps each bear two rows of studs. Carved stone evokes the metal fittings of a wooden door."
+    ],
+    "medium": ["大理石", "Marble"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000279018/0000827412_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [656, 1500],
+    "measuredCm": [
+      {
+        "height": 235.0,
+        "width": 65.0,
+        "thickness": 16.0
+      }
+    ]
+  },
+  {
+    "id": 1705,
+    "n": "341",
+    "ark": "cl010250662",
+    "inv": "Ma 707.1",
+    "width": 0.815,
+    "height": 2.74,
+    "depth": 0.15,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 325–300 年", "325–300 BC"],
+    "title": ["埃盖墓门·上圆饰门扇", "Outer tomb door with an upper boss"],
+    "description": [
+      "这扇塔索斯大理石门属于埃盖的一座墓葬。中间一排门钉的上方凸起一枚圆饰，与另一扇门上的圆饰高低错开。",
+      "This leaf of a tomb door at Aigai was cut from Thasian marble. Its round boss rises above the central strap. The corresponding boss on the other leaf sits at a different height."
+    ],
+    "medium": ["塔索斯大理石", "Thasian marble"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000250662/0000827413_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [490, 1500],
+    "measuredCm": [
+      {
+        "height": 274.0,
+        "width": 81.5,
+        "thickness": 15.0
+      }
+    ]
+  },
+  {
+    "id": 1706,
+    "n": "341",
+    "ark": "cl010250660",
+    "inv": "Ma 707.2",
+    "width": 0.79,
+    "height": 2.74,
+    "depth": 0.155,
+    "lic": "Musée du Louvre",
+    "artist": ["埃盖", "Aigai"],
+    "date": ["公元前 325–300 年", "325–300 BC"],
+    "title": ["埃盖墓门·下圆饰门扇", "Outer tomb door with a lower boss"],
+    "description": [
+      "圆饰位于中间门带的下方，中央有一个小孔。沿着门扇的一侧还刻有一列竖向圆钉，和三道横带共同勾出门的结构。",
+      "The boss below the middle strap has a small hole at its centre. A vertical row of studs follows one edge of the leaf, crossing the rhythm of the three horizontal straps."
+    ],
+    "medium": ["塔索斯大理石", "Thasian marble"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000250660/0000827414_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [486, 1500],
+    "measuredCm": [
+      {
+        "height": 274.0,
+        "width": 79.0,
+        "thickness": 15.5
+      }
+    ]
+  },
+  {
+    "id": 1707,
+    "n": "341",
+    "ark": "cl010277083",
+    "inv": "MND 1072",
+    "width": 0.83,
+    "height": 1.035,
+    "depth": 0.225,
+    "lic": "Musée du Louvre",
+    "artist": ["塞萨洛尼基", "Thessaloniki"],
+    "date": ["约公元前 270–260 年", "c. 270–260 BC"],
+    "title": ["彩绘石床残件", "Painted funerary bed"],
+    "description": [
+      "这座石床来自塞萨洛尼基的一座墓葬。两块石灰岩叠在一起，立柱上的棕榈叶和床沿的彩带仍可辨认。画面中还有相向的狮鹫和斜倚的酒神女信徒。",
+      "Two superimposed limestone blocks survive from a funerary bed in Thessaloniki. Palmettes on a post and painted bands along the bed remain visible. The decoration includes facing griffins and a reclining maenad."
+    ],
+    "medium": ["彩绘石灰岩", "Painted limestone"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277083/0000633995_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Anne Chauvet",
+    "pixels": [984, 1500],
+    "measuredCm": [
+      {
+        "height": 103.5,
+        "width": 83.0,
+        "thickness": 22.5
+      },
+      {
+        "height": 93.5,
+        "width": 79.0,
+        "thickness": 20.0
+      }
+    ]
+  },
+  {
+    "id": 1708,
+    "n": "341",
+    "ark": "cl010258161",
+    "inv": "MND 1363",
+    "width": 0.1,
+    "height": 0.115,
+    "depth": 0.09,
+    "lic": "Musée du Louvre",
+    "artist": ["希腊化时期", "Hellenistic period"],
+    "date": ["公元前 50 年至公元前 1 年", "50–1 BC"],
+    "title": ["德米特里一世青铜头像", "Bronze head of Demetrios Poliorketes"],
+    "description": [
+      "短卷发间露出两只小角，一条发带环绕头部。这件只有 11.5 厘米高的青铜肖像表现了有“围城者”之称的德米特里一世。双眼的虹膜已经失落。",
+      "Two small horns rise from short curls bound by a diadem. This bronze portrait of Demetrios I, known as the Besieger, measures just 11.5 centimetres in height. The irises of both eyes are lost."
+    ],
+    "medium": ["青铜", "Bronze"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000258161/0000824518_OG.JPG",
+    "credit": "© 2009 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1181, 1500],
+    "measuredCm": [
+      {
+        "height": 11.5,
+        "width": 10.0,
+        "depth": 9.0
+      }
+    ]
+  },
+  {
+    "id": 1709,
+    "n": "341",
+    "ark": "cl010253942",
+    "inv": "Elé 281",
+    "width": 0.35700000000000004,
+    "height": 0.248,
+    "depth": 0.35700000000000004,
+    "lic": "Musée du Louvre",
+    "artist": ["埃莱乌斯", "Elaious"],
+    "date": ["公元前 500–400 年", "500–400 BC"],
+    "title": ["常春藤叶耳青铜大釜", "Bronze lebes with ivy-leaf handles"],
+    "description": [
+      "宽腹向下收圆，器口两侧安有常春藤叶形的双耳。低矮的支足让浑圆的器腹略微离开地面。这件青铜釜出土于埃莱乌斯的第 79 号石棺。",
+      "The broad body curves towards a rounded base. Two ivy-leaf handles flank the mouth and short feet lift the vessel clear of the ground. The bronze lebes was found in sarcophagus 79 at Elaious."
+    ],
+    "medium": ["青铜", "Bronze"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000253942/0000824757_OG.JPG",
+    "credit": "© 2007 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1500, 1211],
+    "diameter": 0.35700000000000004,
+    "measuredCm": [
+      {
+        "height": 24.8,
+        "diameter": 35.7
+      }
+    ]
+  },
+  {
+    "id": 1710,
+    "n": "341",
+    "ark": "cl010279113",
+    "inv": "LP 221",
+    "width": 0.82,
+    "height": 1.32,
+    "depth": 0.145,
+    "lic": "Musée du Louvre",
+    "artist": ["贝罗亚", "Beroia"],
+    "date": ["公元前 100–75 年", "100–75 BC"],
+    "title": ["宴饮图墓碑", "Funerary stele with a banquet"],
+    "description": [
+      "山花下的浅龛里，一人斜卧在榻上，面前的小桌摆着水果和糕点。坐在一旁的女子与站立的人物围绕着他。小桌的腿雕成了动物足。",
+      "In a shallow recess below the pediment a reclining diner faces a table laden with fruit and cakes. A seated woman and several standing figures gather around him. The table rests on legs carved like animal feet."
+    ],
+    "medium": ["大理石", "Marble"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000279113/0000622066_OG.JPG",
+    "credit": "© 1997 Musée du Louvre, Dist. GrandPalaisRmn / Patrick Lebaube",
+    "pixels": [1115, 1500],
+    "measuredCm": [
+      {
+        "height": 132.0,
+        "width": 82.0,
+        "thickness": 14.5
+      }
+    ]
+  },
+  {
+    "id": 1711,
+    "n": "341",
+    "ark": "cl010279119",
+    "inv": "Ma 822",
+    "width": 0.375,
+    "height": 1.035,
+    "depth": 0.07,
+    "lic": "Musée du Louvre",
+    "artist": ["塞萨洛尼基", "Thessaloniki"],
+    "date": ["公元前 3 至 1 世纪", "3rd–1st century BC"],
+    "title": ["火炬赛跑图墓碑", "Stele with a torch race"],
+    "description": [
+      "狭长的石碑上只凿出一小块方形画面。男孩举着燃烧的火炬向前奔跑，身旁的柱子上立着一只水罐。",
+      "A small rectangular panel interrupts the tall, narrow shaft of this stele. A boy runs with a burning torch past a water jar set on a column."
+    ],
+    "medium": ["大理石", "Marble"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000279119/0000622065_OG.JPG",
+    "credit": "© 1996 Musée du Louvre, Dist. GrandPalaisRmn / Patrick Lebaube",
+    "pixels": [815, 1500],
+    "measuredCm": [
+      {
+        "height": 103.5,
+        "width": 37.5,
+        "thickness": 7.0
+      }
+    ]
+  },
+  {
+    "id": 1712,
+    "n": "341",
+    "ark": "cl010279133",
+    "inv": "Ma 836",
+    "width": 0.39,
+    "height": 0.41,
+    "depth": 0.06,
+    "lic": "Musée du Louvre",
+    "artist": ["佩林纳", "Pelinna"],
+    "date": ["公元前 400–300 年", "400–300 BC"],
+    "title": ["跃马骑士墓碑残片", "Horseman on a rearing horse"],
+    "description": [
+      "骑士戴着伊利里亚式头盔，身披铠甲。马的前腿高高跃起，骑士的披风向后飘扬。石碑下半部已经折失。",
+      "A horseman wears an Illyrian helmet and a cuirass. The horse lifts both forelegs as the rider’s cloak streams behind him. The lower part of the stele has broken away."
+    ],
+    "medium": ["大理石", "Marble"],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000279133/0000827475_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [1374, 1500],
+    "measuredCm": [
+      {
+        "height": 41.0,
+        "width": 39.0,
+        "thickness": 6.0
+      }
+    ]
+  }
+]

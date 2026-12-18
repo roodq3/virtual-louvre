@@ -1,0 +1,924 @@
+{
+  "changed": {
+    "cl010010189": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Vitrine 13",
+      "date": "2026-08-11",
+      "inv": "E 3026",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Hauteur",
+            "value": "67,5",
+            "displayDimension": "67,5 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Largeur",
+            "value": "25,5",
+            "displayDimension": "25,5 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 3,
+            "note": ""
+          },
+          {
+            "type": "Profondeur",
+            "value": "38,5",
+            "displayDimension": "38,5 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 6,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : Niouserrê Ini (?) (attribution d'après style) (-2490 - -2478)",
+        "namesAndTitles": "Sekhemka (directeur des scribes des champs) ; Iti (épouse, familière du roi) ; Kaouhem (fils, inspecteur du domaine des supérieurs de la reversion des offrandes)"
+      },
+      "inventory": [
+        "E 3026",
+        "N 116",
+        "IM 2905",
+        "A 102"
+      ]
+    },
+    "cl010010834": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Hors vitrine",
+      "date": "2026-08-11",
+      "inv": "N 150",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Hauteur",
+            "value": "150",
+            "displayDimension": "150 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Largeur",
+            "value": "685",
+            "displayDimension": "685 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 3,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : IVe dynastie (attribution d'après style) (-2675 - -2545)",
+        "namesAndTitles": "Méry (directeur de la maison de l'argent, prêtre-hem-nétjer de Rénenoutet)"
+      },
+      "inventory": [
+        "N 150",
+        "N 153 B",
+        "IM 191 bis",
+        "E 3031 ou E 3032 ou E 3033",
+        "B 49 B"
+      ]
+    },
+    "cl010010877": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Galerie d'étude, Vitrine ge 2",
+      "date": "2026-03-24",
+      "inv": "E 14365",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Diamètre",
+            "value": "41,4",
+            "displayDimension": "41,4 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Diamètre",
+            "value": "13,1",
+            "displayDimension": "13,1 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 2,
+            "note": ""
+          },
+          {
+            "type": "Hauteur",
+            "value": "11",
+            "displayDimension": "11 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 3,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : Ancien Empire (attribution d'après style) (-2750 - -2250)",
+        "namesAndTitles": ""
+      },
+      "inventory": [
+        "E 14365",
+        "AF 12147"
+      ]
+    },
+    "cl010011200": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Hors vitrine",
+      "date": "2026-08-11",
+      "inv": "E 3031 + E 3032 + E 3033",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Hauteur",
+            "value": "209",
+            "displayDimension": "209 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Largeur",
+            "value": "162",
+            "displayDimension": "162 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 3,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : IVe dynastie (attribution d'après style) (-2675 - -2545)",
+        "namesAndTitles": "Méry (directeur des scribes des archives et des documents du roi, ami, familier du roi, prêtre-hem-nétjer de Rénenoutet, intendant de l'arsenal, directeur des appartements des ornements du roi, ?, directeur de la maison de l'argent, chef-medjeh de Méhyt, prêtre-hem-nétjer des deux Horus qui sont entre les deux montagnes, chef-medjeh des scribes du roi) ; Neferen (serviteur de ka) ; Khenouka (scribe) ; Méry (fils, ?) ; Ânkhnyouadjet (épouse, ?)"
+      },
+      "inventory": [
+        "E 3031 + E 3032 + E 3033",
+        "E 3031",
+        "E 3032",
+        "E 3033",
+        "N 150",
+        "N 153",
+        "IM 191",
+        "B 49"
+      ]
+    },
+    "cl010017334": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Galerie d'étude, Vitrine ge 1",
+      "date": "2026-03-24",
+      "inv": "E 14962 ?",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Hauteur",
+            "value": "5,7",
+            "displayDimension": "5,7 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Diamètre",
+            "value": "4",
+            "displayDimension": "4 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 2,
+            "note": ""
+          },
+          {
+            "type": "Diamètre",
+            "value": "2,8",
+            "displayDimension": "2,8 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 3,
+            "note": ""
+          },
+          {
+            "type": "Diamètre",
+            "value": "6",
+            "displayDimension": "6 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 4,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : Ancien Empire (contexte de fouilles) (-2750 - -2250)",
+        "namesAndTitles": ""
+      },
+      "inventory": [
+        "E 14962 ?",
+        "T. 280"
+      ]
+    },
+    "cl010017776": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Galerie d'étude, Vitrine ge 1",
+      "date": "2026-03-24",
+      "inv": "E 14973",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Hauteur",
+            "value": "2,3",
+            "displayDimension": "2,3 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Diamètre",
+            "value": "4,8",
+            "displayDimension": "4,8 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 4,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : IVe dynastie ; Ancien Empire (contexte de fouilles) (-2750 - -2250)",
+        "namesAndTitles": ""
+      },
+      "inventory": [
+        "E 14973",
+        "T. 290"
+      ]
+    },
+    "cl010017778": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Galerie d'étude, Vitrine ge 1",
+      "date": "2026-03-24",
+      "inv": "E 14972",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Hauteur",
+            "value": "2,5",
+            "displayDimension": "2,5 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Diamètre",
+            "value": "5,5",
+            "displayDimension": "5,5 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 4,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : IVe dynastie ; Ancien Empire (contexte de fouilles) (-2750 - -2250)",
+        "namesAndTitles": ""
+      },
+      "inventory": [
+        "E 14972",
+        "T. 289"
+      ]
+    },
+    "cl010018497": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Galerie d'étude, Vitrine ge 1",
+      "date": "2026-03-24",
+      "inv": "E 14969",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Diamètre",
+            "value": "8,1",
+            "displayDimension": "8,1 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Hauteur",
+            "value": "11,6",
+            "displayDimension": "11,6 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : Ancien Empire (contexte de fouilles) (-2750 - -2250)",
+        "namesAndTitles": ""
+      },
+      "inventory": [
+        "E 14969",
+        "T. 286"
+      ]
+    },
+    "cl010018498": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Galerie d'étude, Vitrine ge 1",
+      "date": "2026-03-24",
+      "inv": "E 14968 ?",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Hauteur",
+            "value": "8,9",
+            "displayDimension": "8,9 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Diamètre",
+            "value": "12,2",
+            "displayDimension": "12,2 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 4,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : Ancien Empire (contexte de fouilles) (-2750 - -2250)",
+        "namesAndTitles": ""
+      },
+      "inventory": [
+        "E 14968 ?",
+        "T. 285"
+      ]
+    },
+    "cl010022852": {
+      "location": "Sully, [AE] Salle 635 - L'Ancien Empire, Galerie d'étude, Vitrine ge 1",
+      "date": "2026-08-11",
+      "inv": "LP 1644 ?",
+      "notice": {
+        "dimension": [
+          {
+            "type": "Hauteur",
+            "value": "122",
+            "displayDimension": "122 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 1,
+            "note": ""
+          },
+          {
+            "type": "Largeur",
+            "value": "68",
+            "displayDimension": "68 cm",
+            "unit": "cm",
+            "anteriorPrecision": "",
+            "posteriorPrecision": "",
+            "tri": 3,
+            "note": ""
+          }
+        ],
+        "displayDateCreated": "Date de création/fabrication : VIe dynastie (?) ; Première Période intermédiaire (?) (attribution d'après style) (-2413 - -2045)",
+        "namesAndTitles": "Sebekhetep (directeur de la Haute-Égypte, administrateur de domaine, ami unique, serviteur personnel du roi, directeur du double grenier) ; Osiris ; Ptah-Sokar ; Anubis ; Khenty-Imentyou"
+      },
+      "inventory": [
+        "LP 1644 ?",
+        "N 182",
+        "C 28",
+        "Mimaut n°427 ?"
+      ]
+    }
+  },
+  "more": {
+    "cl010002270": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000002270/0001376373_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010002355": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000002355/0001375945_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000002355/0001375969_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000002355/0001376036_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010003830": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000003830/0001375947_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000003830/0001376040_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010003836": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000003836/0001375949_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000003836/0001376041_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010003837": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000003837/0001375950_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000003837/0001375980_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004063": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004063/0001375952_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004063/0001375971_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004063/0001376044_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004254": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004254/0001376380_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004255": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004255/0001376381_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004256": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004256/0001376382_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004257": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004257/0001376383_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004258": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004258/0001376384_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004261": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004261/0001376386_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004511": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004511/0001376389_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004513": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004513/0001376390_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004514": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004514/0001376391_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010004517": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000004517/0001376392_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010007231": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007231/0001391299_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007231/0001391300_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007231/0001391301_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007231/0001391302_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007231/0001391303_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      }
+    ],
+    "cl010008166": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000008166/0001321265_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010009398": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009398/0001376416_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009398/0001376417_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010009455": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009455/0001365259_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009455/0001365260_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010009482": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009482/0001390477_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009482/0001390493_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009482/0001390494_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009482/0001390495_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009482/0001390496_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009482/0001390499_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009482/0001390500_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009482/0001390501_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      }
+    ],
+    "cl010010387": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000010387/0000115537_OG.JPG",
+        "credit": "© 1989 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000010387/0000115544_OG.JPG",
+        "credit": "© 1989 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000010387/0000115545_OG.JPG",
+        "credit": "© 1989 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000010387/0000115550_OG.JPG",
+        "credit": "© 1989 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000010387/0000115551_OG.JPG",
+        "credit": "© Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+        "type": ""
+      }
+    ],
+    "cl010017334": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017334/0001352687_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017334/0001352695_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017334/0001352706_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017334/0001352713_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010017340": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017340/0001026884_OG.JPG",
+        "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+        "type": ""
+      }
+    ],
+    "cl010017665": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017665/0001352688_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010017765": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017765/0001026888_OG.JPG",
+        "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+        "type": ""
+      }
+    ],
+    "cl010017773": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017773/0001026886_OG.JPG",
+        "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+        "type": ""
+      }
+    ],
+    "cl010017774": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017774/0001026893_OG.JPG",
+        "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+        "type": ""
+      }
+    ],
+    "cl010017776": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017776/0001352689_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017776/0001352696_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017776/0001352707_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017776/0001352714_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010017777": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017777/0001390478_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017777/0001390479_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017777/0001390481_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      }
+    ],
+    "cl010017778": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017778/0001352690_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017778/0001352697_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017778/0001352708_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017778/0001352716_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010017928": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017928/0001381327_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017928/0001381328_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017928/0001381331_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+        "type": ""
+      }
+    ],
+    "cl010017929": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017929/0001381324_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000017929/0001381329_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+        "type": ""
+      }
+    ],
+    "cl010018497": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018497/0001352699_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018497/0001352691_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018497/0001352709_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010018498": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018498/0001352700_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018498/0001352692_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018498/0001352710_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010018512": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018512/0001352693_OG.JPG",
+        "credit": "© 2025 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010018549": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018549/0001026895_OG.JPG",
+        "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+        "type": ""
+      }
+    ],
+    "cl010018550": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000018550/0001026891_OG.JPG",
+        "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+        "type": ""
+      }
+    ],
+    "cl010023574": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000023574/0001376374_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010025691": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000025691/0001376376_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010034851": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000034851/0001376239_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000034851/0001376240_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000034851/0001376262_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ]
+  },
+  "parts": {
+    "cl010374933": "cl010018549",
+    "cl010374934": "cl010017340",
+    "cl010374935": "cl010017773",
+    "cl010374936": "cl010017765",
+    "cl010374937": "cl010018550",
+    "cl010374996": "cl010017774"
+  }
+}

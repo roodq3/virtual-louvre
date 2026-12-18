@@ -1,0 +1,1129 @@
+[
+  {
+    "id": 500,
+    "ark": "cl010059617",
+    "inv": "MI 1121",
+    "width": 1.557,
+    "height": 1.843,
+    "ratio": 0.8408571428571429,
+    "source": "https://commons.wikimedia.org/wiki/File:Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      2943,
+      3500
+    ],
+    "n": "917",
+    "frame": [
+      1.975,
+      2.265
+    ]
+  },
+  {
+    "id": 501,
+    "ark": "cl010066606",
+    "inv": "RF 1934",
+    "width": 1.1,
+    "height": 1.08,
+    "ratio": 0.998,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066606/0000373098_OG.JPG",
+    "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Philippe Fuzeau",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1497,
+      1500
+    ],
+    "n": "940",
+    "frame": [
+      1.4,
+      1.4
+    ]
+  },
+  {
+    "id": 502,
+    "ark": "cl010062438",
+    "inv": "INV 7290",
+    "width": 2.06,
+    "height": 1.59,
+    "ratio": 1.3009540329575022,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062438/0000344203_OG.JPG",
+    "credit": "© 2014 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1500,
+      1153
+    ],
+    "n": "825",
+    "frame": [
+      2.457,
+      1.982
+    ]
+  },
+  {
+    "id": 503,
+    "ark": "cl010063817",
+    "inv": "RF 1948 27",
+    "width": 1.02,
+    "height": 1.37,
+    "ratio": 0.743321718931475,
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Joseph_Charpentier.jpg",
+    "credit": "Philippe Lelong",
+    "lic": "CC BY-SA 4.0",
+    "pixels": [
+      1920,
+      2583
+    ],
+    "n": "912",
+    "frame": [
+      1.18,
+      1.544
+    ]
+  },
+  {
+    "id": 504,
+    "ark": "cl010066780",
+    "inv": "RF 1949 11",
+    "width": 0.94,
+    "height": 1.28,
+    "ratio": 0.7174887892376681,
+    "source": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_007.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      2676
+    ],
+    "n": "912",
+    "frame": [
+      1.22,
+      1.56
+    ]
+  },
+  {
+    "id": 505,
+    "ark": "cl010062521",
+    "inv": "INV 7303",
+    "width": 1.6,
+    "height": 1.18,
+    "ratio": 1.3550135501355014,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062521/0000136076_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1500,
+      1107
+    ],
+    "n": "825",
+    "frame": [
+      1.98,
+      1.55
+    ]
+  },
+  {
+    "id": 506,
+    "ark": "cl010062513",
+    "inv": "INV 7304",
+    "width": 1.6,
+    "height": 1.18,
+    "ratio": 1.3464991023339319,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062513/0000134872_OG.JPG",
+    "credit": "© 2008 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1500,
+      1114
+    ],
+    "n": "825",
+    "frame": [
+      1.98,
+      1.54
+    ]
+  },
+  {
+    "id": 507,
+    "ark": "cl010062440",
+    "inv": "INV 7305",
+    "width": 1.6,
+    "height": 1.17,
+    "ratio": 1.3550135501355014,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062440/0000136079_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1500,
+      1107
+    ],
+    "n": "825",
+    "frame": [
+      1.98,
+      1.55
+    ]
+  },
+  {
+    "id": 508,
+    "ark": "cl010066113",
+    "inv": "INV 7306",
+    "width": 1.6,
+    "height": 1.18,
+    "ratio": 1.3550135501355014,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066113/0000136081_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1500,
+      1107
+    ],
+    "n": "825",
+    "frame": [
+      1.98,
+      1.55
+    ]
+  },
+  {
+    "id": 509,
+    "ark": "cl010065555",
+    "inv": "RF 2555",
+    "width": 1.31,
+    "height": 1.07,
+    "ratio": 1.233140655105973,
+    "source": "https://commons.wikimedia.org/wiki/File:L%27adoration_des_bergers_%28La_Tour%29.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      1557
+    ],
+    "n": "912",
+    "frame": [
+      1.68,
+      1.42
+    ]
+  },
+  {
+    "id": 512,
+    "ark": "cl010063004",
+    "inv": "RF 1979 53",
+    "width": 1.31,
+    "height": 1.67,
+    "ratio": 0.7836734693877551,
+    "source": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_St_Sebastien_Attended_by_St_Irene_-_WGA12342.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      2450
+    ],
+    "n": "912",
+    "frame": [
+      1.595,
+      1.96
+    ]
+  },
+  {
+    "id": 513,
+    "ark": "cl010062238",
+    "inv": "INV 3693",
+    "width": 4.22,
+    "height": 3.23,
+    "ratio": 1.3079222720478325,
+    "source": "https://commons.wikimedia.org/wiki/File:David_Brutus.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3500,
+      2676
+    ],
+    "n": "702"
+  },
+  {
+    "id": 514,
+    "ark": "cl010059215",
+    "inv": "INV 3708",
+    "width": 2.44,
+    "height": 1.74,
+    "ratio": 1.4033680834001603,
+    "source": "https://commons.wikimedia.org/wiki/File:Juliette_R%C3%A9camier%2C_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3500,
+      2494
+    ],
+    "n": "702"
+  },
+  {
+    "id": 515,
+    "ark": "cl010065870",
+    "inv": "INV 3823",
+    "width": 3.54,
+    "height": 4.19,
+    "ratio": 0.8422857142857143,
+    "source": "https://commons.wikimedia.org/wiki/File:Sc%C3%A8ne_des_massacres_de_Scio%2C_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3823_%3B_C3.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      2948,
+      3500
+    ],
+    "n": "700",
+    "frame": [
+      3.92,
+      4.6
+    ]
+  },
+  {
+    "id": 516,
+    "ark": "cl010065871",
+    "inv": "INV 3820",
+    "width": 2.415,
+    "height": 1.89,
+    "ratio": 1.2987012987012987,
+    "source": "https://commons.wikimedia.org/wiki/File:Dante_et_Virgile%2C_dit_aussi_La_barque_de_Dante_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3820_%3B_L_3837.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3500,
+      2695
+    ],
+    "n": "700",
+    "frame": [
+      2.755,
+      2.23
+    ]
+  },
+  {
+    "id": 517,
+    "ark": "cl010065426",
+    "inv": "INV 3691",
+    "width": 5.22,
+    "height": 3.85,
+    "ratio": 1.330292664386165,
+    "source": "https://commons.wikimedia.org/wiki/File:The_Intervention_of_the_Sabine_Women_-_David_%28Louvre_INV_3691%29.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3500,
+      2631
+    ],
+    "n": "702",
+    "frame": [
+      5.8,
+      4.434
+    ]
+  },
+  {
+    "id": 518,
+    "ark": "cl010065425",
+    "inv": "INV 3690",
+    "width": 5.31,
+    "height": 3.95,
+    "ratio": 1.3555383423702556,
+    "source": "https://commons.wikimedia.org/wiki/File:L%C3%A9onidas_aux_Thermopyles_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3690_%3B_L_3711.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3500,
+      2582
+    ],
+    "n": "702"
+  },
+  {
+    "id": 520,
+    "ark": "cl010062570",
+    "inv": "INV 5064",
+    "width": 7.15,
+    "height": 5.23,
+    "ratio": 1.4011156186612577,
+    "source": "https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Bonaparte_visitant_les_pestif%C3%A9r%C3%A9s_de_Jaffa.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      2763,
+      1972
+    ],
+    "n": "700",
+    "frame": [
+      7.57,
+      5.69
+    ]
+  },
+  {
+    "id": 521,
+    "ark": "cl010066486",
+    "inv": "INV 5067",
+    "width": 7.84,
+    "height": 5.21,
+    "ratio": 1.5217391304347827,
+    "source": "https://commons.wikimedia.org/wiki/File:Gros%2C_Napoleon_at_Eylau.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3500,
+      2300
+    ],
+    "n": "700"
+  },
+  {
+    "id": 522,
+    "ark": "cl010062788",
+    "inv": "RF 1951 4",
+    "width": 2.0,
+    "height": 1.44,
+    "ratio": 1.4096916299559472,
+    "source": "https://commons.wikimedia.org/wiki/File:Ang%C3%A9lique_et_M%C3%A9dor.jpg",
+    "credit": "Philippe Lelong",
+    "lic": "CC BY-SA 4.0",
+    "pixels": [
+      1920,
+      1362
+    ],
+    "n": "824"
+  },
+  {
+    "id": 525,
+    "ark": "cl010061015",
+    "inv": "INV 4157",
+    "width": 1.4,
+    "height": 1.76,
+    "ratio": 0.8275862068965517,
+    "source": "https://commons.wikimedia.org/wiki/File:Toussaint_Dubreuil_-_Hyanthe_and_Clymene_Offering_a_Sacrifice_to_Venus_-_WGA6702.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      2320
+    ],
+    "n": "824"
+  },
+  {
+    "id": 526,
+    "ark": "cl010062968",
+    "inv": "RF 994",
+    "width": 0.97,
+    "height": 1.07,
+    "ratio": 0.9078014184397163,
+    "source": "https://commons.wikimedia.org/wiki/File:Toussaint_Dubreuil_-_Hyanthe_and_Clymene_at_their_Toilette_-_WGA6703.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      2115
+    ],
+    "n": "824",
+    "frame": [
+      1.145,
+      1.245
+    ]
+  },
+  {
+    "id": 527,
+    "ark": "cl010066845",
+    "inv": "RF 1071",
+    "width": 0.95,
+    "height": 1.16,
+    "ratio": 0.8135593220338984,
+    "source": "https://commons.wikimedia.org/wiki/File:Louis-Francois_Bertin.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      2360
+    ],
+    "n": "940",
+    "frame": [
+      1.305,
+      1.52
+    ]
+  },
+  {
+    "id": 530,
+    "ark": "cl010066248",
+    "inv": "RF 265",
+    "width": 2.6,
+    "height": 4.35,
+    "ratio": 0.616,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066248/0000387932_OG.JPG",
+    "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      924,
+      1500
+    ],
+    "n": "707",
+    "frame": [
+      2.6,
+      4.35
+    ],
+    "fresco": true
+  },
+  {
+    "id": 531,
+    "ark": "cl010064959",
+    "inv": "MI 715",
+    "width": 1.1,
+    "height": 1.4,
+    "ratio": 0.664,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064959/0000142921_OG.JPG",
+    "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      996,
+      1500
+    ],
+    "n": "707",
+    "frame": [
+      1.1,
+      1.4
+    ],
+    "fresco": true
+  },
+  {
+    "id": 532,
+    "ark": "cl010064960",
+    "inv": "MI 714",
+    "width": 1.65,
+    "height": 2.22,
+    "ratio": 0.7013333333333334,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064960/0000142917_OG.JPG",
+    "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1052,
+      1500
+    ],
+    "n": "707",
+    "frame": [
+      1.65,
+      2.22
+    ],
+    "fresco": true
+  },
+  {
+    "id": 533,
+    "ark": "cl010064961",
+    "inv": "MI 713",
+    "width": 1.65,
+    "height": 2.22,
+    "ratio": 0.686,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064961/0000142914_OG.JPG",
+    "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1029,
+      1500
+    ],
+    "n": "707",
+    "frame": [
+      1.65,
+      2.22
+    ],
+    "fresco": true
+  },
+  {
+    "id": 534,
+    "ark": "cl010060953",
+    "inv": "INV 6626",
+    "width": 3.48,
+    "height": 8.05,
+    "ratio": 0.43333333333333335,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060953/0000931731_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Etienne Revault",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      650,
+      1500
+    ],
+    "n": "707",
+    "frame": [
+      3.48,
+      8.05
+    ],
+    "ceiling": true
+  },
+  {
+    "id": 540,
+    "ark": "cl010060585",
+    "inv": "INV 2898",
+    "width": 7.07,
+    "height": 4.5,
+    "ratio": 1.5592515592515592,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060585/0001033164_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean/Chan-Liat",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1500,
+      962
+    ],
+    "n": "914",
+    "frame": [
+      7.52,
+      4.95
+    ]
+  },
+  {
+    "id": 541,
+    "ark": "cl010060586",
+    "inv": "INV 2894",
+    "width": 10.25,
+    "height": 4.64,
+    "ratio": 2.2156573116691285,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060586/0001033165_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean/Chan-Liat",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1500,
+      677
+    ],
+    "n": "914",
+    "frame": [
+      10.76,
+      5.15
+    ]
+  },
+  {
+    "id": 542,
+    "ark": "cl010060587",
+    "inv": "INV 2895",
+    "width": 12.65,
+    "height": 4.7,
+    "ratio": 2.6548672566371683,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060587/0001033166_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean/Chan-Liat",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1500,
+      565
+    ],
+    "n": "914",
+    "frame": [
+      12.9,
+      4.95
+    ]
+  },
+  {
+    "id": 543,
+    "ark": "cl010060589",
+    "inv": "INV 2897",
+    "width": 12.64,
+    "height": 4.7,
+    "ratio": 2.640845070422535,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060589/0001033163_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean/Chan-Liat",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1500,
+      568
+    ],
+    "n": "914",
+    "frame": [
+      12.83,
+      4.89
+    ]
+  },
+  {
+    "id": 544,
+    "ark": "cl010061964",
+    "inv": "INV 1491",
+    "width": 3.32,
+    "height": 2.3,
+    "ratio": 1.4367816091954022,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061964/0000135348_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1500,
+      1044
+    ],
+    "n": "914",
+    "frame": [
+      3.6,
+      2.58
+    ]
+  },
+  {
+    "id": 545,
+    "ark": "cl010065550",
+    "inv": "INV 2899",
+    "width": 5.11,
+    "height": 3.1,
+    "ratio": 1.644736842105263,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065550/0001042361_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1500,
+      912
+    ],
+    "n": "914",
+    "frame": [
+      5.26,
+      3.25
+    ]
+  },
+  {
+    "id": 546,
+    "ark": "cl010065551",
+    "inv": "INV 2900",
+    "width": 4.85,
+    "height": 3.05,
+    "ratio": 1.5789473684210527,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065551/0001042362_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1500,
+      950
+    ],
+    "n": "914",
+    "frame": [
+      4.96,
+      3.16
+    ]
+  },
+  {
+    "id": 547,
+    "ark": "cl010066093",
+    "inv": "INV 1507",
+    "width": 4.0,
+    "height": 2.21,
+    "ratio": 1.78359096313912,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066093/0000136337_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "lic": "Louvre · usage privé / personal use",
+    "pixels": [
+      1500,
+      841
+    ],
+    "n": "914",
+    "frame": [
+      4.34,
+      2.55
+    ]
+  },
+  {
+    "id": 551,
+    "ark": "cl010060956",
+    "inv": "INV 20363",
+    "width": 0.82,
+    "height": 0.66,
+    "ratio": 1.4935822637106184,
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000060956/0000399389_OG.JPG",
+    "credit": "© 1998 Musée du Louvre, Dist. GrandPalaisRmn / Etienne Revault",
+    "pixels": [
+      1280,
+      857
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      13.1,
+      5.8
+    ],
+    "denonVault": true,
+    "ceiling": true
+  },
+  {
+    "id": 552,
+    "ark": "cl010060957",
+    "inv": "INV 20364",
+    "width": 0.82,
+    "height": 0.66,
+    "ratio": 1.4645308924485125,
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000060957/0000399382_OG.JPG",
+    "credit": "© 1998 Musée du Louvre, Dist. GrandPalaisRmn / Etienne Revault",
+    "pixels": [
+      1280,
+      874
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      13.1,
+      5.8
+    ],
+    "denonVault": true,
+    "ceiling": true
+  },
+  {
+    "id": 553,
+    "ark": "cl010060960",
+    "inv": "INV 20361",
+    "width": 0.82,
+    "height": 0.66,
+    "ratio": 1.4797687861271676,
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000060960/0000399385_OG.JPG",
+    "credit": "© 1998 Musée du Louvre, Dist. GrandPalaisRmn / Etienne Revault",
+    "pixels": [
+      1280,
+      865
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      13.1,
+      5.8
+    ],
+    "denonVault": true,
+    "ceiling": true
+  },
+  {
+    "id": 554,
+    "ark": "cl010063122",
+    "inv": "INV 6229",
+    "width": 7.78,
+    "height": 4.58,
+    "ratio": 1.710376282782212,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063122/0000375814_OG.JPG",
+    "credit": "© 1978 GrandPalaisRmn (musée du Louvre) / Arnaudet/Jean",
+    "pixels": [
+      1500,
+      877
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      8.2,
+      5.0
+    ]
+  },
+  {
+    "id": 555,
+    "ark": "cl010063555",
+    "inv": "MI 110",
+    "width": 1.74,
+    "height": 2.52,
+    "ratio": 0.6986666666666667,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063555/0001263991_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1048,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      2.09,
+      2.835
+    ]
+  },
+  {
+    "id": 556,
+    "ark": "cl010065558",
+    "inv": "INV 6228",
+    "width": 7.83,
+    "height": 4.4,
+    "ratio": 1.7793594306049823,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065558/0000147384_OG.JPG",
+    "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+    "pixels": [
+      1500,
+      843
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      8.25,
+      4.82
+    ]
+  },
+  {
+    "id": 557,
+    "ark": "cl010065588",
+    "inv": "INV 5183",
+    "width": 4.57,
+    "height": 3.42,
+    "ratio": 1.3321492007104796,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065588/0000167987_OG.JPG",
+    "credit": "© 1991 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      1500,
+      1126
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      4.99,
+      3.84
+    ]
+  },
+  {
+    "id": 558,
+    "ark": "cl010065589",
+    "inv": "INV 5184",
+    "width": 3.9,
+    "height": 2.92,
+    "ratio": 1.328609388839681,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065589/0000145485_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1500,
+      1129
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      4.32,
+      3.34
+    ]
+  },
+  {
+    "id": 559,
+    "ark": "cl010065806",
+    "inv": "INV 5182",
+    "width": 3.35,
+    "height": 2.57,
+    "ratio": 1.3513513513513513,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065806/0000167986_OG.JPG",
+    "credit": "© 1991 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1500,
+      1110
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      3.77,
+      2.99
+    ]
+  },
+  {
+    "id": 560,
+    "ark": "cl010065825",
+    "inv": "INV 8365",
+    "width": 3.0,
+    "height": 3.92,
+    "ratio": 0.766,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065825/0000389752_OG.JPG",
+    "credit": "© 1991 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      1149,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      3.22,
+      4.14
+    ]
+  },
+  {
+    "id": 561,
+    "ark": "cl010065874",
+    "inv": "INV 4070",
+    "width": 3.92,
+    "height": 4.84,
+    "ratio": 0.7946666666666666,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065874/0000167782_OG.JPG",
+    "credit": "© 1991 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      1192,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      4.34,
+      5.26
+    ]
+  },
+  {
+    "id": 562,
+    "ark": "cl010066293",
+    "inv": "INV 5419",
+    "width": 1.9,
+    "height": 1.47,
+    "ratio": 1.2776831345826236,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066293/0000561995_OG.JPG",
+    "credit": "© 2016 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      1174
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      2.33,
+      1.92
+    ]
+  },
+  {
+    "id": 563,
+    "ark": "cl010066297",
+    "inv": "INV 3836",
+    "width": 3.43,
+    "height": 4.22,
+    "ratio": 0.8093333333333333,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066297/0000353383_OG.JPG",
+    "credit": "© 1991 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      1214,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      3.85,
+      4.64
+    ]
+  },
+  {
+    "id": 564,
+    "ark": "cl010066460",
+    "inv": "INV 20362",
+    "width": 0.82,
+    "height": 0.66,
+    "ratio": 1.4970760233918128,
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066460/0000399392_OG.JPG",
+    "credit": "© 1998 Musée du Louvre, Dist. GrandPalaisRmn / Etienne Revault",
+    "pixels": [
+      1280,
+      855
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      13.1,
+      5.8
+    ],
+    "denonVault": true,
+    "ceiling": true
+  },
+  {
+    "id": 565,
+    "ark": "cl010066721",
+    "inv": "RF 270",
+    "width": 1.79,
+    "height": 2.44,
+    "ratio": 0.738,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066721/0000206613_OG.JPG",
+    "credit": "© 2014 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1107,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "701",
+    "frame": [
+      2.135,
+      2.77
+    ]
+  },
+  {
+    "id": 570,
+    "ark": "cl010060658",
+    "inv": "RF 966",
+    "width": 0.475,
+    "height": 0.385,
+    "ratio": 1.2224938875305624,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060658/0000738466_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1500,
+      1227
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "832",
+    "frame": [
+      0.499,
+      0.40900000000000003
+    ],
+    "reverse": {
+      "ratio": 1.2175324675324675,
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060658/0000738467_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1232
+      ]
+    }
+  },
+  {
+    "id": 574,
+    "ark": "cl010063702",
+    "inv": "RF 1991 12",
+    "width": 0.472,
+    "height": 0.387,
+    "ratio": 1.2106537530266344,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063702/0000738428_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1500,
+      1239
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "832",
+    "frame": [
+      0.496,
+      0.41100000000000003
+    ],
+    "reverse": {
+      "ratio": 1.243781094527363,
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063702/0000738429_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1206
+      ]
+    }
+  },
+  {
+    "id": 578,
+    "ark": "cl010066317",
+    "inv": "RF 1536",
+    "width": 2.28,
+    "height": 1.72,
+    "ratio": 1.3157894736842106,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066317/0000738663_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1500,
+      1140
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "832",
+    "frame": [
+      2.36,
+      1.8
+    ]
+  },
+  {
+    "id": 581,
+    "ark": "cl010063345",
+    "inv": "RF 1569",
+    "width": 2.185,
+    "height": 1.63,
+    "ratio": 1.2668918918918919,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063345/0001117590_OG.JPG",
+    "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1500,
+      1184
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "833",
+    "frame": [
+      2.51,
+      1.96
+    ]
+  },
+  {
+    "id": 592,
+    "ark": "cl010063178",
+    "inv": "MI 674",
+    "width": 2.11,
+    "height": 1.62,
+    "ratio": 1.3032145960034753,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063178/0000738620_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1500,
+      1151
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "834",
+    "frame": [
+      2.33,
+      1.84
+    ]
+  }
+]

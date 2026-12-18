@@ -1,0 +1,333 @@
+--- /dev/null
++++ b/src/rooms/vestibule/vestibulePlan.js
+@@ -0,0 +1,34 @@
++// 1_118. Preserve the centre line shared by both SVG thresholds.
++// The plan traces one straight service wall through the north panelling.
++// Salle-650-01 and the 2024 axial shot resolve the side returns.
++export const west = 742.5, east = 751.5, axis = 344.6, north = 340.45, south = 348.75
++const niche = [743.34, north, 743.34,339.25,745.08,339.25,745.08,north]
++export function fitVestibule(level){
++ let found = 0
++ const walls = level.walls.map(ring=>{
++   const i = ring.findIndex((x,j)=>!(j%2)&&x===752.9&&ring[j+1]===342.1&&ring[j+2]===725.9)
++   const j=ring.findIndex((x,j)=>!(j%2)&&x===west&&ring[j+1]===351.7&&ring[j+2]===east)
++   if(i<0&&j<0)return ring
++   const r=ring.slice()
++   if(i>=0){
++    const reverse=[]
++    for(let t=niche.length-2;t>=0;t-=2)reverse.push(niche[t],niche[t+1])
++    r.splice(i+2,0,east,342.09,east,north,...reverse,west,north,west,342.02)
++    found++
++   }
++   if(j>=0){r[j+1]=r[j+3]=south;found++}
++   return r
++ })
++ if(found!==2)throw Error('Check the two returns at Vestibule Clarac')
++ const poly=[741.7,342.1,741.7,347.1,west,347.3,west,south,east,south,east,347.3,752.3,347.1,752.3,342.1,east,342.1,east,north,745.08,north,745.08,339.25,743.34,339.25,743.34,north,west,north,west,342.1]
++ return {...level,walls,zones:level.zones.map(z=>z.n==='650'?{...z,at:[747,axis],bounds:[741.7,339.25,10.6,south-339.25],poly:[poly]}:z)}
++}
++export function vestibuleMask(raster,index){
++ for(let i=3712;i<3758;i++) for(let j=1696;j<=1758;j++){
++  const x=(i+.5)/5,z=(j+.5)/5,k=i+4750*j
++  if(x<=west||x>=east)continue
++  const bay=x>niche[0]&&x<niche[4]&&z>=niche[3]
++  if(z<342.1&&(z>=north||bay))raster[k]=index
++  if(z>south&&raster[k]===index)raster[k]=0
++ }
++}
+--- /dev/null
++++ b/src/rooms/vestibule/vestibuleFinish.js
+@@ -0,0 +1,68 @@
++import * as T from 'three'
++
++// Paired up/down lights and indirect light along the top moulding.
++// Position-dependent reflections follow the viewer between the two thresholds.
++export function vestibuleFinish(texture,[x,z],kind){
++ return new T.ShaderMaterial({
++ side:T.DoubleSide,
++ defines:{[kind]:1},
++ uniforms:{origin:{value:new T.Vector3(x,0,z)},gold:{value:texture('/textures/gold.jpg')},wood:{value:texture('/textures/oak.jpg')},paint:{value:texture('/textures/plaster.jpg')}},
++ vertexShader:`uniform vec3 origin;
++ varying vec3 p,n,v;
++ void main(){vec4 w=modelMatrix*vec4(position,1.);p=w.xyz-origin;n=mat3(modelMatrix)*normal;v=cameraPosition-w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`,
++ fragmentShader:`uniform sampler2D wood,gold,paint;
++ varying vec3 p,n,v;
++ float bell(vec2 d){return exp(-dot(d,d));}
++ float seam(float d){float b=max(.0001,fwidth(d));return (1.-smoothstep(.001,.001+b*.72,abs(d)))*min(1.,.003/b);}
++ float highlight(vec3 pos,vec3 ray){
++  vec3 d=pos-p;
++  float t=max(0.,dot(d,ray));
++  return bell((d.xz-ray.xz*t)/vec2(.46,.36))*exp(-abs(d.y-t*ray.y)*.63);
++ }
++ void main(){
++ vec3 N=normalize(n),V=normalize(v),R=reflect(-V,N),c;
++ vec2 rim=vec2(2.925,2.6975)-abs(p.xz-vec2(2.925,2.6975));
++ float edge=min(rim.x,rim.y),separation=max(0.,edge);
++ vec2 a=abs(N.y)>.7?p.xz:vec2(abs(N.x)>.7?p.z:p.x,p.y);
++ float fringe=bell(vec2(separation*.94,(p.y-5.67)*3.8));
++ float h=p.y-3.43;
++ float glow=bell(vec2((p.x-1.12)/(.24+.22*abs(h)),h/.78))*exp(-3.6*max(0.,rim.y))*(.23+.77*smoothstep(.04,.18,abs(h)));
++ float light=.94+.16*max(0.,N.y)+.18*smoothstep(.45,2.9,p.y)-.18*max(0.,-N.y);
++ light*=.8+.2*smoothstep(0.,.77,p.y);
++ light*=.78+.22*smoothstep(0.,.58,max(rim.x,rim.y));
++ float sheen=highlight(vec3(1.11,3.45,.25),R)+highlight(vec3(1.11,3.45,5.14),R);
++ #ifdef PARQUET
++ float s=(p.z-2.6975)/.83;
++ float span=floor(s);
++ float t=mod(span,2.)<.5?fract(s):1.-fract(s);
++ float run=p.x-t*.83;
++ float stripe=floor(run/.164);
++ float r=fract(sin(dot(vec2(stripe,span),vec2(17.71,12.49)))*23194.);
++ float grain=texture2D(wood,vec2(t*.94+r,stripe*.037+r*.23+fract(run/.164)*.115)).r;
++ c=vec3(.45,.241,.108)*(.47+1.39*grain)*(.73+.37*r);
++ c*=1.-.32*seam(fract(s+.5)-.5)-.33*seam(fract(run/.164+.5)-.5);
++ float door=1.-smoothstep(.82,1.24,abs(p.z-2.6975));
++ float shade=.62+.38*smoothstep(0.,.36,min(rim.x+door,rim.y));
++ shade*=1.-.67*bell(max(vec2(0.),abs(p.xz-vec2(2.65,5.06))-vec2(1.22,.19))/vec2(.19,.24));
++ shade*=1.-.31*bell(vec2((p.x-1.14)/.59,p.z/.24));
++ c+=vec3(.43,.31,.17)*(.38*sheen+.23*pow(1.-abs(V.y),2.)+.17*bell(vec2((p.x-1.1)*.91,rim.y*.91)));
++ c*=shade;
++ #elif defined(GILT)
++ float goldLeaf=texture2D(gold,a*.8).r;
++ float b=.5+.5*cos(9.*R.y+4.*R.x+R.z);
++ c=vec3(.76,.429,.12)*(.61+goldLeaf*.7)*(.38+.33*b+.29*max(0.,N.y)+.14*abs(N.z));
++ c+=vec3(.53,.412,.24)*(.75*pow(b,10.)+.91*sheen);
++ c*=light+.73*glow+fringe*.42;
++ #else
++ float surface=texture2D(paint,a*.51).r;
++ float stepLine=min(abs(p.y-1.24),abs(p.y-4.17));
++ float relief=1.-.1*exp(-24.*stepLine);
++ c=vec3(.689,.5,.323)*(.948+.16*surface)*light*relief;
++ c+=vec3(.59,.37,.158)*fringe;
++ c+=vec3(1.,.904,.73)*(1.83*glow+.074*sheen);
++ if(p.y>6.26)c=vec3(.832,.695,.55)*(.81+.19*smoothstep(0.,.63,edge));
++ #endif
++ gl_FragColor=vec4(c,1.);
++ #include <colorspace_fragment>
++ }`})
++}
+--- /dev/null
++++ b/src/rooms/vestibule/vestibuleScene.js
+@@ -0,0 +1,122 @@
++import * as T from 'three'
++import {add,group,mat,batch} from './scene.js'
++import {block,panel,frame} from './ramessideScene.js'
++import {unit} from './palace.js'
++import {north,west,east,south} from './vestibulePlan.js'
++import {vestibuleFinish} from './vestibuleFinish.js'
++const X=west*unit, Z=north*unit, W=(east-west)*unit,D=(south-north)*unit,C=D*.5,Q=Math.PI*.5
++const sides=[-1,1]
++export const vestibuleOrigin=[X,Z]
++export const vestibuleCuts=[
++ [2.65,D-.329,1.281,.235],[1.12,.02,.59,.083],
++ ...[0,W].flatMap(x=>sides.map(t=>[x,C+t*1.39,.57,.37]))
++]
++function mould(g,m,x,y,w,h){
++ frame(g,m.cream,x,y,.082,w+.053,h+.053,.03,.048)
++ frame(g,m.gold,x,y,.115,w,h,.034,.039)
++ frame(g,m.gold,x,y,.107,w+.111,h+.111,.009,.018)
++}
++function cornice(g,m,len){
++ for(const [y,h,d,f] of [
++  [5.39,.039,.11,m.cream],[5.60,.044,.157,m.gold],[5.654,.024,.15,m.lamp],[5.821,.267,.126,m.cream],[5.977,.019,.156,m.gold],[6.109,.246,.173,m.cream],[6.247,.052,.21,m.gold],[6.296,.037,.25,m.cream]
++ ])block(g,f,0,y,d*.5,len,h,d)
++}
++function ends(g,m,westSide){
++ const a=group(g,westSide?.07:W-.07,0,C,westSide?Q:-Q)
++ for(const k of sides){
++  block(a,m.cream,k*(C+1.05)*.5,3.19,-.036,C-1.05,6.38,.196)
++  const x=k*2.012
++  for(const [y,h] of [[.681,.783],[2.728,2.339],[4.759,.764]])mould(a,m,x,y,.799,h)
++  for(const b of [1.24,4.17])block(a,m.gold,k*(C+1.35)/2,b,.079,C-1.35,.013,.024)
++  block(a,m.cream,k*1.172,2.358,.046,.246,4.69,.199)
++  for(const j of [1.083,1.256])block(a,m.gold,k*j,2.344,.156,.023,4.716,.045)
++  // Deep returns connect to the edge of 649 without a low lintel.
++  block(a,m.cream,k*1.111,2.26,-.53,.119,4.52,1.057)
++  block(a,m.gold,k*1.048,2.26,-.17,.021,4.52,.047)
++  if(westSide)block(a,m.dark,k*1.032,2.25,-.664,.068,4.48,.736)
++ }
++ block(a,m.cream,0,5.42,-.033,2.119,1.752,.188)
++ block(a,m.cream,0,4.663,.053,2.586,.244,.181)
++ for(const y of [4.573,4.741])block(a,m.gold,0,y,.156,2.53,.022,.031)
++ block(a,m.cream,0,4.617,-.544,2.125,.158,1.084)
++ mould(a,m,0,5.054,2.291,.193)
++ cornice(a,m,D)
++ if(westSide){
++ block(a,m.dark,1.973,1.796,.174,.398,.458,.035)
++ for(const [j,n] of [[0,3],[1,2],[2,3]]){
++  for(let i=0;i<n;i++){
++   block(a,m.letter,1.972,1.969-.144*j-i*.027,.195,.235-i*.028,.008,.003)
++  }
++  block(a,j===0?m.blue:m.red,2.114,1.937-.144*j,.196,.027,.041,.004)
++ }
++}
++}
++function northDoors(g,m){
++ const a=group(g,0,0,.036)
++ // Side passage and service doors seen to the right of the 660 entrance.
++ block(a,m.cream,3.77,3.17,-.04,4.153,6.34,.178)
++ block(a,m.cream,.265,3.17,-.04,.578,6.34,.178)
++ block(a,m.cream,1.122,4.509,-.04,1.149,3.661,.178)
++ block(a,m.dark,1.127,1.324,-.709,1.142,2.689,.122)
++ for(const k of sides)block(a,k<0?m.dark:m.cream,1.12+k*.57,1.34,-.332,.073,2.693,.779)
++ block(a,m.cream,1.12,2.716,-.331,1.148,.09,.772)
++ const doors=group(a,2.86,0,.06)
++ for(const k of sides){
++  block(doors,m.cream,k*.442,1.521,.016,.871,3.025,.096)
++  for(const [y,h] of [[.617,.824],[2.04,1.612]])mould(doors,m,k*.439,y,.591,h)
++  block(doors,m.bronze,k*.061,1.065,.154,.079,.447,.063)
++  block(doors,m.bronze,k*.126,1.064,.205,.195,.059,.066)
++  for(const y of [.394,1.68,2.752])block(doors,m.bronze,k*.856,y,.074,.037,.184,.052)
++ }
++ frame(doors,m.gold,0,1.53,.064,1.762,3.058,.033,.053)
++ mould(a,m,2.86,3.672,1.604,.713)
++ for(const [x,w]of [[4.785,1.63]]){
++  for(const [y,h]of [[.681,.783],[2.728,2.339]])mould(a,m,x,y,w,h)
++ }
++}
++function sidesAndSeat(g,m){
++ northDoors(g,m)
++ const a=group(g,W,0,D-.035,Math.PI)
++ block(a,m.cream,W/2,3.17,-.041,W,6.34,.168)
++ const b=group(a,W-1.119,0,.063)
++ for(const k of sides)block(b,m.lift,k*.244,1.033,0,.473,2.025,.037)
++ for(const k of sides)block(b,m.bronze,k*.522,1.05,.023,.071,2.10,.105)
++ block(b,m.lift,0,2.166,.029,1.122,.207,.11)
++ block(b,m.display,0,2.153,.091,.169,.074,.018)
++ for(const [y,h]of [[.681,.783],[2.728,2.339]])mould(a,m,W-3.71,y,3.428,h)
++ for(const sign of sides){
++  const face=sign<0?group(g,0,0,.035):a
++  const u=x=>sign<0?x:W-x
++  for(const [x,w] of [[1.12,1.067],[2.86,1.607],[4.799,1.62]])mould(face,m,u(x),4.759,w,.764)
++  if(sign>0)mould(face,m,u(1.12),3.26,1.017,1.373)
++  for(const k of sides)for(const t of [0,.089])block(face,m.gold,u(1.12+k*(.681+t)),2.73,.073,.013,5.376,.019)
++  const lamp=group(face,u(1.12),3.434,.216)
++  block(lamp,m.bronze,0,0,0,.285,.091,.222)
++  for(const t of sides)block(lamp,m.lamp,0,t*.051,0,.247,.016,.198)
++  cornice(group(g,W/2,0,sign<0?.032:D-.032,sign<0?0:Math.PI),m,W)
++ }
++ const bench=group(g,2.65,0,D-.329)
++ block(bench,m.bronze,0,.37,0,2.53,.039,.465)
++ block(bench,m.dark,0,.414,0,2.562,.077,.469)
++ for(const x of [-1.188,0,1.188])for(const k of sides){
++  add(bench,new T.CylinderGeometry(.016,.018,.362,10),m.lift,x,.195,k*.173)
++  add(bench,new T.CylinderGeometry(.021,.022,.023,10),m.dark,x,.033,k*.173)
++ }
++}
++export function vestibuleRoom(scene,cuts,texture){
++ for(const [x,z,w,d]of vestibuleCuts)cuts.push([X+x,Z+z,w,d])
++ if(!texture)return
++ const g=group(scene,X,0,Z)
++ const m={
++  gold:vestibuleFinish(texture,vestibuleOrigin,'GILT'),cream:vestibuleFinish(texture,vestibuleOrigin,'ENAMEL'),oak:vestibuleFinish(texture,vestibuleOrigin,'PARQUET'),
++  letter:mat({color:0xdbd4c5}),red:mat({color:0xcb6252}),blue:mat({color:0x91c1d5}),lamp:mat({color:0xfff9de}),dark:mat({color:0x352922}),lift:mat({color:0x978477}),bronze:mat({color:0x765437}),display:mat({color:0xb9dbea})
++ }
++ panel(g,m.oak,W/2,.021,D/2,W+.025,D+.035).rotation.x=-Q
++ panel(g,m.oak,1.12,.021,-.37,1.176,.781).rotation.x=-Q
++ for(const x of [-.526,W+.408])panel(g,m.oak,x,.02,C,1.12,2.154).rotation.x=-Q
++ ends(g,m,true)
++ ends(g,m,false)
++ sidesAndSeat(g,m)
++ block(g,m.cream,W/2,6.367,D/2,W,.148,D)
++ batch(scene,Object.values(m))
++}
+--- /dev/null
++++ b/tests/vestibule.test.js
+@@ -0,0 +1,30 @@
++import test from 'node:test'
++import assert from 'node:assert/strict'
++import {readFileSync} from 'node:fs'
++import * as T from 'three'
++import {PNG} from 'pngjs'
++import {findRoom} from '../src/core/palace.js'
++import {navigation} from '../src/core/architecture.js'
++import {vestibuleRoom,vestibuleOrigin} from '../src/rooms/vestibule/vestibuleScene.js'
++import {claracRoom} from '../src/rooms/clarac/claracScene.js'
++const image=PNG.sync.read(readFileSync('public/maps/1.png'))
++const raster=new Uint8Array(image.width*image.height)
++for(let i=0;i<raster.length;i++)raster[i]=image.data[i*4]
++const cuts=[],scene=new T.Scene(),[X,Z]=vestibuleOrigin
++vestibuleRoom(scene,cuts,()=>new T.Texture())
++claracRoom(scene,cuts,null)
++scene.updateMatrixWorld()
++const nav=navigation(1,raster,cuts)
++test('650. The two doors share the axis between Clarac and the Seven Fireplaces',()=>{
++ for(const [x,n] of [[-1.7,660],[2.84,650],[7.49,649]])assert.equal(nav.at(X+x,Z+2.6975),findRoom(n,1))
++ for(let i=-17;i<=75;i++)for(const j of [-.52,0,.52])assert.ok(nav.pass(X+i/10,Z+2.6975+j),[i,j].join(','))
++ for(const y of [.32,1.65,2.43,3.94]){
++  const ray=new T.Raycaster(new T.Vector3(X-1.5,y,Z+2.6975),new T.Vector3(1,0,0),0,9)
++  assert.equal(ray.intersectObjects(scene.children,true).length,0)
++ }
++})
++test('650. Wall panels, side doors and the south bench stay out of the main passage',()=>{
++ for(const [x,z]of [[2.65,5.11],[.18,1.41],[5.72,1.35],[2.93,5.79],[1.12,.175]])assert.ok(!nav.pass(X+x,Z+z),[x,z].join(','))
++ for(const [x,z]of [[2.65,4.42],[2.65,.57],[1.12,.51],[1.12,4.77],[4.67,4.76]])assert.ok(nav.pass(X+x,Z+z),[x,z].join(','))
++ for(const [i,j] of [[1.1,.72],[4.7,.79],[2.7,4.56]])assert.equal(nav.at(X+i,Z+j),findRoom(650,1))
++})
+--- a/src/core/palace.js
++++ b/src/core/palace.js
+@@ -1,3 +1,4 @@
++import {fitVestibule} from './vestibulePlan.js'
+ import { fitItalianLevel } from './italian.js'
+ import { fitCourt, visitorLevel } from './visconti.js'
+ import { names } from './names.js'
+@@ -7,7 +8,7 @@
+ import { openSusiana } from './susiana.js'
+ export const levels = {
+   ...data,
+-  1: fitItalianLevel(data[1]),
++  1: fitVestibule(fitItalianLevel(data[1])),
+   [-1]: fitCourt(data[-1]),
+   0: openSusiana(data[0]),
+   2: fitPartition(data[2]),
+--- a/src/core/architecture.js
++++ b/src/core/architecture.js
+@@ -1,3 +1,4 @@
++import {vestibuleRoom} from './vestibuleScene.js'
+ import { claracRoom } from './claracScene.js'
+ import { heimRoom } from './heimScene.js'
+ import { meynierRoom } from './meynierScene.js'
+@@ -1223,6 +1224,7 @@
+         box(front, 0, 6.3, 0.1, w, 0.3, 0.75, 0xffecc7)
+       }
+     }
++  if (f === 1) vestibuleRoom(s,cuts,typeof document === 'undefined'?null:texture)
+   if (f === 1) claracRoom(s, cuts, typeof document === 'undefined' ? null : texture)
+   if (f === 1) heimRoom(s, cuts, typeof document === 'undefined' ? null : texture)
+   if (f === 1) meynierRoom(s, cuts, typeof document === 'undefined' ? null : texture)
+--- a/src/core/visit.js
++++ b/src/core/visit.js
+@@ -148,6 +148,7 @@
+   341: pose(776.77, 341.62, -2.122, -0.037),
+   340: pose(798.24, 337.68, 2.368, -0.074),
+   325: pose(939.03, 278.19, 2.64, 0.216),
++  650: pose(752.1,344.6,1.57079,.058),
+   649: pose(763.13, 345.16, 1.53, 0.086),
+   648: pose(766.65, 345.45, -1.57, 0.14),
+   647: pose(798.51, 345.42, 1.57, 0.127),
+--- a/src/main.js
++++ b/src/main.js
+@@ -320,7 +320,7 @@
+   const horizon =
+     player.floor !== 1
+       ? 80
+-      : slowDevice && ['641', '642', '643', '644', '645', '646', '647', '648', '649'].includes(number)
++      : slowDevice && ['641', '642', '643', '644', '645', '646', '647', '648', '649', '650'].includes(number)
+         ? 49
+         : number === '717'
+           ? rosaHorizon(camera)
+--- a/src/core/calibration.js
++++ b/src/core/calibration.js
+@@ -1,3 +1,4 @@
++import {vestibuleMask} from './vestibulePlan.js'
+ import { courtMask } from './northCourt.js'
+ import { italianMask } from './italian.js'
+ import { bridge172 } from './lower.js'
+@@ -12,6 +13,7 @@
+   if (floor === 0) passageMask(raster, findRoom(233, 0).index, findRoom(232, 0).index)
+   if (floor === 2) partitionMask(raster, findRoom(914).index)
+   if (floor === 1) {
++    vestibuleMask(raster,findRoom(650,1).index)
+     italianMask(raster, findRoom(717).index, findRoom(718).index)
+     calibrateApollo(floor, raster)
+     lineCabinetOpenings(raster)

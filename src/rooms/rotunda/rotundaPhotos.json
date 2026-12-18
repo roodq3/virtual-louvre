@@ -1,0 +1,124 @@
+{
+  "703": [
+    [
+      "samothrace-landing",
+      ["平台与南侧入口 · 2025", "Landing and south doorway · 2025"],
+      "Tangopaso · Public domain",
+      "https://commons.wikimedia.org/wiki/File:Palier_de_la_Victoire_de_Samothrace_%28salle_703%29.jpg",
+      [[115, 14, 27]]
+    ],
+    [
+      "samothrace-hand",
+      ["胜利女神与右手展柜 · 2011", "Nike and the case with her hand · 2011"],
+      "smerikal · CC BY-SA 2.0",
+      "https://commons.wikimedia.org/wiki/File:Hand_of_an_angel_%286235530662%29.jpg",
+      [[115, 77, 32]]
+    ]
+  ],
+  "704": [
+    [
+      "rotunda-vault",
+      ["太阳与四元素 · 2022", "The Sun and the four elements · 2022"],
+      "GabbyJonathan23 · CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Ceiling_of_the_rotonde_d%27Apollon_in_2022.jpg",
+      [
+        [330, 50, 19],
+        [331, 50, 48],
+        [332, 27, 48],
+        [333, 50, 74],
+        [334, 73, 48],
+        [335, 32, 30]
+      ]
+    ],
+    [
+      "rotunda-portal",
+      ["阿波罗长廊入口 · 2014", "Galerie d’Apollon entrance · 2014"],
+      "Nathanael Burton · CC BY-SA 2.0",
+      "https://commons.wikimedia.org/wiki/File:Paris_Palais_du_Louvre_Galerie_d%27Apollon_entr%C3%A9e_20141107_125350.jpg",
+      [
+        [336, 85, 74],
+        [337, 9, 73],
+        [338, 59, 68],
+        [339, 34, 68]
+      ]
+    ],
+    [
+      "rotunda-water",
+      ["门户与天顶画《水》 · 2008", "Water above the doorway · 2008"],
+      "Jacob Munk-Stander · CC BY 2.0",
+      "https://commons.wikimedia.org/wiki/File:Rotonde_d%27Apollon_%282703970047%29.jpg",
+      [
+        [333, 49, 13],
+        [338, 71, 70],
+        [339, 32, 70]
+      ]
+    ],
+    [
+      "rotunda-windows",
+      ["圆厅北窗与拱顶 · 2012", "North windows and vault · 2012"],
+      "SpirosK photography · CC BY-SA 2.0",
+      "https://commons.wikimedia.org/wiki/File:Ceiling_paintings_of_the_rotonde_d%27Apollon%2C_Louvre_Museum%2C_FISHEYE_%287649213032%29.jpg",
+      [
+        [331, 51, 44],
+        [340, 50, 82],
+        [341, 74, 79]
+      ]
+    ]
+  ],
+  "706": [
+    [
+      "percier-entry",
+      ["从北侧进入 · 2021", "View from the north · 2021"],
+      "Tangopaso · Public domain",
+      "https://commons.wikimedia.org/wiki/File:Salle_Percier-Fontaine_1.jpg",
+      [
+        [307, 23, 64],
+        [343, 47, 59],
+        [342, 51, 11]
+      ]
+    ],
+    [
+      "percier-niche",
+      ["壁龛与维纳斯 · 2021", "Niche and Venus · 2021"],
+      "Tangopaso · Public domain",
+      "https://commons.wikimedia.org/wiki/File:Salle_Percier-Fontaine_et_fresque_de_Botticelli_1.jpg",
+      [
+        [346, 12, 56],
+        [307, 55, 47]
+      ]
+    ],
+    [
+      "percier-vault",
+      ["梅尼耶的天顶画与仿青铜装饰", "Meynier’s ceiling and painted bronzes"],
+      "Charles Meynier · Public domain",
+      "https://commons.wikimedia.org/wiki/File:Plafond_de_la_salle_Percier_et_Fontaine_%E2%80%93_Mus%C3%A9e_du_Louvre.jpg",
+      [
+        [342, 50, 46],
+        [345, 51, 89]
+      ]
+    ],
+    [
+      "percier-crossing",
+      ["金色拱顶与柱廊 · 2021", "Gilded vault and columns · 2021"],
+      "Neoclassicism Enthusiast · CC BY-SA 4.0",
+      "https://commons.wikimedia.org/wiki/File:Salle_Percier-Fontaine_of_the_Louvre_%2801%29.jpg",
+      [
+        [345, 50, 21],
+        [343, 19, 74],
+        [350, 29, 79]
+      ]
+    ],
+    [
+      "percier-axis",
+      ["沿中轴望向南侧 · 2019", "Facing south down the aisle · 2019"],
+      "Cheng-en Cheng · CC BY-SA 2.0",
+      "https://commons.wikimedia.org/wiki/File:Salle_Percier-Fontaine_%2849630688182%29.jpg",
+      [
+        [342, 49, 5],
+        [345, 48, 21],
+        [307, 16, 71],
+        [343, 31, 73]
+      ]
+    ]
+  ]
+}

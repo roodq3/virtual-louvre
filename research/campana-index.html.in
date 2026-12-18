@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>坎帕纳长廊 · Galerie Campana</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f6f3ed;color:#292820;font:15px/1.6 system-ui,sans-serif}
+header,main,footer {width:min(92%,1340px);margin:auto}
+header,section,.heading,.tools,summary {display:flex;align-items:center;gap:18px}
+header {padding:14px 0;border-bottom:1px solid #bfb6a5;letter-spacing:.06em;font-size:13px}
+header b {font:25px Georgia,serif;letter-spacing:.16em}
+main {padding:clamp(28px,4vw,64px) 0 25px}
+.heading,.tools {justify-content:space-between;flex-wrap:wrap}
+.heading {align-items:end}
+h1,h2,p {margin:0}
+h1,h2,.roman {font:normal clamp(30px,4vw,60px)/1.25 Georgia,'Songti SC',serif}
+.roman {font-size:19px;letter-spacing:.08em;color:#82502e}
+h2 {font-size:23px}
+h1 {margin:5px 0 0}
+#dates {font-size:14px;max-width:39em;color:#5f5a50}
+#halls {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);margin:28px 0 32px;align-items:start}
+a {color:inherit;text-decoration:none}
+a:hover {color:#90411d}
+a:focus-visible,button:focus-visible,input:focus-visible {outline:3px solid #a56333;outline-offset:3px}
+.cover {display:block;aspect-ratio:1;overflow:hidden;position:relative;margin-bottom:11px;background:#dfd7ca}
+.cover img {width:100%;height:100%;display:block;object-fit:contain;transition:transform .28s ease}
+@media (prefers-reduced-motion:no-preference){.hall:hover img {transform:scale(1.05)}}
+.cover small {position:absolute;top:0;left:0;background:#28312ae8;color:#fff6df;padding:5px 11px;font:18px Georgia,serif;letter-spacing:.04em}
+.hall strong {font:normal 18px/1.4 Georgia,'Songti SC',serif}
+.hall span:last-child {display:block;color:#7d5032;font-size:13px;margin-top:7px}
+.tools {border-block:1px solid #c8c0b2;padding:16px 0;gap:12px}
+button,input {font:inherit;color:inherit;background:none;border:1px solid #bcb3a4;border-radius:0;padding:7px 14px}
+button {cursor:pointer;margin-left:auto}
+input {flex:1;max-width:460px;min-width:230px;background:#fffdf8}
+#count {font-variant-numeric:tabular-nums;color:#6b6255}
+#results {display:grid;grid-template-columns:1fr 1fr;gap:0 38px}
+.row {display:grid;grid-template-columns:44px 1fr auto;gap:8px;align-items:center;padding:12px 2px;border-bottom:1px solid #ddd5c9}
+.row:hover {background:#f0eade}
+.row b {font:17px Georgia,serif;color:#87512f}
+.row small {color:#61594f}
+footer {padding:0 0 30px;color:#686151;font-size:12px}
+#none {margin-top:20px}
+@media(max-width:850px) {#halls {grid-template-columns:repeat(3,minmax(0,1fr))}#results{grid-template-columns:1fr}.hall strong{font-size:16px}}
+@media(max-width:560px) {
+header {gap:8px;font-size:11px}header b{font-size:17px}header button{padding:6px 8px;white-space:nowrap}
+#halls {grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+input {order:3;min-width:100%}.row{font-size:14px;grid-template-columns:32px 1fr minmax(32px,27%)}
+}
+</style>
+</head>
+<body>
+<header><b>LOUVRE</b><span id="wing"></span><button id="language"></button></header>
+<main>
+<div class="heading">
+<div><span class="roman">Galerie Campana</span><h1></h1></div>
+<p id="dates"></p>
+</div>
+<nav id="halls"></nav>
+<div class="tools"><h2></h2><input type="search" id="q" autocomplete="off"><span id="count" aria-live="polite"></span></div>
+<div id="results"></div><p id="none" hidden></p>
+</main>
+<footer></footer>
+<script id="directory" type="application/json">__DIRECTORY__</script>
+<script>
+const $ = (s) => document.querySelector(s)
+const { rooms, works } = JSON.parse($('#directory').textContent)
+const params = new URLSearchParams(location.hash.slice(1))
+let lang = Number(params.get('lang') === 'en')
+const t = (zh, en) => lang ? en : zh
+const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f\s·-]/g,'').toLowerCase()
+const query = $('#q')
+query.value = params.get('q') || ''
+function node(parent, tag, text, type) {
+  const element = document.createElement(tag)
+  if (text) element.textContent = text
+  if (type) element.className = type
+  parent.append(element)
+  return element
+}
+function dest(n, ark) {
+  const values = new URLSearchParams({from:'index',lang:lang?'en':'zh'})
+  if (ark) values.set('ark',ark)
+  if (query.value) values.set('q',query.value)
+  return 'Louvre-' + n + '-study.html#' + values
+}
+function filter() {
+  const words = query.value.trim().split(/\s+/).map(norm)
+  const matches = works.filter(w => {
+    const terms = norm([w.n, w.inv, w.ark, w.fr, ...w.title].join('|'))
+    return words.every(s => terms.includes(s))
+  })
+  $('#count').textContent = matches.length + ' / ' + works.length
+  $('#none').hidden = matches.length !== 0
+  $('#results').replaceChildren()
+  for (const work of matches) {
+    const a = node($('#results'),'a',null,'row')
+    a.href = dest(work.n,work.ark)
+    node(a,'b',work.n)
+    node(a,'span',work.title[lang])
+    node(a,'small',work.inv)
+  }
+  for (const [i, a] of [...$('#halls').children].entries()) a.href = dest(rooms[i].n)
+}
+function render() {
+  document.documentElement.lang = lang?'en':'zh-Hans'
+  $('#wing').textContent = t('叙利馆 · 一层 · 历史陈列','SULLY · 1 · PAST DISPLAY')
+  $('#language').textContent = t('English','简体中文')
+  $('h1').textContent = t('坎帕纳长廊','Five galleries of Greek pottery')
+  $('#dates').textContent = t('展厅照片摄于 2019 年 3 月。展柜编号来自 2025 年 6 月馆藏档案。','Gallery photographs from March 2019. Case numbers follow the June 2025 catalogue.')
+  $('h2').textContent = t('作品索引','Works')
+  query.placeholder = t('搜索作品、馆藏号或厅号','Search by title, inventory number or room')
+  query.setAttribute('aria-label',query.placeholder)
+  $('#none').textContent = t('没有匹配的作品，请换一个关键词。','No matches. Try a different search.')
+  $('#halls').replaceChildren()
+  $('footer').replaceChildren()
+  for (const room of rooms) {
+    const a = node($('#halls'),'a',null,'hall')
+    const cover = node(a,'span',null,'cover')
+    const img = node(cover,'img')
+    img.alt = ''
+    img.src = room.image
+    node(cover,'small',room.n)
+    node(a,'strong',room.title[lang])
+    node(a,'span',t('进入 '+room.n+' 厅 · '+room.count+' 件  ↗','Room '+room.n+' · '+room.count+' works  ↗'))
+    const credit = node($('footer'),'div')
+    const link = node(credit,'a',room.n+' · '+room.credit)
+    link.href = room.url
+    link.target = '_blank'
+    link.rel = 'noopener noreferrer'
+  }
+  filter()
+}
+query.oninput = filter
+$('#language').onclick = () => {lang = 1-lang;render()}
+render()
+</script>
+</body>
+</html>

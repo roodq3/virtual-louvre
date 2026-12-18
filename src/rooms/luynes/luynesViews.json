@@ -1,0 +1,82 @@
+{
+  "cl010113966": [
+    {
+      "file": "cl010113966-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "pixels": [
+        1211,
+        1500
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113966/0000800764_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier"
+    },
+    {
+      "file": "cl010113966-2",
+      "label": [
+        "馆藏图 3",
+        "Museum image 3"
+      ],
+      "pixels": [
+        1258,
+        1500
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113966/0000800765_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier"
+    },
+    {
+      "file": "cl010113966-3",
+      "label": [
+        "馆藏图 4",
+        "Museum image 4"
+      ],
+      "pixels": [
+        487,
+        650
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000113966/0001117126_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier"
+    },
+    {
+      "file": "cl010113966-4",
+      "label": [
+        "馆藏图 5",
+        "Museum image 5"
+      ],
+      "pixels": [
+        1194,
+        1500
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113966/0000233946_OG.JPG",
+      "credit": "© 2007 Musée du Louvre, Dist. GrandPalaisRmn / Martine Beck-Coppola"
+    },
+    {
+      "file": "cl010113966-5",
+      "label": [
+        "馆藏图 6",
+        "Museum image 6"
+      ],
+      "pixels": [
+        587,
+        935
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000113966/0000201919_OG.JPG",
+      "credit": "© 1991 GrandPalaisRmn (musée du Louvre) / Photographe inconnu"
+    },
+    {
+      "file": "cl010113966-6",
+      "label": [
+        "馆藏图 7",
+        "Museum image 7"
+      ],
+      "pixels": [
+        587,
+        935
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000113966/0000201920_OG.JPG",
+      "credit": "© 1976 GrandPalaisRmn (musée du Louvre) / Photographe inconnu"
+    }
+  ]
+}

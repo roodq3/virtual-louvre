@@ -1,0 +1,419 @@
+[
+  {
+    "id": 2736,
+    "n": "640",
+    "ark": "cl010009969",
+    "inv": "E 11609",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1320 年",
+      "1330–1320 BCE"
+    ],
+    "medium": [
+      "闪长岩",
+      "Diorite"
+    ],
+    "title": [
+      "阿蒙与图坦卡蒙",
+      "Amun and Tutankhamun"
+    ],
+    "description": [
+      "阿蒙端坐在方形宝座上，双羽高冠几乎占去整件雕像的三分之一。受他庇护的国王站在双膝之间，体量小得多。背柱上的王名圈遭到凿除，国王短裙上却仍有两处保存完好。",
+      "Amun sits on a block throne, his two tall plumes rising high above the much smaller king he protects. The cartouches on the back pillar were hammered out. Two on the king’s kilt survived intact."
+    ],
+    "pixels": [
+      941,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000009969/0000063358_OG.JPG",
+    "credit": "© 2006 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 215.2,
+        "width": 43.3,
+        "depth": 81.0
+      }
+    ],
+    "height": 2.1519999999999997,
+    "width": 0.433
+  },
+  {
+    "id": 2737,
+    "n": "640",
+    "ark": "cl010061016",
+    "inv": "INV 6694",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "让·杜布瓦",
+      "Jean Dubois"
+    ],
+    "date": [
+      "1642 年",
+      "1642"
+    ],
+    "medium": [
+      "布面油画",
+      "Oil on canvas"
+    ],
+    "title": [
+      "福乐",
+      "Felicity"
+    ],
+    "description": [
+      "蓝衣女子坐在深红的帷幔下，身后的树木间露出一片天空。让·杜布瓦在 1642 年绘制了这幅寓意画。裙裾铺开，衣纹和高处垂落的帷幔形成呼应。",
+      "A figure in blue sits beneath a deep red canopy, with a glimpse of sky between the trees. Jean Dubois painted this allegory in 1642. The spreading folds of the dress echo the drapery overhead."
+    ],
+    "pixels": [
+      1124,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061016/0001221719_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "measuredCm": [
+      {
+        "height": 259.0,
+        "width": 193.0
+      }
+    ],
+    "height": 2.59,
+    "width": 1.93
+  },
+  {
+    "id": 2738,
+    "n": "640",
+    "ark": "cl010028873",
+    "inv": "E 11274",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1320 年",
+      "1330–1320 BCE"
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "title": [
+      "霍伦海布墓中的送葬队伍",
+      "Mourners from the tomb of Horemheb"
+    ],
+    "description": [
+      "这块石灰岩浮雕出自萨卡拉的霍伦海布墓。送葬场景分为三层，上层有五名站立的男子，中层是举臂哀悼的女子。下层的人物跪在门旁哭泣。",
+      "Three registers of a funeral survive on this limestone relief from the tomb of Horemheb at Saqqara. Five men stand above a group of women raising their arms in mourning. Below, figures kneel and weep beside a doorway."
+    ],
+    "pixels": [
+      1125,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000028873/0000397432_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "measuredCm": [
+      {
+        "height": 75.0,
+        "width": 36.0
+      }
+    ],
+    "height": 0.75,
+    "width": 0.36
+  },
+  {
+    "id": 2739,
+    "n": "640",
+    "ark": "cl010011062",
+    "inv": "N 135",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1188 年",
+      "1330–1188 BCE"
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "title": [
+      "墓前的葬礼仪式",
+      "Funeral rites at a tomb"
+    ],
+    "description": [
+      "妇女举起双臂，手指伸向头顶。在这块横长的石灰岩上，工匠用阴刻线条描出墓前的哀悼者和一连串仪式，人物的手势在狭长的画面里接连出现。",
+      "Women lift their arms, fingers reaching above their heads. The sculptor cut the figures into a long block of limestone, repeating the gestures of mourners across a sequence of rites before the tomb."
+    ],
+    "pixels": [
+      1500,
+      1126
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000011062/0000402993_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "measuredCm": [
+      {
+        "height": 40.5,
+        "length": 101.5,
+        "thickness": 4.5
+      }
+    ],
+    "height": 0.405,
+    "width": 1.015
+  },
+  {
+    "id": 2740,
+    "n": "640",
+    "ark": "cl010022054",
+    "inv": "N 209",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1320–1310 年",
+      "1320–1310 BCE"
+    ],
+    "medium": [
+      "彩绘石灰岩",
+      "Painted limestone"
+    ],
+    "title": [
+      "纳赫特敏的圆顶石碑",
+      "Round-topped stela of Nakhtmin"
+    ],
+    "description": [
+      "一对戴项圈的犬形神祇卧在弧形碑首，各自占据一座带檐口的台座。碑文提到了法老阿伊的统治，也列出纳赫特敏在阿赫米姆担任的祭司职务。",
+      "Two collared canids representing Wepwawet recline on separate corniced bases in the curved summit. The inscription names the reign of Ay and records Nakhtmin’s priestly offices at Akhmim."
+    ],
+    "pixels": [
+      990,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000022054/0000141228_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 148.0,
+        "width": 89.0
+      }
+    ],
+    "height": 1.48,
+    "width": 0.89
+  },
+  {
+    "id": 2741,
+    "n": "640",
+    "ark": "cl010028700",
+    "inv": "E 11344",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1295 年",
+      "1330–1295 BCE"
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "title": [
+      "帕塞尔的四层石碑",
+      "Four-register stela of Paser"
+    ],
+    "description": [
+      "石碑上方的奥西里斯坐在方座上，手执弯杖与连枷。供奉者带来水瓶、水禽和花束。画面分为四层，碑文中出现了托特神的祭司帕塞尔和他的儿子纳亚。",
+      "At the top, Osiris sits on a block seat holding a crook and flail. Worshippers bring a vessel, a duck and bouquets. The inscriptions on this four-register stela name Paser, a priest of Thoth, and his son Naia."
+    ],
+    "pixels": [
+      875,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000028700/0000141232_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 125.0,
+        "width": 43.0,
+        "thickness": 12.0
+      }
+    ],
+    "height": 1.25,
+    "width": 0.43
+  },
+  {
+    "id": 2742,
+    "n": "640",
+    "ark": "cl010006991",
+    "inv": "E 11575",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1295 年",
+      "1330–1295 BCE"
+    ],
+    "medium": [
+      "彩绘石灰岩",
+      "Painted limestone"
+    ],
+    "title": [
+      "戴假发的男子头像",
+      "Head of a man wearing a wig"
+    ],
+    "description": [
+      "男子的假发沿额头剪成短穗，在两颊旁向内翻起。下巴留有一小撮胡须。这件带有彩绘的石灰岩头像原本属于一组雕像。",
+      "Short locks frame the forehead and turn inward at the cheeks. A small beard projects below the chin. This painted limestone head was once part of a group sculpture."
+    ],
+    "pixels": [
+      1125,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006991/0000074656_OG.JPG",
+    "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 23.9,
+        "width": 23.5,
+        "depth": 21.4
+      }
+    ],
+    "height": 0.239,
+    "width": 0.235
+  },
+  {
+    "id": 2743,
+    "n": "640",
+    "ark": "cl010006263",
+    "inv": "E 11555",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1320 年",
+      "1330–1320 BCE"
+    ],
+    "medium": [
+      "非洲黑黄檀木",
+      "African blackwood"
+    ],
+    "title": [
+      "查伊立像",
+      "Standing figure of Tchay"
+    ],
+    "description": [
+      "查伊剃光头发，耳垂上留有穿孔。双臂贴近身体，短裙前方的密褶扇形展开。雕刻家用深色的非洲黑黄檀木刻出他的躯干，左脚已经遗失。",
+      "Tchay has a shaven head and pierced ears. His arms hang close to his sides and the pleats at the front of his kilt fan out. The body is carved from African blackwood. The left foot is missing."
+    ],
+    "pixels": [
+      1061,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006263/0000068630_OG.JPG",
+    "credit": "© 2008 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 36.4,
+        "width": 9.7,
+        "depth": 21.9
+      }
+    ],
+    "height": 0.364,
+    "width": 0.09699999999999999
+  },
+  {
+    "id": 2744,
+    "n": "640",
+    "ark": "cl010006306",
+    "inv": "N 863",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1295 年",
+      "1330–1295 BCE"
+    ],
+    "medium": [
+      "木雕",
+      "Wood"
+    ],
+    "title": [
+      "塞门塔维与鲁伊艾坐像",
+      "Seated figures of Sementawy and Ruiay"
+    ],
+    "description": [
+      "塞门塔维剃着光头，鲁伊艾戴着长假发，披肩边缘垂下流苏。两人并坐，衣褶细密。木雕上还有一处容易错过的细节，鲁伊艾的座下藏着一只猴子。",
+      "Sementawy’s shaven head contrasts with Ruiay’s long wig and fringed wrap. Fine pleats run over both seated figures. Look beneath Ruiay’s seat for a small monkey carved into the wood."
+    ],
+    "pixels": [
+      1125,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006306/0000071493_OG.JPG",
+    "credit": "© 2009 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "measuredCm": [
+      {
+        "height": 26.2,
+        "width": 17.0,
+        "depth": 11.3
+      }
+    ],
+    "height": 0.262,
+    "width": 0.17
+  },
+  {
+    "id": 2745,
+    "n": "640",
+    "ark": "cl010005689",
+    "inv": "N 1594",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1295 年",
+      "1330–1295 BCE"
+    ],
+    "medium": [
+      "闪长岩",
+      "Diorite"
+    ],
+    "title": [
+      "伊梅内米佩特与塔梅鲁特坐像",
+      "Imenemipet and Tamerut seated together"
+    ],
+    "description": [
+      "两人并坐在带狮足的椅子上，颈间都戴着宽项圈。伊梅内米佩特把手放在大腿上，短裙前襟的褶纹与塔梅鲁特长裙上的细褶相呼应。",
+      "Imenemipet and Tamerut sit side by side on a chair with lion’s feet. Both wear broad collars. His hands rest on his thighs, and the folds of his kilt echo the pleats of her long dress."
+    ],
+    "pixels": [
+      1125,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000005689/0000071439_OG.JPG",
+    "credit": "© 2009 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "measuredCm": [
+      {
+        "height": 18.3,
+        "width": 11.0,
+        "depth": 10.3
+      }
+    ],
+    "height": 0.183,
+    "width": 0.11
+  }
+]

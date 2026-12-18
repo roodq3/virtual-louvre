@@ -1,0 +1,86 @@
+{
+  "cl010011609": [
+    {
+      "file": "cl010011609-2",
+      "label": [
+        "斜侧面",
+        "Three-quarter view"
+      ],
+      "pixels": [
+        1125,
+        1500
+      ],
+      "credit": "© 2006 High Museum of Art-Atlanta / Peter Harholdt",
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000011609/0000078338_OG.JPG"
+    }
+  ],
+  "cl010035431": [
+    {
+      "file": "cl010035431-10",
+      "label": [
+        "正壁",
+        "End wall"
+      ],
+      "pixels": [
+        1055,
+        1500
+      ],
+      "credit": "© 2014 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000035431/0000337211_OG.JPG"
+    },
+    {
+      "file": "cl010035431-57",
+      "label": [
+        "左壁",
+        "Left wall"
+      ],
+      "pixels": [
+        980,
+        1500
+      ],
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000035431/0000075922_OG.JPG"
+    },
+    {
+      "file": "cl010035431-58",
+      "label": [
+        "右壁",
+        "Right wall"
+      ],
+      "pixels": [
+        976,
+        1500
+      ],
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000035431/0000075923_OG.JPG"
+    }
+  ],
+  "cl010364403": [
+    {
+      "file": "cl010364403-1",
+      "label": [
+        "左侧",
+        "Left side"
+      ],
+      "pixels": [
+        1500,
+        1001
+      ],
+      "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000364403/0000571736_OG.JPG"
+    },
+    {
+      "file": "cl010364403-2",
+      "label": [
+        "俯瞰",
+        "View from above"
+      ],
+      "pixels": [
+        1500,
+        938
+      ],
+      "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000364403/0000571779_OG.JPG"
+    }
+  ]
+}

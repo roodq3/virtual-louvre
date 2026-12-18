@@ -1,0 +1,92 @@
+{
+  "cl010097635": [
+    {
+      "file": "cl010097635-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000097635/0000248323_OG.JPG",
+      "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+      "pixels": [
+        1125,
+        1500
+      ]
+    }
+  ],
+  "cl010101489": [
+    {
+      "file": "cl010101489-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000101489/0000868729_OG.JPG",
+      "credit": "© 2016 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        1491,
+        1500
+      ]
+    }
+  ],
+  "cl010111626": [
+    {
+      "file": "cl010111626-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000111626/0000234650_OG.JPG",
+      "credit": "© 2008 Musée du Louvre, Dist. GrandPalaisRmn / Martine Beck-Coppola",
+      "pixels": [
+        1500,
+        1126
+      ]
+    }
+  ],
+  "cl010113481": [
+    {
+      "file": "cl010113481-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113481/0000238174_OG.JPG",
+      "credit": "© Musée du Louvre / Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes",
+      "pixels": [
+        1281,
+        1500
+      ]
+    }
+  ],
+  "cl010114201": [
+    {
+      "file": "cl010114201-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000114201/0000326986_OG.JPG",
+      "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Jacques-Ernest Bulloz",
+      "pixels": [
+        1248,
+        864
+      ]
+    }
+  ],
+  "cl010114364": [
+    {
+      "file": "cl010114364-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000114364/0000244845_OG.JPG",
+      "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1353,
+        1500
+      ]
+    }
+  ]
+}

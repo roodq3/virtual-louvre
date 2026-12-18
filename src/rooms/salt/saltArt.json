@@ -1,0 +1,214 @@
+[
+  {
+    "id": 2731,
+    "n": "639",
+    "ark": "cl010007316",
+    "inv": "N 2289",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "年代有争议",
+      "Date debated"
+    ],
+    "medium": [
+      "彩绘石灰岩",
+      "Painted limestone"
+    ],
+    "title": [
+      "萨尔特头像",
+      "The Salt Head"
+    ],
+    "description": [
+      "短发贴着头部，双耳穿孔，颈部和肩膀保留了红褐色。雕刻家细致地刻出了眼睑、唇角与下颌的转折。这尊头像的年代一直有争议，学者曾提出中王国、阿肯那顿统治初期和近现代等不同看法。",
+      "The hair lies close to the head, the ears are pierced and reddish brown colour survives on the neck and shoulders. The lids, corners of the mouth and jaw are subtly modelled. Proposals for its date range from the Middle Kingdom and the early reign of Akhenaten to modern times."
+    ],
+    "pixels": [
+      1202,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007316/0000077648_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 33.3,
+        "width": 26.5,
+        "depth": 20.0
+      }
+    ],
+    "height": 0.33299999999999996,
+    "width": 0.265
+  },
+  {
+    "id": 2732,
+    "n": "639",
+    "ark": "cl010013444",
+    "inv": "E 3028",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1330–1295 年",
+      "1330–1295 BCE"
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "title": [
+      "手执生命符和权杖的国王",
+      "King holding an ankh and a sceptre"
+    ],
+    "description": [
+      "这块石灰岩浮雕来自萨卡拉的塞拉皮斯神庙地下墓道。国王戴王巾，手执生命符和长杖。上方的秃鹫展开翅膀，代表守护王权的女神奈赫贝特。",
+      "This limestone relief comes from the underground galleries of the Serapeum at Saqqara. The king wears a nemes headdress and holds an ankh and a long sceptre. A vulture spreads its wings above him, the form of the protective goddess Nekhbet."
+    ],
+    "pixels": [
+      960,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000013444/0000562855_OG.JPG",
+    "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 82.5,
+        "width": 37.5,
+        "thickness": 22.0
+      }
+    ],
+    "height": 0.825,
+    "width": 0.375
+  },
+  {
+    "id": 2733,
+    "n": "639",
+    "ark": "cl010010688",
+    "inv": "N 123",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1320–1295 年",
+      "1320–1295 BCE"
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "title": [
+      "佩戴假发的男子与手持花束的女子",
+      "Man in a wig and woman holding a bouquet"
+    ],
+    "description": [
+      "男子的假发分成层层叠叠的三角形发束，女子则戴着长假发和额带。两人之间垂直排列的象形文字，与衣袖上细密的褶线相映。",
+      "The man’s wig falls in tiers of triangular locks. The woman wears a long wig with a headband. Between the two, columns of hieroglyphs echo the fine lines of their pleated sleeves."
+    ],
+    "pixels": [
+      1500,
+      1265
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010688/0000341692_OG.JPG",
+    "credit": "© 2014 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 56.0,
+        "thickness": 6.2,
+        "width": 66.0
+      }
+    ],
+    "height": 0.56,
+    "width": 0.66
+  },
+  {
+    "id": 2734,
+    "n": "639",
+    "ark": "cl010032698",
+    "inv": "237",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1320–1295 年",
+      "1320–1295 BCE"
+    ],
+    "medium": [
+      "石灰岩，残留颜料",
+      "Limestone with traces of pigment"
+    ],
+    "title": [
+      "丧葬祭礼中的夫妇",
+      "Seated couple in a funerary scene"
+    ],
+    "description": [
+      "这块浮雕保留了并肩而坐的一对夫妇。男子握着短杖，女子头戴香膏锥、手持花束。两人身前倾斜的断口切过男子的身体，后方的面容和衣纹却仍很清晰。",
+      "A seated couple survives on this fragment. The man holds a short sceptre and the woman carries a bouquet and wears a perfume cone. A diagonal break cuts across the man’s body, leaving the faces and the folds of clothing clearly visible."
+    ],
+    "pixels": [
+      1333,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000032698/0001134943_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 41.2,
+        "width": 38.5
+      },
+      {
+        "width": 23.0
+      }
+    ],
+    "height": 0.41200000000000003,
+    "width": 0.385
+  },
+  {
+    "id": 2735,
+    "n": "639",
+    "ark": "cl010010974",
+    "inv": "N 125",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 1320–1295 年",
+      "1320–1295 BCE"
+    ],
+    "medium": [
+      "彩绘石灰岩",
+      "Painted limestone"
+    ],
+    "title": [
+      "手持权杖与莴苣的男子",
+      "Man holding a sceptre and a lettuce"
+    ],
+    "description": [
+      "男子腰间的褶裥向下展开，在身前形成扇面。他手握短杖和莴苣。左侧女子的身形小得多，假发上方可见香膏锥与莲花。",
+      "The pleats of the man’s kilt fan out in front of him. He holds a short sceptre and a lettuce. The woman on the left is shown on a much smaller scale, with a perfume cone and a lotus above her wig."
+    ],
+    "pixels": [
+      1500,
+      1389
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010974/0000059315_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 69.0,
+        "width": 73.0,
+        "thickness": 9.0
+      }
+    ],
+    "height": 0.69,
+    "width": 0.73
+  }
+]

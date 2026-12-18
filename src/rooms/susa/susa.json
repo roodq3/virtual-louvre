@@ -1,0 +1,502 @@
+[
+  {
+    "id": 650,
+    "ark": "cl010121485",
+    "inv": "SB 48",
+    "width": 0.75,
+    "height": 1.35,
+    "depth": 0.56,
+    "file": "650",
+    "label": [
+      "正面",
+      "Front"
+    ],
+    "ratio": 0.8,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000121485/0001202689_OG.JPG",
+    "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "pixels": [
+      1200,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "231",
+    "other": [
+      {
+        "file": "650-3",
+        "label": [
+          "侧面",
+          "Profile"
+        ],
+        "ratio": 0.8,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000121485/0001202764_OG.JPG",
+        "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1200,
+          1500
+        ]
+      },
+      {
+        "file": "650-5",
+        "label": [
+          "基座",
+          "Base"
+        ],
+        "ratio": 1.2733446519524618,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000121485/0001202766_OG.JPG",
+        "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1500,
+          1178
+        ]
+      },
+      {
+        "file": "650-8",
+        "label": [
+          "浮雕",
+          "Relief"
+        ],
+        "ratio": 1.2998266897746966,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000121485/0001202769_OG.JPG",
+        "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1500,
+          1154
+        ]
+      }
+    ]
+  },
+  {
+    "id": 651,
+    "ark": "cl010174448",
+    "inv": "SB 17",
+    "width": 0.71,
+    "height": 0.21,
+    "depth": 0.85,
+    "file": "651",
+    "label": [
+      "全貌",
+      "Overall"
+    ],
+    "ratio": 1.2195121951219512,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174448/0001202676_OG.JPG",
+    "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "pixels": [
+      1500,
+      1230
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "231",
+    "other": [
+      {
+        "file": "651-1",
+        "label": [
+          "铭文",
+          "Inscription"
+        ],
+        "ratio": 1.3979496738117427,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174448/0000226946_OG.JPG",
+        "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1500,
+          1073
+        ]
+      },
+      {
+        "file": "651-7",
+        "label": [
+          "俯视",
+          "From above"
+        ],
+        "ratio": 1.2096774193548387,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174448/0000226943_OG.JPG",
+        "credit": "© Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+        "pixels": [
+          1500,
+          1240
+        ]
+      }
+    ]
+  },
+  {
+    "id": 652,
+    "ark": "cl010174482",
+    "inv": "SB 54",
+    "width": 0.45,
+    "height": 1.06,
+    "depth": 0.46,
+    "file": "652",
+    "label": [
+      "正面",
+      "Front"
+    ],
+    "ratio": 0.7186666666666667,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174482/0000836505_OG.JPG",
+    "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1078,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "231",
+    "other": [
+      {
+        "file": "652-2",
+        "label": [
+          "侧面",
+          "Profile"
+        ],
+        "ratio": 0.722,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174482/0000836503_OG.JPG",
+        "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+        "pixels": [
+          1083,
+          1500
+        ]
+      },
+      {
+        "file": "652-1",
+        "label": [
+          "背面",
+          "Back"
+        ],
+        "ratio": 0.736,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174482/0000836498_OG.JPG",
+        "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+        "pixels": [
+          1104,
+          1500
+        ]
+      },
+      {
+        "file": "652-3",
+        "label": [
+          "斜侧面",
+          "Three-quarter"
+        ],
+        "ratio": 0.722,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174482/0000836504_OG.JPG",
+        "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+        "pixels": [
+          1083,
+          1500
+        ]
+      }
+    ]
+  },
+  {
+    "id": 653,
+    "ark": "cl010174483",
+    "inv": "SB 55",
+    "width": 0.47,
+    "height": 0.84,
+    "depth": 0.56,
+    "file": "653",
+    "label": [
+      "全貌",
+      "Overall"
+    ],
+    "ratio": 0.8,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174483/0001202692_OG.JPG",
+    "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "pixels": [
+      1200,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "231",
+    "other": [
+      {
+        "file": "653-19",
+        "label": [
+          "正面",
+          "Front"
+        ],
+        "ratio": 0.8,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174483/0000229515_OG.JPG",
+        "credit": "© 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+        "pixels": [
+          1200,
+          1500
+        ]
+      },
+      {
+        "file": "653-3",
+        "label": [
+          "侧面",
+          "Profile"
+        ],
+        "ratio": 0.7986666666666666,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174483/0001202771_OG.JPG",
+        "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1198,
+          1500
+        ]
+      },
+      {
+        "file": "653-4",
+        "label": [
+          "另一侧",
+          "Other side"
+        ],
+        "ratio": 0.7986666666666666,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174483/0001202772_OG.JPG",
+        "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1198,
+          1500
+        ]
+      }
+    ]
+  },
+  {
+    "id": 654,
+    "ark": "cl010174520",
+    "inv": "SB 98",
+    "width": 0.36,
+    "height": 0.5,
+    "depth": 0.94,
+    "file": "654",
+    "label": [
+      "侧面",
+      "Profile"
+    ],
+    "ratio": 1.2185215272136474,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174520/0001202664_OG.JPG",
+    "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "pixels": [
+      1500,
+      1231
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "231",
+    "other": [
+      {
+        "file": "654-4",
+        "label": [
+          "另一侧",
+          "Other side"
+        ],
+        "ratio": 1.4910536779324055,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174520/0000230991_OG.JPG",
+        "credit": "© 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+        "pixels": [
+          1500,
+          1006
+        ]
+      },
+      {
+        "file": "654-1",
+        "label": [
+          "狮首",
+          "Head"
+        ],
+        "ratio": 1.2185215272136474,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174520/0001202732_OG.JPG",
+        "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1500,
+          1231
+        ]
+      },
+      {
+        "file": "654-3",
+        "label": [
+          "正前方",
+          "Front view"
+        ],
+        "ratio": 1.2096774193548387,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174520/0000230990_OG.JPG",
+        "credit": "© 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+        "pixels": [
+          1500,
+          1240
+        ]
+      }
+    ]
+  },
+  {
+    "id": 655,
+    "ark": "cl010174521",
+    "inv": "SB 99",
+    "width": 0.41,
+    "height": 0.48,
+    "depth": 1.06,
+    "file": "655",
+    "label": [
+      "侧面",
+      "Profile"
+    ],
+    "ratio": 1.2195121951219512,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174521/0001202665_OG.JPG",
+    "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "pixels": [
+      1500,
+      1230
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "231",
+    "other": [
+      {
+        "file": "655-3",
+        "label": [
+          "另一侧",
+          "Other side"
+        ],
+        "ratio": 1.3345195729537367,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174521/0000230996_OG.JPG",
+        "credit": "© 2008 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+        "pixels": [
+          1500,
+          1124
+        ]
+      },
+      {
+        "file": "655-1",
+        "label": [
+          "狮首",
+          "Head"
+        ],
+        "ratio": 1.2195121951219512,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174521/0001202733_OG.JPG",
+        "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1500,
+          1230
+        ]
+      },
+      {
+        "file": "655-5",
+        "label": [
+          "正面",
+          "Front"
+        ],
+        "ratio": 0.7153333333333334,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174521/0000230993_OG.JPG",
+        "credit": "© Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+        "pixels": [
+          1073,
+          1500
+        ]
+      }
+    ]
+  },
+  {
+    "id": 656,
+    "ark": "cl010174596",
+    "inv": "SB 6",
+    "width": 0.41,
+    "height": 0.57,
+    "depth": 0.65,
+    "file": "656",
+    "label": [
+      "全貌",
+      "Overall"
+    ],
+    "ratio": 0.8,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174596/0001202694_OG.JPG",
+    "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "pixels": [
+      1200,
+      1500
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "231",
+    "other": [
+      {
+        "file": "656-4",
+        "label": [
+          "浮雕",
+          "Relief"
+        ],
+        "ratio": 0.776,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174596/0000229746_OG.JPG",
+        "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / RMN Agence photo",
+        "pixels": [
+          1164,
+          1500
+        ]
+      },
+      {
+        "file": "656-2",
+        "label": [
+          "铭文",
+          "Inscription"
+        ],
+        "ratio": 1.345291479820628,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174596/0000229744_OG.JPG",
+        "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1500,
+          1115
+        ]
+      }
+    ]
+  },
+  {
+    "id": 657,
+    "ark": "cl010180406",
+    "inv": "SB 172",
+    "width": 0.55,
+    "height": 0.519,
+    "depth": 0.66,
+    "file": "657",
+    "label": [
+      "全貌",
+      "Overall"
+    ],
+    "ratio": 1.25,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000180406/0001202677_OG.JPG",
+    "credit": "© 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "pixels": [
+      1500,
+      1200
+    ],
+    "lic": "Louvre · usage privé / personal use",
+    "n": "231",
+    "other": [
+      {
+        "file": "657-5",
+        "label": [
+          "侧面",
+          "Profile"
+        ],
+        "ratio": 1.272264631043257,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000180406/0000229634_OG.JPG",
+        "credit": "© 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+        "pixels": [
+          1500,
+          1179
+        ]
+      },
+      {
+        "file": "657-1",
+        "label": [
+          "俯视",
+          "From above"
+        ],
+        "ratio": 1.3345195729537367,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000180406/0000232671_OG.JPG",
+        "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1500,
+          1124
+        ]
+      },
+      {
+        "file": "657-3",
+        "label": [
+          "铭文",
+          "Inscription"
+        ],
+        "ratio": 1.3345195729537367,
+        "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000180406/0000232675_OG.JPG",
+        "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "pixels": [
+          1500,
+          1124
+        ]
+      }
+    ]
+  }
+]

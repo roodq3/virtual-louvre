@@ -1,0 +1,86 @@
+[
+  {
+    "id": 2515,
+    "n": "621",
+    "ark": "cl010066623",
+    "inv": "RF 1963 4",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "让·洛朗·莫尼耶",
+      "Jean Laurent Mosnier"
+    ],
+    "date": [
+      "1787 年",
+      "1787"
+    ],
+    "medium": [
+      "布面油画",
+      "Oil on canvas"
+    ],
+    "title": [
+      "布勒特伊男爵肖像",
+      "Portrait of the Baron de Breteuil"
+    ],
+    "description": [
+      "让·洛朗·莫尼耶在 1787 年画下了这位路易十六时期的外交官与大臣。浅蓝色绶带斜过深色礼服，金线刺绣在袖口与衣襟上闪光。男爵一手伸向桌上的文书，目光却转向画外。",
+      "Jean Laurent Mosnier painted this diplomat and minister of Louis XVI in 1787. A pale blue sash crosses his dark coat, with glints of gold embroidery along the cuffs and front. One hand reaches towards the papers on the table while his gaze turns out of the picture."
+    ],
+    "pixels": [
+      1162,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066623/0000139727_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "measuredCm": [
+      {
+        "height": 146.5,
+        "width": 114
+      }
+    ],
+    "height": 1.465,
+    "width": 1.14
+  },
+  {
+    "id": 2516,
+    "n": "621",
+    "ark": "cl010113966",
+    "inv": "OA 44",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "约翰·弗里德里希·贝尔",
+      "Johann Friedrich Beer"
+    ],
+    "date": [
+      "约 1779 年",
+      "c. 1779"
+    ],
+    "medium": [
+      "彩绘鎏金铜",
+      "Painted and gilded copper"
+    ],
+    "title": [
+      "特申和约纪念物",
+      "Monument commemorating the Peace of Teschen"
+    ],
+    "description": [
+      "约翰·弗里德里希·贝尔将彩绘鎏金铜制成一只展翅的双头鹰。鹰身和羽翼间嵌有十幅微型画，其中九幅是肖像。叶卡捷琳娜二世、玛丽亚·特蕾西亚与路易十六等人的形象汇聚在这件纪念 1779 年特申和约的作品上。",
+      "Johann Friedrich Beer shaped painted and gilded copper into a double-headed eagle with outspread wings. Its body and feathers carry ten miniatures, nine of them portraits. Catherine II, Maria Theresa and Louis XVI appear among the figures assembled to commemorate the Peace of Teschen in 1779."
+    ],
+    "pixels": [
+      1124,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113966/0000800763_OG.JPG",
+    "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+    "measuredCm": [
+      {
+        "height": 36,
+        "width": 19.7,
+        "thickness": 2.1
+      }
+    ],
+    "height": 0.36,
+    "width": 0.19699999999999998,
+    "thickness": 0.021
+  }
+]

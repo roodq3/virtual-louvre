@@ -1,0 +1,43 @@
+[
+  {
+    "id": 2565,
+    "n": "624",
+    "ark": "cl010111210",
+    "inv": "OA 11930",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "圣巴巴拉皇家挂毯厂，依弗朗西斯科·德·戈雅画稿",
+      "Royal Tapestry Factory of Santa Bárbara, after Francisco de Goya"
+    ],
+    "date": [
+      "约 1777–1778 年",
+      "c. 1777–1778"
+    ],
+    "medium": [
+      "羊毛、丝线，低经织机织造",
+      "Wool and silk, low-warp tapestry"
+    ],
+    "title": [
+      "新客栈前的斗殴",
+      "The Fight at the New Inn"
+    ],
+    "description": [
+      "左侧桌上的纸牌点出了冲突的起因。牌手已经扭打成一团，马车旁有人正要上前劝架。马德里圣巴巴拉皇家挂毯厂约在 1777 至 1778 年间依照戈雅的画稿织成这幅挂毯。",
+      "Playing cards left on the table at the left hint at the cause of the quarrel. The players grapple as a man beside the cart prepares to intervene. The Royal Tapestry Factory of Santa Bárbara in Madrid wove this scene after a design by Goya around 1777–1778."
+    ],
+    "pixels": [
+      1500,
+      938
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000111210/0000239581_OG.JPG",
+    "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "measuredCm": [
+      {
+        "height": 285.0,
+        "length": 479.0
+      }
+    ],
+    "height": 2.85,
+    "length": 4.79
+  }
+]

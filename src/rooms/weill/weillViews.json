@@ -1,0 +1,32 @@
+{
+  "cl010100933": [
+    {
+      "file": "cl010100933-0",
+      "label": [
+        "桌底的馆藏号",
+        "Inventory number beneath the table"
+      ],
+      "pixels": [
+        1500,
+        1500
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000100933/0001169611_OG.JPG",
+      "credit": "© 2022 Musée du Louvre / Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes"
+    }
+  ],
+  "cl010114662": [
+    {
+      "file": "cl010114662-0",
+      "label": [
+        "馆藏图",
+        "Museum photograph"
+      ],
+      "pixels": [
+        589,
+        933
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000114662/0000178355_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Photographe inconnu"
+    }
+  ]
+}

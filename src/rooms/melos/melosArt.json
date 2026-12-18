@@ -1,0 +1,174 @@
+[
+  {
+    "id": 1733,
+    "n": "345",
+    "ark": "cl010278264",
+    "inv": "MNC 926",
+    "width": 0.56,
+    "height": 0.8,
+    "depth": 0.32,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "可能出自小亚细亚或希腊",
+      "Possibly Asia Minor or Greece"
+    ],
+    "date": [
+      "可能为公元 2 世纪",
+      "Possibly 2nd century AD"
+    ],
+    "title": [
+      "披流苏斗篷的哀悼女子",
+      "Mourning woman in a fringed mantle"
+    ],
+    "description": [
+      "女子将一只手臂横在腹前，紧攥垂下的披衣。另一条手臂弯起，右手已经缺失。雕刻家用细密的衣褶和成束的流苏，引导目光从肩膀移到腰间。",
+      "One arm crosses the woman’s waist, gathering the mantle in a tight grip. The other arm bends upwards. The right hand is missing. The folds across the chest lead the eye down to bunches of fringe below the hand."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000278264/0001039610_OG.JPG",
+    "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 80.0,
+        "width": 56.0,
+        "thickness": 32.0
+      }
+    ]
+  },
+  {
+    "id": 1734,
+    "n": "345",
+    "ark": "cl010279152",
+    "inv": "MR 235",
+    "width": 0.59,
+    "height": 0.95,
+    "depth": 0.46,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "提洛岛",
+      "Delos"
+    ],
+    "date": [
+      "约公元前 100 年",
+      "Around 100 BC"
+    ],
+    "title": [
+      "伊诺波斯像，或为亚历山大大帝",
+      "The Inopos, possibly Alexander the Great"
+    ],
+    "description": [
+      "额前的发绺高高翻起，头部微微倾斜。这些特征让人联想到亚历山大大帝的肖像。胸像左侧尚有接合面，提示这块帕罗斯大理石曾与另一部分相连。",
+      "Swept-up locks above the forehead and a slight inclination of the head recall portraits of Alexander the Great. A joining surface on the left of the torso shows where this piece of Parian marble met another section."
+    ],
+    "medium": [
+      "帕罗斯大理石",
+      "Parian marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000279152/0000624946_OG.JPG",
+    "credit": "© 1999 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1120,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 95.0,
+        "width": 59.0,
+        "depth": 46.0
+      }
+    ]
+  },
+  {
+    "id": 1735,
+    "n": "345",
+    "ark": "cl010276851",
+    "inv": "MND 175",
+    "width": 0.18,
+    "height": 0.35,
+    "depth": 0.23,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "阿纳菲岛",
+      "Anaphe"
+    ],
+    "date": [
+      "可能为公元前 3 世纪后半叶",
+      "Possibly second half of the 3rd century BC"
+    ],
+    "title": [
+      "蒙头女子头像",
+      "Head of a veiled woman"
+    ],
+    "description": [
+      "头发从中间分开，沿两鬓起伏。面纱顺着后脑垂下，在颈部围出一道弧线。颈下留有安装用的榫头，背面还能看到齿凿留下的痕迹。",
+      "Hair parted in the middle ripples over the temples. A veil falls from the crown in a curve behind the neck. A projection at the base fitted into a statue, and the back still bears marks from a toothed chisel."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276851/0000624435_OG.JPG",
+    "credit": "© 1999 Musée du Louvre, Dist. GrandPalaisRmn / Christian Larrieu",
+    "pixels": [
+      1241,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 35.0,
+        "width": 18.0,
+        "depth": 23.0
+      }
+    ]
+  },
+  {
+    "id": 1736,
+    "n": "345",
+    "ark": "cl010278265",
+    "inv": "Ma 4715",
+    "width": 0.53,
+    "height": 0.825,
+    "depth": 0.34,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "可能出自小亚细亚或希腊",
+      "Possibly Asia Minor or Greece"
+    ],
+    "date": [
+      "可能为公元 1 至 2 世纪",
+      "Possibly 1st–2nd century AD"
+    ],
+    "title": [
+      "双臂裹在披衣中的哀悼女子",
+      "Mourner wrapped in a mantle"
+    ],
+    "description": [
+      "披衣从肩头层层垂下，一条手臂将布料压在腰间。衣褶随手肘的弯折转向。腰部有平整的接合面，原来在这里与另一块石料雕成的下身相连。",
+      "The mantle falls in loops from the shoulders. One arm pins the fabric to the waist, changing the direction of the folds at the elbow. A joint at the waist once connected this torso to the separately carved lower body."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000278265/0000454798_OG.JPG",
+    "credit": "© 2010 Musée du Louvre / Département des Antiquités grecques, étrusques et romaines",
+    "pixels": [
+      602,
+      910
+    ],
+    "measuredCm": [
+      {
+        "height": 82.5,
+        "width": 53.0,
+        "thickness": 34.0
+      }
+    ]
+  }
+]

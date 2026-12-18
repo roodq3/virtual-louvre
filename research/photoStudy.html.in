@@ -1,0 +1,223 @@
+<!doctype html>
+<!-- {{room}}. Internal photo study. Independent from the visitor guide. -->
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}} · {{room}} 厅陈列核对</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#2d2926;--muted:#706b60;--paper:#f6f3ed;--wine:#752d28;--line:#d8cfc2}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 system-ui,"Noto Sans SC",sans-serif}
+header,main{max-width:1450px;padding:0 3vw;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:18px;gap:10px}
+header i{color:var(--wine);font:italic 22px Georgia,serif}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,"Noto Serif SC",serif;font-weight:500}
+h1{font-size:30px;letter-spacing:.08em}h2{font-size:23px}h3{font-size:19px;margin-top:12px}
+small,footer{color:var(--muted);font-size:13px}
+button,a{font:inherit;cursor:pointer;color:var(--wine)}
+button{border:1px solid var(--line);background:none;padding:5px 12px;border-radius:4px}
+button:hover{background:#ede5d8}button:focus-visible,a:focus-visible{outline:3px solid #b87423;outline-offset:2px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+button[aria-pressed=true]{background:var(--wine);color:#fff;border-color:var(--wine)}
+section{display:grid;grid-template-columns:minmax(0,1fr) minmax(315px,31%);gap:22px;align-items:start}
+#viewport{background:#1e1814;overflow:auto;height:clamp(450px,62vh,840px);display:flex;border-radius:4px}
+#picture{position:relative;flex:none;margin:auto}
+#picture img{display:block;width:100%}
+.pin{position:absolute;padding:0;transform:translate(-50%,-50%);width:19px;height:19px;border-radius:50%;font:600 11px/17px system-ui;background:#fff8ea;color:#422d1e;border:1px solid #513c28;box-shadow:0 1px 5px #271f19ab}
+.pin:hover,.pin[aria-pressed=true]{z-index:2;outline:2px solid #fff;outline-offset:2px;background:var(--wine);color:white}
+#viewport.hide .pin{display:none}
+.tools, .topline{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.tools{margin:9px 0}.tools button{padding:3px 11px}
+aside{background:#fffdfa;border:1px solid var(--line);padding:16px 20px;min-height:450px;border-radius:4px}
+#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(36px,1fr));gap:4px;margin:12px 0}
+#choices button{font-size:14px;padding:3px 5px}
+#info{border-top:1px solid var(--line);padding-top:12px}
+#info b,.topline b{color:var(--wine)}
+#info p{margin:8px 0}#info article{border-bottom:1px solid var(--line);padding:2px 0 12px}
+#info article:last-child{border:0}
+summary{cursor:pointer;color:var(--wine)}details{margin-top:7px}
+#evidence{padding:20px 0 34px;border-top:1px solid var(--line);margin-top:24px;grid-template-columns:1fr 1fr;gap:4vw}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;font-variant-numeric:tabular-nums;margin:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:4px 6px}th:first-child,td:first-child{text-align:left}
+#evidence p{margin:6px 0 12px}
+footer{border-top:1px solid var(--line);padding:14px 0 32px}
+section>*{min-width:0;overflow-wrap:anywhere}@media(max-width:860px){section,#evidence{grid-template-columns:minmax(0,1fr)}header{align-items:start;flex-direction:column}#viewport{height:55vh;min-height:280px}aside{min-height:auto}h1{font-size:26px}.pin{width:16px;height:16px;font-size:10px;line-height:14px}}
+
+#catalogue{border-top:1px solid var(--line);padding:20px 0 28px}
+#catalogue input{font:inherit;color:var(--ink);background:white;border:1px solid var(--line);border-radius:4px;padding:6px 12px;width:min(100%,360px)}
+#findings{max-height:490px;overflow:auto;margin:12px 0}
+#findings details{background:#fffdfa;padding:10px 13px;overflow-wrap:anywhere}
+#findings details[open]{border-left:3px solid var(--wine)}
+#findings p{margin:6px 0;max-width:86ch}
+#findings small{display:block;margin:6px 0}
+#findings a{margin-right:16px}#findings button{margin:3px}
+</style>
+<header><div><small>叙利馆 · 一层　/　陈列核对资料</small><h1>{{room}}　{{title}}</h1></div><i>{{subtitle}}</i></header>
+<main>
+<nav aria-label="切换现场照片"></nav>
+<section>
+<div>
+<div id="viewport"><div id="picture"><img alt="" id="photo" draggable="false"></div></div>
+<div class="tools">
+<div><button id="zoomout" aria-label="缩小">−</button> <button id="fit">适应画面</button> <button id="zoomin" aria-label="放大">＋</button> <button id="marks">隐藏标记</button></div>
+<small id="date"></small>
+</div>
+<small id="credit"></small>
+</div>
+<aside>
+<div class="topline"><b id="type"></b><small id="number"></small></div>
+<div id="choices" aria-label="照片取点编号"></div>
+<div id="info" aria-live="polite"></div>
+</aside>
+</section>
+<!--evidence-->
+<div id="catalogue">
+<div class="topline"><h2>双语导读索引　<small id="count" aria-live="polite"></small></h2>
+<input type="search" id="q" placeholder="搜作品名、馆藏号或 ARK" aria-label="搜作品名、馆藏号或 ARK"></div>
+<small>下列 {{count}} 条来自 2025 年 6 月展厅档案。点开名称可查看导读、照片取点和已有的馆方原图链接。</small>
+<div id="findings"></div></div>
+<footer>内部研究资料 · {{photos}} 幅现场照片，{{pins}} 个辨认点。编号是本页取点顺序，成对物件并列候选编号。图像版权及作者见各图下方。照片、说明和计算结果可离线使用，打开馆方原图或来源时需要联网。</footer>
+</main>
+<script>
+const data=/*DATA*/
+const $=id=>document.getElementById(id),view=$('viewport'),picture=$('picture'),img=$('photo')
+let photo,points,active=0,zoom=1
+function tag(parent,name,text,css){
+ const e=document.createElement(name)
+ if(css)e.className=css
+ e.textContent=text
+ parent.appendChild(e)
+ return e
+}
+function link(parent,text,url){
+ const a=tag(parent,'a',text)
+ a.href=url
+ a.target='_blank'
+ a.rel='noopener noreferrer'
+ return a
+}
+function choose(i,recenter=true){
+ active=i
+ const p=points[i],el=$('info')
+ for(const s of ['#choices button','.pin'])document.querySelectorAll(s).forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ el.replaceChildren()
+ tag(el,'b',p.部位)
+ tag(el,'p',p.取点特征)
+ tag(el,'small',p.核对情况+'　·　取点 ('+p.x+', '+p.y+')')
+ const ids=p.ARK.split('|')
+ if(ids.length>1)tag(el,'p','下列编号为同组候选，现有照片不足以确定单件编号。')
+ for(const [index,id] of ids.entries()){
+  const w=data.records[id],a=tag(el,'article','')
+  if (!w) {
+   const chair=data.chairs[id]
+   link(a,chair.馆藏号+' ↗','https://collections.louvre.fr/ark:/53355/'+id)
+   tag(a,'p',chair.复核位置==='non exposé'?'复核时未展出':'复核时列在 617 厅')
+   link(a,'查看椅背图版 ↗',chair.图像)
+   tag(a,'small',chair.署名)
+   continue
+  }
+  tag(a,'h3',w.中文名称)
+  link(a,w.馆藏号+' ↗',w.馆方档案)
+  if(index===0 || w.中文导读!==data.records[ids[0]].中文导读){
+   tag(a,'p',w.中文导读)
+   const det=tag(a,'details','')
+   tag(det,'summary',w.英文名称)
+   tag(det,'p',w.英文导读).lang='en'
+  }
+ }
+ if(recenter&&zoom>1)center()
+}
+function center(){
+ const p=points[active]
+ view.scrollLeft=picture.clientWidth*p.x/photo.宽像素-view.clientWidth/2
+ view.scrollTop=picture.clientHeight*p.y/photo.高像素-view.clientHeight/2
+}
+function size(){
+ const ratio=photo.宽像素/photo.高像素
+ picture.style.width=Math.min(view.clientWidth,view.clientHeight*ratio)*zoom+'px'
+ picture.style.aspectRatio=ratio
+ $('fit').textContent=zoom===1?'适应画面':Math.round(100*zoom)+'% · 还原'
+ center()
+}
+function render(n){
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',n===i))
+ photo=data.views[n]
+ points=data.points.filter(p=>p.照片编号===photo.照片编号)
+ active=0
+ zoom=1
+ img.alt=photo.内容
+ img.width=+photo.宽像素
+ img.height=+photo.高像素
+ img.style.height='auto'
+ img.src=photo.image
+ $('type').textContent=photo.内容
+ $('number').textContent=points.length+' 处取点'
+ $('date').textContent=photo.拍摄日期+'　·　'+photo.宽像素+' × '+photo.高像素
+ $('credit').textContent=photo.作者或版权字段+(photo.许可标记?' · '+photo.许可标记:'')+'　'
+ link($('credit'),'原始出处 ↗',(n||data.dials)?photo.页面:photo.图像)
+ if (photo.许可标记==='CC BY 2.0') link($('credit'),'　许可 ↗','https://creativecommons.org/licenses/by/2.0/')
+ if (photo.许可标记==='CC BY-SA 2.0') link($('credit'),'　许可 ↗','https://creativecommons.org/licenses/by-sa/2.0/')
+ $('choices').replaceChildren()
+ picture.querySelectorAll('button').forEach(b=>b.remove())
+ points.forEach((p,i)=>{
+  const name=p.部位+'　'+p.馆藏号
+  const pin=tag(picture,'button',i+1,'pin')
+  pin.title=name
+  pin.setAttribute('aria-label',(i+1)+' '+name)
+  pin.style.left=p.x/photo.宽像素*100+'%'
+  pin.style.top=p.y/photo.高像素*100+'%'
+  pin.onclick=()=>choose(i,false)
+  const b=tag($('choices'),'button',i+1)
+  b.title=name
+  b.setAttribute('aria-label',(i+1)+' '+name)
+  b.onclick=()=>choose(i)
+ })
+ size()
+ choose(0)
+}
+data.views.forEach((v,i)=>{tag(document.querySelector('nav'),'button',v.标签).onclick=()=>render(i)})
+$('fit').onclick=()=>{zoom=1;size()}
+$('zoomin').onclick=()=>{zoom=Math.min(4,zoom*1.5);size()}
+$('zoomout').onclick=()=>{zoom=Math.max(1,zoom/1.5);size()}
+$('marks').onclick=()=>{$('marks').textContent=view.classList.toggle('hide')?'显示标记':'隐藏标记'}
+function catalogue(){
+ const dest=$('findings')
+ dest.replaceChildren()
+ let n=0
+ const clean=s=>s.toLowerCase().replace(/\s+/g,'')
+ const term=clean($('q').value)
+ for(const [id,w] of Object.entries(data.records)){
+  if(term&&![id,w.中文名称,w.英文名称,w.位置,w.馆藏号].some(x=>clean(x).includes(term))) continue
+  const det=tag(dest,'details','')
+  tag(det,'summary',[w.位置,w.馆藏号,w.中文名称,w.英文名称].join('　·　'))
+  tag(det,'p',w.中文导读)
+  tag(det,'p',w.英文导读).lang='en'
+  link(det,'馆方档案 ↗',w.馆方档案)
+  if(w.图版) link(det,'查看原图 ↗',w.图版)
+  tag(det,'small',w.署名)
+  for(const [i,v] of data.views.entries()){
+   const points=data.points.filter(p=>p.照片编号===v.照片编号)
+   for(const [j,p] of points.entries()){
+    if(!p.ARK.split('|').includes(id))continue
+    const b=tag(det,'button',document.querySelectorAll('nav button')[i].textContent+' · '+(j+1))
+    b.onclick=()=>{
+     render(i)
+     choose(j)
+     view.classList.remove('hide')
+     $('marks').textContent='隐藏标记'
+     document.querySelector('nav').scrollIntoView({block:'start'})
+    }
+   }
+  }
+  n++
+ }
+ $('count').textContent=n+' / '+Object.keys(data.records).length+' 条'
+ if(!n)tag(dest,'p','未找到匹配的作品，请尝试另一个名称或馆藏号。')
+ dest.scrollTop=0
+}
+$('q').oninput=catalogue
+catalogue()
+render(0)
+window.addEventListener('resize',size)
+</script>
+</html>
+

@@ -1,0 +1,2017 @@
+[
+  {
+    "id": 800,
+    "n": "700",
+    "ark": "cl010059198",
+    "inv": "INV 4885",
+    "width": 2.66,
+    "height": 3.49,
+    "frame": [
+      2.926,
+      3.756
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "泰奥多尔·籍里柯",
+        "Théodore Géricault"
+      ],
+      "1812",
+      "冲锋的帝国近卫军骑兵军官",
+      "An Officer of the Imperial Guard Charging",
+      "军官在疾驰的马上回身，肩膀与马颈朝向相反的方向。籍里柯用这股扭转的力量，把一幅骑马肖像变成了瞬息万变的场景。",
+      "The officer twists in the saddle, turning his shoulders away from the curve of the horse’s neck. Géricault uses this opposing movement to give an equestrian portrait the urgency of a passing instant.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059198/0000772153_OG.JPG",
+    "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1168,
+      1500
+    ]
+  },
+  {
+    "id": 802,
+    "n": "700",
+    "ark": "cl010059200",
+    "inv": "INV 4886",
+    "width": 2.94,
+    "height": 3.58,
+    "frame": [
+      3.206,
+      3.846
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "泰奥多尔·籍里柯",
+        "Théodore Géricault"
+      ],
+      "1814",
+      "负伤离阵的胸甲骑兵",
+      "A Wounded Cuirassier Leaving the Field",
+      "骑兵下马，牵着坐骑沿陡坡缓缓走下。头盔和胸甲反射着天光，他却把脸转回身后，望向远处的烟尘。",
+      "The dismounted rider leads his horse down a steep incline. Light catches his helmet and breastplate as he turns back towards the smoke in the distance.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059200/0000772154_OG.JPG",
+    "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1228,
+      1500
+    ]
+  },
+  {
+    "id": 803,
+    "n": "700",
+    "ark": "cl010060739",
+    "inv": "INV 20540",
+    "width": 3.09,
+    "height": 2.39,
+    "frame": [
+      3.42,
+      2.73
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗朗索瓦·约瑟夫·海姆",
+        "François-Joseph Heim"
+      ],
+      "1817",
+      "雅各看到约瑟染血的衣袍",
+      "Joseph’s Bloodstained Coat Brought to Jacob",
+      "约瑟的兄弟们带回染血的衣袍，让父亲以为儿子已经遇害。画家用向外伸展的手臂和向内俯下的身体，表现消息在人群中引起的震动。",
+      "Joseph’s brothers bring back a bloodstained garment to make their father believe his son is dead. Outstretched arms and bending figures carry the shock of the news through the group.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060739/0000846245_OG.JPG",
+    "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1500,
+      1170
+    ]
+  },
+  {
+    "id": 804,
+    "n": "700",
+    "ark": "cl010060951",
+    "inv": "INV 6631",
+    "width": 2.73,
+    "height": 2.18,
+    "frame": [
+      3.07,
+      2.54
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "阿希尔·埃特纳·米沙隆",
+        "Achille Etna Michallon"
+      ],
+      "1821",
+      "忒修斯追逐半人马的风景",
+      "Landscape with Theseus Pursuing the Centaurs",
+      "高大的树木在河谷两侧形成深色的边框。神话中的追逐只占画面很小的一角，目光沿水流一路深入明亮的远山。",
+      "Tall trees frame the river valley in shadow. The mythical pursuit occupies only a fraction of the canvas, while the river draws the eye towards the sunlit mountains.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060951/0000767633_OG.JPG",
+    "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1500,
+      1192
+    ]
+  },
+  {
+    "id": 805,
+    "n": "700",
+    "ark": "cl010062510",
+    "inv": "INV 7338",
+    "width": 1.66,
+    "height": 2.78,
+    "frame": [
+      2.08,
+      3.125
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮埃尔·保罗·普吕东",
+        "Pierre-Paul Prud’hon"
+      ],
+      "1822",
+      "十字架下的抹大拉与圣母",
+      "Christ on the Cross with Mary Magdalene and the Virgin",
+      "狭长的画布上，一束光勾勒出基督的身体。画面下方，两位哀悼者的衣褶渐渐隐入笼罩四周的夜色。",
+      "On this tall canvas a shaft of light picks out the body of Christ. Below, the folds of the two mourners’ garments gradually disappear into the surrounding darkness.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062510/0000772150_OG.JPG",
+    "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1011,
+      1500
+    ]
+  },
+  {
+    "id": 807,
+    "n": "700",
+    "ark": "cl010062901",
+    "inv": "RF 1982 75",
+    "width": 2.22,
+    "height": 2.89,
+    "frame": [
+      2.53,
+      3.18
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "保罗·德拉罗什",
+        "Paul Delaroche"
+      ],
+      "1848",
+      "波拿巴翻越阿尔卑斯山",
+      "Bonaparte Crossing the Alps",
+      "德拉罗什把波拿巴裹在厚重的外套里，让他骑着骡子走在狭窄的山路上。前方引路人低头前行，衬出积雪和严寒带来的艰辛。",
+      "Delaroche shows Bonaparte wrapped in a heavy coat and riding a mule along a narrow mountain track. The bowed figure of the guide conveys the effort of the snowy crossing.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062901/0000561997_OG.JPG",
+    "credit": "© 2016 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1159,
+      1500
+    ]
+  },
+  {
+    "id": 808,
+    "n": "700",
+    "ark": "cl010062961",
+    "inv": "RF 359",
+    "width": 1.96,
+    "height": 1.35,
+    "frame": [
+      2.4,
+      1.77
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "欧仁·德拉克洛瓦",
+        "Eugène Delacroix"
+      ],
+      "1840",
+      "唐璜遇难",
+      "The Shipwreck of Don Juan",
+      "小艇在翻涌的海面上起伏，幸存者挤在船舱中央。德拉克洛瓦取材于拜伦的长诗，让贴近海面的天空加重了孤舟的压迫感。",
+      "Survivors crowd together in a boat tossed on a restless sea. Drawing on Byron’s poem, Delacroix presses the sky down towards the water, heightening the sense of confinement.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062961/0000134386_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      1500,
+      1012
+    ]
+  },
+  {
+    "id": 809,
+    "n": "700",
+    "ark": "cl010063644",
+    "inv": "RF 410",
+    "width": 1.96,
+    "height": 2.55,
+    "frame": [
+      2.357,
+      3.016
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "泰奥多尔·夏塞里奥",
+        "Théodore Chassériau"
+      ],
+      "1839",
+      "浴中的苏珊娜",
+      "Susanna at Her Bath",
+      "苏珊娜停下梳洗，回过头来。夏塞里奥让枝叶和石块在人物周围形成一圈阴影，暗示花园深处窥视她的目光。",
+      "Susanna pauses at her bath and turns her head. Chassériau surrounds her with shadows cast by foliage and rocks, hinting at the eyes watching from the garden.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063644/0000355258_OG.JPG",
+    "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1135,
+      1500
+    ]
+  },
+  {
+    "id": 810,
+    "n": "700",
+    "ark": "cl010064361",
+    "inv": "RF 1973 29",
+    "width": 2.8,
+    "height": 3.43,
+    "frame": [
+      3.066,
+      3.696
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安托万·让·格罗",
+        "Antoine-Jean Gros"
+      ],
+      "1808–1812",
+      "若阿尚·缪拉骑马像",
+      "Joachim Murat on Horseback",
+      "格罗用华丽的制服和跃动的坐骑表现缪拉的骑兵将领身份。马首下垂的弧线与骑手挺拔的身姿构成对照。",
+      "Gros evokes Murat’s career as a cavalry commander through his elaborate uniform and spirited mount. The downward curve of the horse’s head sets off the rider’s upright posture.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064361/0001246435_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1228,
+      1500
+    ]
+  },
+  {
+    "id": 811,
+    "n": "700",
+    "ark": "cl010064747",
+    "inv": "INV 7077",
+    "width": 1.02,
+    "height": 1.29,
+    "frame": [
+      1.33,
+      1.58
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "阿马布尔·路易·克洛德·帕涅斯",
+        "Amable Louis Claude Pagnest"
+      ],
+      "1817",
+      "南特伊·拉诺维尔骑士肖像",
+      "The Chevalier de Nanteuil-Lanorville",
+      "白色领巾和浅色的头发围住老人的脸，绿色外套融入暗沉的背景。柔和的侧光照出眼睑和嘴角细微的起伏。",
+      "A white cravat and pale hair frame the sitter’s face, while his green coat recedes into the muted background. Soft light traces the contours of his eyelids and mouth.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064747/0001015354_OG.JPG",
+    "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1200,
+      1500
+    ]
+  },
+  {
+    "id": 812,
+    "n": "700",
+    "ark": "cl010064853",
+    "inv": "INV 4740",
+    "width": 2.28,
+    "height": 2.04,
+    "frame": [
+      2.715,
+      2.405
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗朗索瓦·热拉尔",
+        "François Gérard"
+      ],
+      "1825",
+      "达夫尼斯与克洛伊",
+      "Daphnis and Chloe",
+      "两位年轻的牧人依偎在林间的水边。热拉尔借用古希腊作家朗戈斯的爱情故事，让相互靠近的身影在树荫下连成一体。",
+      "Two young shepherds sit close together by water in a wooded landscape. Gérard draws on the ancient romance by Longus, joining their silhouettes in the shade of the trees.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064853/0000134257_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "pixels": [
+      1500,
+      1327
+    ]
+  },
+  {
+    "id": 813,
+    "n": "700",
+    "ark": "cl010065580",
+    "inv": "RF 96",
+    "width": 3.0,
+    "height": 2.035,
+    "frame": [
+      3.4,
+      2.44
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "保罗·于埃",
+        "Paul Huet"
+      ],
+      "1855",
+      "圣克卢公园的洪水",
+      "Flooding in the Park at Saint-Cloud",
+      "洪水漫过林地，树干在水中投下断续的倒影。于埃用松动的笔触把云层间的亮光和水面的闪烁联系起来。",
+      "Floodwater spreads through the park, breaking the reflections of the tree trunks. Huet’s loose brushwork connects the light between the clouds with flickers on the water.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065580/0000385343_OG.JPG",
+    "credit": "© 1989 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1500,
+      1013
+    ]
+  },
+  {
+    "id": 814,
+    "n": "700",
+    "ark": "cl010065733",
+    "inv": "RF 2410",
+    "width": 4.9,
+    "height": 2.825,
+    "frame": [
+      5.24,
+      3.165
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·维克托·施内茨",
+        "Jean Victor Schnetz"
+      ],
+      "1825–1850",
+      "向圣母许愿",
+      "The Vow to the Madonna",
+      "人群在教堂内聚拢，白色衣裙和一双双伸出的手把视线引向祈祷的中心。施内茨把宗教仪式中的个人情感展现在一幅宽阔的群像里。",
+      "A crowd gathers inside a church. White garments and extended hands lead the eye to the focus of the prayer. Schnetz gives individual expressions of devotion room within a broad group portrait.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065733/0000388189_OG.JPG",
+    "credit": "© 1986 GrandPalaisRmn (musée du Louvre) / Jean Schormans",
+    "pixels": [
+      1500,
+      878
+    ]
+  },
+  {
+    "id": 815,
+    "n": "700",
+    "ark": "cl010065747",
+    "inv": "MI 667",
+    "width": 1.78,
+    "height": 2.4,
+    "frame": [
+      2.26,
+      2.85
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·奥古斯特·多米尼克·安格尔",
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "1854",
+      "查理七世加冕礼上的圣女贞德",
+      "Joan of Arc at the Coronation of Charles VII",
+      "贞德站在兰斯大教堂的祭坛旁，一手高举旗帜。安格尔细描铠甲上的冷光、绣花织物和金器，让这场中世纪仪典仿佛近在眼前。",
+      "Joan stands by the altar of Reims Cathedral holding her banner aloft. Ingres evokes the medieval ceremony through cool reflections on armour, embroidered textiles and finely worked gold.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065747/0000561996_OG.JPG",
+    "credit": "© 2016 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1130,
+      1500
+    ]
+  },
+  {
+    "id": 817,
+    "n": "700",
+    "ark": "cl010065869",
+    "inv": "INV 3824",
+    "width": 2.29,
+    "height": 1.8,
+    "frame": [
+      2.67,
+      2.18
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "欧仁·德拉克洛瓦",
+        "Eugène Delacroix"
+      ],
+      "1834",
+      "阿尔及尔的女人们",
+      "Women of Algiers in Their Apartment",
+      "三名女子坐在铺着地毯的房间里，另一人正撩开帘子。德拉克洛瓦把北非之行的观察化成一片交织着花纹、暖光与深色阴影的室内景象。",
+      "Three women sit in a carpeted room as another draws a curtain aside. Delacroix transformed observations from his North African journey into an interior of interlocking patterns, warm light and deep shadows.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0001113206_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      1184
+    ]
+  },
+  {
+    "id": 821,
+    "n": "700",
+    "ark": "cl010065873",
+    "inv": "INV 3834",
+    "width": 2.15,
+    "height": 1.81,
+    "frame": [
+      2.432,
+      2.109
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "保罗·德拉罗什",
+        "Paul Delaroche"
+      ],
+      "1830",
+      "爱德华四世的孩子们",
+      "The Children of Edward IV",
+      "伦敦塔内，两位王子紧靠在床边，脚下的小狗朝门口望去。德拉罗什借这一细小的动作，让观者也仿佛听见了门外的声响。",
+      "In the Tower of London the two princes huddle on a bed. A small dog at their feet looks towards the door. Its sudden attention invites the viewer to imagine a sound outside.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065873/0001074949_OG.JPG",
+    "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1500,
+      1255
+    ]
+  },
+  {
+    "id": 822,
+    "n": "700",
+    "ark": "cl010065882",
+    "inv": "INV 5009",
+    "width": 2.74,
+    "height": 1.995,
+    "frame": [
+      3.1,
+      2.34
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗朗索瓦·马里于斯·格拉内",
+        "François Marius Granet"
+      ],
+      "1823",
+      "阿西西圣方济各下教堂内部",
+      "Interior of the Lower Basilica of Saint Francis at Assisi",
+      "一道道低矮的拱券把视线引向远处的光源。格拉内用明暗层次表现厚重石墙之间的距离，教堂里的人影也显得格外小。",
+      "Low arches lead towards a distant pool of light. Granet uses successive zones of shadow to measure the depth of the stone interior, making the figures inside appear very small.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065882/0000134337_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "pixels": [
+      1500,
+      1092
+    ]
+  },
+  {
+    "id": 823,
+    "n": "700",
+    "ark": "cl010065914",
+    "inv": "INV 7857",
+    "width": 3.595,
+    "height": 2.615,
+    "frame": [
+      3.935,
+      2.955
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "阿里·谢费尔",
+        "Ary Scheffer"
+      ],
+      "1827",
+      "苏利的妇女们",
+      "The Women of Souli",
+      "山崖边的妇女们彼此搀扶，孩子们紧紧靠在她们身旁。谢费尔以希腊苏利人流离失所的经历为题，让不同方向的目光透露出各自的恐惧。",
+      "Women support one another on a rocky ledge as children cling to them. In this scene of the displacement of the people of Souli, Scheffer conveys fear through glances in different directions.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065914/0001179039_OG.JPG",
+    "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1500,
+      1083
+    ]
+  },
+  {
+    "id": 824,
+    "n": "700",
+    "ark": "cl010065982",
+    "inv": "RF 1217",
+    "width": 2.39,
+    "height": 1.71,
+    "frame": [
+      2.945,
+      2.255
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "阿里·谢费尔",
+        "Ary Scheffer"
+      ],
+      "1855",
+      "弗兰切斯卡与保罗的幽魂",
+      "The Shades of Francesca and Paolo",
+      "但丁与维吉尔在地狱中遇见这对恋人的幽魂。谢费尔让两具相拥的身影在黑暗中弯成一条发亮的弧线，仿佛正被风卷过诗人的眼前。",
+      "Dante and Virgil encounter the lovers in the Inferno. Scheffer bends their intertwined figures into a luminous arc that seems to sweep past the poets on the wind.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065982/0001008345_OG.JPG",
+    "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1500,
+      1072
+    ]
+  },
+  {
+    "id": 825,
+    "n": "700",
+    "ark": "cl010066413",
+    "inv": "INV 2302",
+    "width": 2.99,
+    "height": 2.01,
+    "frame": [
+      3.48,
+      2.47
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "泰奥多尔·卡吕埃尔·达利尼",
+        "Théodore Caruelle d’Aligny"
+      ],
+      "1837",
+      "普罗米修斯",
+      "Prometheus",
+      "裸露的岩壁和层叠的山峰占据了大部分画面。被缚在山间的普罗米修斯几乎消融在山石中，辽阔的景色让他的孤独更为鲜明。",
+      "Bare rock and overlapping peaks fill most of the canvas. The bound Prometheus almost disappears into the mountainside, making his isolation palpable in the vast landscape.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066413/0000767629_OG.JPG",
+    "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1500,
+      1018
+    ]
+  },
+  {
+    "id": 826,
+    "n": "700",
+    "ark": "cl010066429",
+    "inv": "RF 1940",
+    "width": 1.95,
+    "height": 1.3,
+    "frame": [
+      2.42,
+      1.77
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "亚历山大·加布里埃尔·德康",
+        "Alexandre-Gabriel Decamps"
+      ],
+      "1833",
+      "辛布里人的溃败",
+      "The Defeat of the Cimbri",
+      "德康把古罗马将领马略的胜利铺展在广阔的平原上。低处密集的人群逐渐化成远方的细点，斜照的光线横穿山谷。",
+      "Decamps spreads the victory of the Roman general Marius across a vast plain. Dense groups of figures diminish to specks in the distance as slanting light crosses the valley.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066429/0000135777_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      1006
+    ]
+  },
+  {
+    "id": 828,
+    "n": "700",
+    "ark": "cl010067377",
+    "inv": "RF 2006 16",
+    "width": 1.15,
+    "height": 1.45,
+    "frame": [
+      1.52,
+      1.83
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安托万·让·格罗",
+        "Antoine-Jean Gros"
+      ],
+      [
+        "19 世纪",
+        "19th century"
+      ],
+      "维尔芒齐伯爵肖像",
+      "The Count of Villemanzy",
+      "伯爵侧身坐在椅中，转头望向观者。格罗用明亮的披肩、勋章和金色绣纹衬托脸部，细密的装饰显示出人物的地位。",
+      "The count sits turned to one side and looks back at the viewer. Gros frames his face with a pale mantle, decorations and gold embroidery that signal his rank.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067377/0000134256_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "pixels": [
+      1192,
+      1500
+    ]
+  },
+  {
+    "id": 829,
+    "n": "700",
+    "ark": "cl010434940",
+    "inv": "RFML.PE.2018.43.1",
+    "width": 2.27,
+    "height": 1.84,
+    "frame": [
+      2.536,
+      2.106
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安托万·让·格罗",
+        "Antoine-Jean Gros"
+      ],
+      "1822",
+      "大卫为扫罗王弹琴",
+      "David Playing the Harp for King Saul",
+      "年轻的大卫弹奏竖琴，试图平息扫罗的烦乱。格罗将两人置于高大的帷幕下，明亮的衣褶把演奏者和倾听者联系起来。",
+      "The young David plays his harp to soothe the troubled Saul. Gros places them beneath tall draperies, linking player and listener through passages of brightly lit fabric.",
+      [
+        "布面绘画",
+        "Painting on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000434940/0000909333_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1500,
+      1210
+    ]
+  },
+  {
+    "id": 830,
+    "n": "700",
+    "ark": "cl010457022",
+    "inv": "RFML.PE.2019.49.1",
+    "width": 2.03,
+    "height": 2.92,
+    "frame": [
+      2.296,
+      3.186
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮埃尔·保罗·普吕东",
+        "Pierre-Paul Prud’hon"
+      ],
+      [
+        "约 1821–1823",
+        "c. 1821–1823"
+      ],
+      "挣脱尘世羁绊的灵魂",
+      "The Soul Breaking Its Earthly Bonds",
+      "有翼的身影从幽暗的地面向上腾起。普吕东让光线沿着抬起的双臂和舒展的羽翼流动，把灵魂获得自由的寓意化成轻盈的动作。",
+      "A winged figure rises from the shadowed ground. Prud’hon carries light along the raised arms and outspread wings, giving the idea of a liberated soul a sense of weightless motion.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000457022/0001004782_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+    "pixels": [
+      1055,
+      1500
+    ]
+  },
+  {
+    "id": 831,
+    "n": "702",
+    "ark": "cl010059203",
+    "inv": "RF 902",
+    "width": 1.05,
+    "height": 1.32,
+    "frame": [
+      1.48,
+      1.76
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佚名",
+        "Unknown artist"
+      ],
+      "1800",
+      "根特的三位女士",
+      "The Three Ladies of Ghent",
+      "一位年长的妇人坐在前方，两位年轻女子从两侧靠近她。三顶不同式样的白色头饰在暗背景上彼此呼应。画题沿用根特之名，三位模特来自维赫特。",
+      "Two younger women lean towards an older sitter. Three distinct white headdresses stand out against the dark background. The traditional title names Ghent, though the sitters came from Vichte.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059203/0000135419_OG.JPG",
+    "credit": "© 2009 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1205,
+      1500
+    ]
+  },
+  {
+    "id": 832,
+    "n": "702",
+    "ark": "cl010059562",
+    "inv": "MI 1445",
+    "width": 0.89,
+    "height": 1.16,
+    "frame": [
+      1.14,
+      1.41
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·奥古斯特·多米尼克·安格尔",
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "1805",
+      "菲利贝尔·里维埃肖像",
+      "Philibert Rivière",
+      "里维埃坐在书桌旁，一只手自在地垂下。安格尔把深色外衣、雪白的领巾与桌上散开的纸张排成清晰的色块。",
+      "Rivière sits at his desk with one hand hanging loosely. Ingres arranges the dark coat, immaculate white neckcloth and scattered papers into clearly defined areas of colour.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059562/0000752981_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1162,
+      1500
+    ]
+  },
+  {
+    "id": 833,
+    "n": "702",
+    "ark": "cl010059773",
+    "inv": "RF 1945 2",
+    "width": 1.3,
+    "height": 1.625,
+    "frame": [
+      1.56,
+      1.9
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "雅克-路易·大卫工作室",
+        "Workshop of Jacques-Louis David"
+      ],
+      "1793–1794",
+      "马拉之死",
+      "The Death of Marat",
+      "马拉伏在浴缸边，一只手里还拿着信。大卫工作室按原作的尺寸绘制了这一版本。上方大片空暗的背景，让垂落的手臂和纸页显得格外醒目。",
+      "Marat slumps over the bath, a letter still in one hand. David’s workshop made this version at the scale of the original. The dark expanse above him sets off the hanging arm and sheet of paper.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059773/0001319151_OG.JPG",
+    "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1204,
+      1500
+    ]
+  },
+  {
+    "id": 834,
+    "n": "702",
+    "ark": "cl010059913",
+    "inv": "RF 671",
+    "width": 0.975,
+    "height": 1.295,
+    "frame": [
+      1.241,
+      1.561
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "罗贝尔·勒费弗尔",
+        "Robert Lefèvre"
+      ],
+      "1804",
+      "画家卡尔·韦尔内肖像",
+      "The Painter Carle Vernet",
+      "韦尔内一手扶着手杖，身体略向前倾。勒费弗尔把深色礼服融入背景，让面部和手从阴影中浮现出来。",
+      "Vernet leans slightly forward with one hand resting on his cane. Lefèvre lets the dark suit merge into the background so that the face and hand emerge from shadow.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059913/0000909355_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1139,
+      1500
+    ]
+  },
+  {
+    "id": 835,
+    "n": "702",
+    "ark": "cl010059985",
+    "inv": "MI 1446",
+    "width": 0.82,
+    "height": 1.17,
+    "frame": [
+      1.155,
+      1.432
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·奥古斯特·多米尼克·安格尔",
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "1805",
+      "里维埃夫人肖像",
+      "Madame Rivière",
+      "里维埃夫人斜倚软垫，披肩顺着手臂垂下。安格尔用一连串弧线呼应椭圆形的画面，让白裙、蓝色靠垫和披肩上的纹样相互衬托。",
+      "Madame Rivière reclines against cushions, a shawl falling from her arm. Ingres echoes the oval format in a succession of curves that set her white dress against blue upholstery and patterned fabric.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059985/0000752982_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1172,
+      1500
+    ]
+  },
+  {
+    "id": 836,
+    "n": "702",
+    "ark": "cl010059986",
+    "inv": "RF 218",
+    "width": 1.44,
+    "height": 1.89,
+    "frame": [
+      1.85,
+      2.293
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·奥古斯特·多米尼克·安格尔",
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "1808",
+      "俄狄浦斯解答斯芬克斯之谜",
+      "Oedipus Explaining the Riddle of the Sphinx",
+      "俄狄浦斯把一脚踏在岩石上，伸手向暗处的斯芬克斯解释谜底。洞口的明暗分界线把两张相对的面孔分隔开来。",
+      "Oedipus rests one foot on a rock and gestures as he explains the riddle. The edge of the light at the cave mouth divides his face from that of the Sphinx in shadow.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059986/0001168324_OG.JPG",
+    "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1157,
+      1500
+    ]
+  },
+  {
+    "id": 837,
+    "n": "702",
+    "ark": "cl010059992",
+    "inv": "RF 513",
+    "width": 1.86,
+    "height": 2.545,
+    "frame": [
+      2.225,
+      2.91
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮埃尔·纳西斯·盖兰",
+        "Pierre-Narcisse Guérin"
+      ],
+      "1810",
+      "曙光女神与刻法罗斯",
+      "Aurora and Cephalus",
+      "曙光女神从云间俯向沉睡的猎人。盖兰以淡紫色和金色表现破晓时刻，飘动的衣带把天空与地上的人物连在一起。",
+      "Aurora descends through the clouds towards the sleeping hunter. Guérin paints daybreak in lilac and gold, linking the sky to the figure below through drifting folds of cloth.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059992/0000135517_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Martine Beck-Coppola",
+    "pixels": [
+      1097,
+      1500
+    ]
+  },
+  {
+    "id": 838,
+    "n": "702",
+    "ark": "cl010059995",
+    "inv": "MI 1447",
+    "width": 0.7,
+    "height": 1.0,
+    "frame": [
+      0.917,
+      1.22
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·奥古斯特·多米尼克·安格尔",
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "1805",
+      "卡罗琳·里维埃小姐肖像",
+      "Caroline Rivière",
+      "少女站在开阔的河谷前，白色皮草环绕着双臂。安格尔用纤细流畅的轮廓，把略微转动的肩膀、修长的颈部与身后的河流联系起来。",
+      "Caroline stands against a wide river valley, white fur wrapped around her arms. A fluid contour links the turn of her shoulders and her long neck to the winding river behind her.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059995/0000752983_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1044,
+      1500
+    ]
+  },
+  {
+    "id": 839,
+    "n": "702",
+    "ark": "cl010060092",
+    "inv": "RF 512",
+    "width": 1.57,
+    "height": 1.95,
+    "frame": [
+      1.975,
+      2.313
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮埃尔·保罗·普吕东",
+        "Pierre-Paul Prud’hon"
+      ],
+      "1800–1825",
+      "普绪刻被带往空中",
+      "The Abduction of Psyche",
+      "普绪刻的身躯在半空中向后倾斜，几名有翼的小神托起她。普吕东用柔和的明暗过渡，让人物仿佛正从深色云雾中升起。",
+      "Psyche leans back in mid-air as small winged figures bear her aloft. Prud’hon’s soft transitions between light and shade make the group appear to rise out of dark clouds.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060092/0000909359_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1211,
+      1500
+    ]
+  },
+  {
+    "id": 840,
+    "n": "702",
+    "ark": "cl010061403",
+    "inv": "INV 7175",
+    "width": 3.25,
+    "height": 3.27,
+    "frame": [
+      3.59,
+      3.61
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮埃尔·佩龙",
+        "Pierre Peyron"
+      ],
+      "1785",
+      "阿尔刻斯提斯之死",
+      "The Death of Alcestis",
+      "阿尔刻斯提斯为挽救丈夫而献出生命。佩龙把悲痛的亲人围拢在床边，用光线照亮倾斜的身体和向她伸出的手。",
+      "Alcestis gives her life to save her husband. Peyron gathers her grieving family around the bed, directing light onto her reclining figure and the hands reaching towards her.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061403/0000389299_OG.JPG",
+    "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1487,
+      1500
+    ]
+  },
+  {
+    "id": 841,
+    "n": "702",
+    "ark": "cl010061828",
+    "inv": "RF 2489",
+    "width": 1.14,
+    "height": 1.46,
+    "frame": [
+      1.21,
+      1.66
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "保罗·德拉罗什",
+        "Paul Delaroche"
+      ],
+      "1846",
+      "萨尔旺迪伯爵肖像",
+      "Count Narcisse Achille de Salvandy",
+      "白色礼袍从肩头展开，露出红色的衣领和胸前的勋饰。德拉罗什把服饰的宽大轮廓与伯爵端正、沉静的面容相配。",
+      "A white ceremonial robe spreads from the shoulders around a red collar and decorations. Delaroche balances the broad silhouette of the costume with the count’s composed expression.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061828/0000136007_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1167,
+      1500
+    ]
+  },
+  {
+    "id": 842,
+    "n": "702",
+    "ark": "cl010061844",
+    "inv": "INV 20819",
+    "width": 1.82,
+    "height": 1.25,
+    "frame": [
+      2.17,
+      1.59
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "热尔曼·让·德鲁埃",
+        "Germain-Jean Drouais"
+      ],
+      "1785",
+      "受伤的罗马士兵",
+      "A Wounded Roman Soldier",
+      "士兵用一只手撑住身体，转头望向画外。红布横贯前景，身体的长斜线与身后圆盾的轮廓形成对照。",
+      "The soldier supports himself on one arm and turns towards something beyond the frame. Red cloth crosses the foreground, setting the long diagonal of his body against a circular shield.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061844/0000135915_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1044
+    ]
+  },
+  {
+    "id": 845,
+    "n": "702",
+    "ark": "cl010062529",
+    "inv": "INV 7382",
+    "width": 2.15,
+    "height": 2.61,
+    "frame": [
+      2.416,
+      2.876
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让-巴蒂斯特·雷尼奥",
+        "Jean Baptiste Regnault"
+      ],
+      "1782",
+      "半人马喀戎教导阿喀琉斯",
+      "Chiron Educating Achilles",
+      "喀戎站在少年阿喀琉斯身后，引导他练习射箭。雷尼奥把师徒两双手和共同注视的方向排成一线，表现学习时的专注。",
+      "Chiron stands behind the young Achilles during an archery lesson. Regnault aligns their hands and gives them a shared point of focus, capturing the concentration of teacher and pupil.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062529/0000133492_OG.JPG",
+    "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1236,
+      1500
+    ]
+  },
+  {
+    "id": 846,
+    "n": "702",
+    "ark": "cl010063138",
+    "inv": "RF 27",
+    "width": 4.8,
+    "height": 3.75,
+    "frame": [
+      5.14,
+      4.09
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·布罗克",
+        "Jean Broc"
+      ],
+      "1800–1850",
+      "阿佩莱斯的画室",
+      "The School of Apelles",
+      "学生们围聚在古希腊画家阿佩莱斯身边。布罗克把人物分成数个交谈和观察的小组，身后的拱廊又将视线引回中央。",
+      "Students gather around the ancient Greek painter Apelles. Broc divides them into small groups absorbed in looking and talking, while the architecture leads the eye back to the centre.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063138/0000134343_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      1169
+    ]
+  },
+  {
+    "id": 847,
+    "n": "702",
+    "ark": "cl010063515",
+    "inv": "RF 2608",
+    "width": 2.91,
+    "height": 2.33,
+    "frame": [
+      3.45,
+      2.84
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗朗索瓦·爱德华·皮科",
+        "François Édouard Picot"
+      ],
+      "1817",
+      "爱神与普绪刻",
+      "Cupid and Psyche",
+      "普绪刻仍在睡梦中，有翼的爱神轻轻离开床榻。皮科将上方厚重的红色帷幕和下方明亮的床单并置，突出两人之间的静默。",
+      "Psyche is still asleep as the winged Cupid slips away from the bed. Picot places a heavy red canopy over luminous sheets, drawing attention to the silence between the figures.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063515/0000134146_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "pixels": [
+      1500,
+      1206
+    ]
+  },
+  {
+    "id": 848,
+    "n": "702",
+    "ark": "cl010063629",
+    "inv": "RF 2270",
+    "width": 1.82,
+    "height": 2.23,
+    "frame": [
+      2.12,
+      2.52
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "亨利·皮埃尔·丹卢",
+        "Henri-Pierre Danloux"
+      ],
+      "1793",
+      "让-弗朗索瓦·德·拉马尔什肖像",
+      "Jean-François de La Marche",
+      "这位法国主教流亡英国期间，丹卢为他画下了这幅肖像。散落的文件、堆满纸张的桌子和一身黑衣，让人仿佛走进了他工作的房间。",
+      "Danloux portrayed the French bishop during his exile in England. Loose documents and a desk piled with papers surround the black-clad figure, giving a glimpse of his working life.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063629/0000403268_OG.JPG",
+    "credit": "© 2016 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1218,
+      1500
+    ]
+  },
+  {
+    "id": 849,
+    "n": "702",
+    "ark": "cl010063647",
+    "inv": "INV 3696",
+    "width": 1.81,
+    "height": 1.46,
+    "frame": [
+      2.076,
+      1.726
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "雅克-路易·大卫",
+        "Jacques-Louis David"
+      ],
+      "1788",
+      "帕里斯与海伦的爱情",
+      "The Loves of Paris and Helen",
+      "海伦俯身靠向坐着的帕里斯。大卫用身后端正的立柱和整齐的室内陈设，衬托两人柔和的动作与相互交叠的衣褶。",
+      "Helen leans towards the seated Paris. David sets their gentle gestures and overlapping draperies against the upright columns and ordered furnishings of an imagined ancient interior.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063647/0000909357_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1500,
+      1228
+    ]
+  },
+  {
+    "id": 850,
+    "n": "702",
+    "ark": "cl010064491",
+    "inv": "INV 7340",
+    "width": 2.94,
+    "height": 2.44,
+    "frame": [
+      3.206,
+      2.706
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮埃尔·保罗·普吕东",
+        "Pierre-Paul Prud’hon"
+      ],
+      "1808",
+      "正义与神圣复仇追逐罪行",
+      "Justice and Divine Vengeance Pursuing Crime",
+      "普吕东把抽象的正义和复仇画成从夜空中逼近的两个人物。逃离现场的人回头张望，月光将地面、云层和追逐者连成一道斜线。",
+      "Prud’hon gives Justice and Vengeance human forms that sweep down through the night. A fleeing figure glances back as moonlight joins the ground, clouds and pursuers along a diagonal.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064491/0000375496_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "pixels": [
+      1500,
+      1267
+    ]
+  },
+  {
+    "id": 851,
+    "n": "702",
+    "ark": "cl010064776",
+    "inv": "RF 838",
+    "width": 1.34,
+    "height": 2.14,
+    "frame": [
+      1.593,
+      2.423
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安托万·让·格罗",
+        "Antoine-Jean Gros"
+      ],
+      [
+        "约 1800",
+        "c. 1800"
+      ],
+      "克里斯蒂娜·布瓦耶肖像",
+      "Christine Boyer",
+      "布瓦耶身着长长的白裙，独自站在溪水边，目光向下。格罗让水流和枝叶环绕她的身影，薄纱在阴暗的林地里显得格外明亮。",
+      "Boyer stands alone beside a stream in a long white dress, her gaze lowered. Gros surrounds her with water and foliage, making the sheer fabric glow in the shadowed landscape.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064776/0000909408_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      948,
+      1500
+    ]
+  },
+  {
+    "id": 852,
+    "n": "702",
+    "ark": "cl010064829",
+    "inv": "INV 4958",
+    "width": 2.67,
+    "height": 2.07,
+    "frame": [
+      3.09,
+      2.496
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安·路易·吉罗代",
+        "Anne-Louis Girodet de Roucy-Trioson"
+      ],
+      "1800–1825",
+      "阿塔拉的葬礼",
+      "The Burial of Atala",
+      "画面取材于夏多布里昂的小说。老传教士与夏克塔斯一同托住阿塔拉，白色衣裙在洞穴深处的阴影中形成一道明亮的弧线。",
+      "In this scene from Chateaubriand’s novel, an elderly missionary and Chactas support Atala. Her white dress forms a luminous curve against the deep shadow of the cave.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064829/0001014861_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1500,
+      1178
+    ]
+  },
+  {
+    "id": 853,
+    "n": "702",
+    "ark": "cl010064830",
+    "inv": "INV 4934",
+    "width": 3.41,
+    "height": 4.32,
+    "frame": [
+      4.01,
+      4.94
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安·路易·吉罗代",
+        "Anne-Louis Girodet de Roucy-Trioson"
+      ],
+      "1800–1825",
+      "洪水中的一家人",
+      "Scene of the Deluge",
+      "一家人的重量似乎全都悬在一根即将折断的树枝上。吉罗代让几代人的手臂和身躯环环相扣，突显他们在洪水面前彼此依靠的处境。",
+      "The weight of an entire family seems to hang from one breaking branch. Girodet links the arms and bodies of several generations in a precarious chain above the flood.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000136183_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1182,
+      1500
+    ]
+  },
+  {
+    "id": 854,
+    "n": "702",
+    "ark": "cl010064831",
+    "inv": "INV 4935",
+    "width": 2.61,
+    "height": 1.98,
+    "frame": [
+      3.0,
+      2.344
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安·路易·吉罗代",
+        "Anne-Louis Girodet de Roucy-Trioson"
+      ],
+      "1791",
+      "恩底弥翁的睡眠",
+      "The Sleep of Endymion",
+      "西风之神拨开树枝，一束月光落在熟睡的恩底弥翁身上。吉罗代以光代替月亮女神的形象，让这次神话中的相遇发生在寂静的树林里。",
+      "Zephyr parts the branches to let moonlight fall on the sleeping Endymion. Girodet uses light to evoke the presence of the moon goddess in the stillness of the woodland.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064831/0000367563_OG.JPG",
+    "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1500,
+      1140
+    ]
+  },
+  {
+    "id": 855,
+    "n": "702",
+    "ark": "cl010064837",
+    "inv": "INV 4143",
+    "width": 3.65,
+    "height": 2.71,
+    "frame": [
+      3.98,
+      3.05
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "热尔曼·让·德鲁埃",
+        "Germain-Jean Drouais"
+      ],
+      "1786",
+      "被囚于明图尔奈的马略",
+      "Marius Prisoner at Minturnae",
+      "年迈的马略从座位上伸出手臂，来人却向后退去。德鲁埃以两道相反的姿势表现古代故事中囚徒令来者望而却步的一刻。",
+      "The ageing Marius stretches out an arm from his seat as the visitor recoils. Drouais uses two opposing gestures to show how the prisoner’s presence brings the intruder to a halt.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064837/0000389284_OG.JPG",
+    "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1500,
+      1120
+    ]
+  },
+  {
+    "id": 858,
+    "n": "702",
+    "ark": "cl010065443",
+    "inv": "RF 1281",
+    "width": 0.955,
+    "height": 1.29,
+    "frame": [
+      1.221,
+      1.556
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "雅克-路易·大卫",
+        "Jacques-Louis David"
+      ],
+      "1795",
+      "皮埃尔·塞里齐亚肖像",
+      "Pierre Sériziat",
+      "大卫的连襟戴着黑色高帽坐在户外，浅色长裤在阳光下格外醒目。略微倾斜的帽檐和放松的坐姿赋予这幅亲友肖像一种随意的神情。",
+      "David’s brother-in-law sits outdoors in a tall black hat, his pale breeches catching the light. The tilted brim and relaxed pose lend an informal air to this family portrait.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065443/0000752977_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1131,
+      1500
+    ]
+  },
+  {
+    "id": 859,
+    "n": "702",
+    "ark": "cl010065444",
+    "inv": "RF 1282",
+    "width": 0.96,
+    "height": 1.31,
+    "frame": [
+      1.226,
+      1.576
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "雅克-路易·大卫",
+        "Jacques-Louis David"
+      ],
+      "1795",
+      "埃米莉·塞里齐亚与儿子",
+      "Émilie Sériziat and Her Son",
+      "埃米莉一手牵着年幼的儿子，转过脸朝向观者。白裙上的细褶与帽子上翻卷的饰带，让光线在衣料间跳动。",
+      "Émilie holds her young son’s hand as she turns towards the viewer. Light plays across the fine folds of her white dress and the curling ribbons of her bonnet.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065444/0000752979_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1117,
+      1500
+    ]
+  },
+  {
+    "id": 861,
+    "n": "702",
+    "ark": "cl010065587",
+    "inv": "INV 5180",
+    "width": 2.43,
+    "height": 2.17,
+    "frame": [
+      2.55,
+      2.82
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮埃尔·纳西斯·盖兰",
+        "Pierre-Narcisse Guérin"
+      ],
+      "1799",
+      "马库斯·塞克斯图斯归来",
+      "The Return of Marcus Sextus",
+      "结束流亡的罗马人回到家中，却发现妻子已经去世。盖兰让父亲一动不动地坐在床边，女儿紧抱着他的膝盖。",
+      "A Roman returning from exile finds that his wife has died. Guérin shows him sitting motionless at the bedside as his daughter clasps his knees.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065587/0000389294_OG.JPG",
+    "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1500,
+      1359
+    ]
+  },
+  {
+    "id": 862,
+    "n": "702",
+    "ark": "cl010065590",
+    "inv": "INV 5185",
+    "width": 3.25,
+    "height": 3.42,
+    "frame": [
+      3.65,
+      3.81
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮埃尔·纳西斯·盖兰",
+        "Pierre-Narcisse Guérin"
+      ],
+      "1817",
+      "克吕泰涅斯特拉的犹豫",
+      "Clytemnestra Hesitating before the Sleeping Agamemnon",
+      "克吕泰涅斯特拉掀开帷幕，在踏入寝室之前停了下来。室内温暖的灯光越过门槛，把她的迟疑和熟睡者的平静并置。",
+      "Clytemnestra draws the curtain aside and pauses before entering the chamber. Warm light spills across the threshold, bringing her hesitation close to the stillness of the sleeper.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065590/0000389290_OG.JPG",
+    "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1438,
+      1500
+    ]
+  },
+  {
+    "id": 864,
+    "n": "702",
+    "ark": "cl010065727",
+    "inv": "INV 3701",
+    "width": 0.715,
+    "height": 0.865,
+    "frame": [
+      0.981,
+      1.131
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "雅克-路易·大卫",
+        "Jacques-Louis David"
+      ],
+      "1805",
+      "教皇庇护七世肖像",
+      "Pope Pius VII",
+      "大卫把画面收紧到教皇的胸像。红色披肩和白色衣领围住面孔，细腻的笔触表现出眼周的皱纹和微抿的双唇。",
+      "David frames the pope closely. A red cape and white collar surround the face, where delicate brushwork traces the lines around his eyes and gently closed lips.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065727/0000909394_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1263,
+      1500
+    ]
+  },
+  {
+    "id": 865,
+    "n": "702",
+    "ark": "cl010065748",
+    "inv": "INV 5417",
+    "width": 5.12,
+    "height": 3.86,
+    "frame": [
+      5.46,
+      4.2
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·奥古斯特·多米尼克·安格尔",
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "1827",
+      "荷马的神化",
+      "The Apotheosis of Homer",
+      "荷马端坐于神庙前，胜利女神为他加冠。安格尔把不同时代的诗人和艺术家聚集在台阶上，台阶下方的两位女性分别象征《伊利亚特》和《奥德赛》。",
+      "Homer sits before a temple as Victory crowns him. Ingres assembles poets and artists from different centuries on the steps. The two women below personify the Iliad and the Odyssey.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065748/0000134319_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "pixels": [
+      1500,
+      1131
+    ]
+  },
+  {
+    "id": 866,
+    "n": "702",
+    "ark": "cl010066320",
+    "inv": "INV 3068",
+    "width": 0.94,
+    "height": 1.3,
+    "frame": [
+      1.212,
+      1.506
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "伊丽莎白·维热·勒布伦",
+        "Élisabeth Vigée Le Brun"
+      ],
+      "1789",
+      "维热·勒布伦夫人与女儿朱莉",
+      "Madame Vigée Le Brun and Her Daughter Julie",
+      "画家把自己和女儿画在一次拥抱之中。两张脸靠得很近，母女交叠的手臂与环绕身体的披巾形成柔和的圆弧。",
+      "The artist portrays herself embracing her daughter. Their faces press close together, while intertwined arms and a draped shawl enclose the pair in a gentle curve.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066320/0000399947_OG.JPG",
+    "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1135,
+      1500
+    ]
+  },
+  {
+    "id": 867,
+    "n": "702",
+    "ark": "cl010066611",
+    "inv": "RF 1997 5",
+    "width": 1.23,
+    "height": 1.97,
+    "frame": [
+      1.55,
+      2.29
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "雅克-路易·大卫",
+        "Jacques-Louis David"
+      ],
+      "1824",
+      "朱丽叶·德·维尔纳夫肖像",
+      "Juliette de Villeneuve",
+      "朱丽叶站在画架旁，身着深色长裙，白色的腰带和袖口划出明亮的线条。调色板与画笔提示了她作为画家的身份。",
+      "Juliette stands beside an easel in a dark dress set off by a pale sash and cuffs. A palette and brushes identify her as a painter.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066611/0000752992_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      963,
+      1500
+    ]
+  },
+  {
+    "id": 868,
+    "n": "702",
+    "ark": "cl010066818",
+    "inv": "INV 4453",
+    "width": 1.5,
+    "height": 2.01,
+    "frame": [
+      1.86,
+      2.36
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "保罗·弗兰德兰",
+        "Paul Flandrin"
+      ],
+      "1838",
+      "流亡者与家人告别",
+      "An Exile Bidding Farewell to His Family",
+      "弗兰德兰将告别的场面安放在萨宾山区。高耸的山崖和浓密的树林占据了画布，只有顺着小路向前看，才会发现下方的人物。",
+      "Flandrin sets this farewell in the Sabine Mountains. Cliffs and dense foliage dominate the canvas. Following the path reveals the small figures gathered below.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066818/0001168329_OG.JPG",
+    "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1110,
+      1500
+    ]
+  },
+  {
+    "id": 869,
+    "n": "702",
+    "ark": "cl010067016",
+    "inv": "RF 2005 13",
+    "width": 1.22,
+    "height": 1.58,
+    "frame": [
+      1.7,
+      2.036
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "让·奥古斯特·多米尼克·安格尔",
+        "Jean-Auguste-Dominique Ingres"
+      ],
+      "1842",
+      "奥尔良公爵斐迪南·菲利普肖像",
+      "Ferdinand Philippe, Duke of Orléans",
+      "王子穿着深色军礼服，微微转身。安格尔以细密的笔触描绘金色肩章和红色长裤，让整齐的线条衬出他直视观者的神情。",
+      "The prince turns slightly in his dark dress uniform. Ingres carefully describes the gold epaulettes and red trousers, their crisp outlines setting off the sitter’s direct gaze.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067016/0000134144_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "pixels": [
+      1172,
+      1500
+    ]
+  },
+  {
+    "id": 870,
+    "n": "702",
+    "ark": "cl010067324",
+    "inv": "RF 2002 4",
+    "width": 2.025,
+    "height": 2.53,
+    "frame": [
+      2.385,
+      2.885
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安·路易·吉罗代",
+        "Anne-Louis Girodet de Roucy-Trioson"
+      ],
+      "1812–1819",
+      "皮格马利翁与伽拉忒亚",
+      "Pygmalion and Galatea",
+      "雕刻家仰望刚刚获得生命的雕像。吉罗代把伽拉忒亚的肤色处理得接近象牙，观者仿佛正目睹坚硬的材质变成有温度的肌肤。",
+      "The sculptor looks up at the statue as she comes to life. Girodet keeps Galatea’s complexion close to the colour of ivory, suggesting the instant when the carved surface begins to warm.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067324/0000916355_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1220,
+      1500
+    ]
+  },
+  {
+    "id": 871,
+    "n": "702",
+    "ark": "cl010510041",
+    "inv": "DL 2024 1",
+    "width": 0.965,
+    "height": 1.42,
+    "frame": [
+      1.4,
+      1.88
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗朗茨·克萨韦尔·温特哈尔特",
+        "Franz Xaver Winterhalter"
+      ],
+      "1842",
+      "巴黎伯爵路易·菲利普·阿尔贝肖像",
+      "Louis Philippe Albert, Count of Paris",
+      "温特哈尔特把年幼的巴黎伯爵画在一把高背椅旁。深红的椅背衬出孩子的白衣，家具的尺度也使他的身形显得格外小。",
+      "Winterhalter places the young Count of Paris beside a tall chair. Its deep red upholstery sets off his white clothes, while the scale of the furniture emphasises his small stature.",
+      [
+        "布面油画",
+        "Oil on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000510041/0001264005_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1022,
+      1500
+    ]
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "id": 1713,
+    "n": "340",
+    "ark": "cl010276707",
+    "inv": "LP 1739",
+    "width": 1.67,
+    "height": 0.975,
+    "depth": 1.67,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "帕加马",
+      "Pergamon"
+    ],
+    "date": [
+      "公元前 200–100 年",
+      "200–100 BC"
+    ],
+    "title": [
+      "帕加马大理石圆器",
+      "The Pergamon vase"
+    ],
+    "description": [
+      "沿着器腹走一圈，可以看到十五名骑手参加的赛马。有人扬鞭，有人拉紧缰绳，一匹马突然直立起来。骑手上下的纹带以交织的辫纹、叶片和舌形纹衬托这场比赛。",
+      "A race of fifteen horsemen runs around the marble vessel. Some raise whips, others draw on the reins, and one horse rears. Bands of plaited strands, leaves and tongues frame the race above and below."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276707/0000628102_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "diameter": 1.67,
+    "measuredCm": [
+      {
+        "height": 97.5,
+        "diameter": 167.0
+      }
+    ]
+  },
+  {
+    "id": 1714,
+    "n": "340",
+    "ark": "cl010277030",
+    "inv": "MNC 2203",
+    "width": 0.28,
+    "height": 0.344,
+    "depth": 0.28,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "特拉勒斯",
+      "Tralles"
+    ],
+    "date": [
+      "公元前 100–75 年",
+      "100–75 BC"
+    ],
+    "title": [
+      "特拉勒斯的蒙巾女子头像",
+      "Veiled woman from Tralles"
+    ],
+    "description": [
+      "女子的头发从中间分开，贴着额头向两侧梳去。头巾在正中折起一道棱，从鬓边垂落。这件大理石头像出土于今土耳其艾登一带的特拉勒斯。",
+      "The hair parts at the centre and sweeps back close to the forehead. A central fold rises in the veil, which falls past the temples. This marble head was found at Tralles, near modern Aydın in Türkiye."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277030/0000828016_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 34.4,
+        "width": 28.0,
+        "depth": 28.0
+      }
+    ]
+  },
+  {
+    "id": 1715,
+    "n": "340",
+    "ark": "cl010277031",
+    "inv": "MNC 2204",
+    "width": 0.245,
+    "height": 0.36,
+    "depth": 0.285,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "特拉勒斯",
+      "Tralles"
+    ],
+    "date": [
+      "公元前 150–100 年",
+      "150–100 BC"
+    ],
+    "title": [
+      "头戴折巾的女子头像",
+      "Head of a woman with a folded veil"
+    ],
+    "description": [
+      "成束的发丝在额头两侧起伏。雕刻家在头巾上刻出一道中央折痕，让布料的轮廓在发髻上方隆起。这件出自特拉勒斯的头像保留了颈部的一段斜断面。",
+      "Ridges of hair frame the forehead. A fold along the centre of the veil raises the outline of the cloth above the hair. The sloping break across the neck survives on this head from Tralles."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277031/0000828019_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 36.0,
+        "width": 24.5,
+        "depth": 28.5
+      }
+    ]
+  },
+  {
+    "id": 1716,
+    "n": "340",
+    "ark": "cl010276612",
+    "inv": "MNB 686",
+    "width": 0.74,
+    "height": 1.52,
+    "depth": 0.36,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "米利都",
+      "Miletus"
+    ],
+    "date": [
+      "公元前 275–250 年",
+      "275–250 BC"
+    ],
+    "title": [
+      "米利都剧场的披衣女子",
+      "Draped woman from the theatre at Miletus"
+    ],
+    "description": [
+      "这尊女子像出土于米利都剧场。衣料在腰间束起，褶纹横过腹部，再向腿侧斜落。深浅不同的刻痕让人分辨出袖衣和外披的几层织物。",
+      "This figure was found in the theatre at Miletus. Fabric gathers at the waist, crosses the abdomen and falls in diagonal folds towards the legs. Carving at different depths distinguishes the sleeved garment from the drapery over it."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276612/0000827920_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      964,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 152.0,
+        "width": 74.0,
+        "depth": 36.0
+      }
+    ]
+  },
+  {
+    "id": 1717,
+    "n": "340",
+    "ark": "cl010276725",
+    "inv": "MNB 434",
+    "width": 0.59,
+    "height": 0.85,
+    "depth": 0.175,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "以弗所",
+      "Ephesus"
+    ],
+    "date": [
+      "公元前 150–100 年",
+      "150–100 BC"
+    ],
+    "title": [
+      "以弗所的蒙巾女子墓碑",
+      "Funerary stele of a veiled woman from Ephesus"
+    ],
+    "description": [
+      "蒙巾女子站在三角楣下，两侧的侍从只有她的一半高。一人捧着微微开启的匣子。身后的搁板上还摆着篮子、弦琴和酒壶。",
+      "A veiled woman stands beneath the pediment, flanked by two much smaller attendants. One holds a box with its lid ajar. A basket, a lyre and a wine jug rest on a shelf behind them."
+    ],
+    "medium": [
+      "普罗孔内索斯大理石",
+      "Proconnesian marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276725/0001079033_OG.JPG",
+    "credit": "© 2021 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1126,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 85.0,
+        "width": 59.0,
+        "depth": 17.5
+      }
+    ]
+  },
+  {
+    "id": 1718,
+    "n": "340",
+    "ark": "cl010276677",
+    "inv": "MNC 1739",
+    "width": 0.55,
+    "height": 0.83,
+    "depth": 0.095,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "卡尔西顿",
+      "Chalcedon"
+    ],
+    "date": [
+      "公元前 100–50 年",
+      "100–50 BC"
+    ],
+    "title": [
+      "特里同托盾墓碑残件",
+      "Stele with Tritons supporting a shield"
+    ],
+    "description": [
+      "山花上的两个特里同托起一面圆盾。下方陈列着带鞘的剑、棕枝和花冠。再往下，搁板上还能看见墨水瓶、书写板和扎好的书卷。",
+      "Two Tritons lift a round shield on the pediment. Below them are a sheathed sword, a palm branch and a wreath. On a shelf farther down, the sculptor carved an inkwell, a writing tablet and tied scrolls."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276677/0000827926_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1088,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 83.0,
+        "width": 55.0,
+        "depth": 9.5
+      }
+    ]
+  },
+  {
+    "id": 1719,
+    "n": "340",
+    "ark": "cl010276078",
+    "inv": "LL 115",
+    "width": 0.435,
+    "height": 0.56,
+    "depth": 0.07,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "基奥斯",
+      "Kios"
+    ],
+    "date": [
+      "公元前 150–100 年",
+      "150–100 BC"
+    ],
+    "title": [
+      "努梅尼奥斯墓碑",
+      "Funerary stele of Noumenios"
+    ],
+    "description": [
+      "斜倚在榻上的男子一手持碗，一手高举花冠。脚边的圆桌上摆着糕点，旁边的侍者手持长柄勺。浮雕下方三行希腊文写下了努梅尼奥斯的墓志。",
+      "A reclining man holds a bowl and raises a wreath. Cakes lie on a round table before him, and a cupbearer holds a ladle nearby. Three lines of Greek below the relief give the epitaph of Noumenios."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276078/0000827135_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1155,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 56.0,
+        "width": 43.5,
+        "depth": 7.0
+      }
+    ]
+  },
+  {
+    "id": 1720,
+    "n": "340",
+    "ark": "cl010277020",
+    "inv": "MND 443",
+    "width": 0.49,
+    "height": 1.16,
+    "depth": 0.1,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "士麦那",
+      "Smyrna"
+    ],
+    "date": [
+      "约公元前 150 年",
+      "c. 150 BC"
+    ],
+    "title": [
+      "塔勒娅墓碑",
+      "Funerary stele of Thalea"
+    ],
+    "description": [
+      "塔勒娅裹着长衣，面容低垂。她身旁的一名侍女也作哀悼状，另一名捧着小圆盒。两行希腊文墓志刻在上方的花饰下。",
+      "Thalea stands wrapped in a mantle, her head bowed. One attendant echoes her mourning pose, while the other carries a small round box. Two lines of Greek beneath the rosettes form her epitaph."
+    ],
+    "medium": [
+      "普罗孔内索斯大理石",
+      "Proconnesian marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277020/0000828011_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 116.0,
+        "width": 49.0,
+        "depth": 10.0
+      }
+    ]
+  },
+  {
+    "id": 1721,
+    "n": "340",
+    "ark": "cl010277021",
+    "inv": "MND 47",
+    "width": 0.36,
+    "height": 0.86,
+    "depth": 0.09,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "士麦那",
+      "Smyrna"
+    ],
+    "date": [
+      "公元前 200–100 年",
+      "200–100 BC"
+    ],
+    "title": [
+      "阿波洛多托斯与梅特罗多托斯墓碑",
+      "Stele of Apollodotos and Metrodotos"
+    ],
+    "description": [
+      "蓄须的男子坐在软垫上，双足踏着脚凳。他向站在面前的青年伸出右手，两人的手在画面中间相握。上方的两枚花冠与希腊文墓志相连。",
+      "A bearded man sits on a cushion with his feet on a stool. He extends his right hand to the young man standing before him. Their hands meet at the centre, beneath two wreaths bearing the Greek epitaph."
+    ],
+    "medium": [
+      "普罗孔内索斯大理石",
+      "Proconnesian marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277021/0000631999_OG.JPG",
+    "credit": "© Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+    "pixels": [
+      1077,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 86.0,
+        "width": 36.0,
+        "depth": 9.0
+      }
+    ]
+  },
+  {
+    "id": 1722,
+    "n": "340",
+    "ark": "cl010277108",
+    "inv": "MND 1458",
+    "width": 0.51,
+    "height": 1.075,
+    "depth": 0.11,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "士麦那",
+      "Smyrna"
+    ],
+    "date": [
+      "公元前 200–175 年",
+      "200–175 BC"
+    ],
+    "title": [
+      "希耶罗克勒娅墓碑",
+      "Funerary stele of Hieroklea"
+    ],
+    "description": [
+      "上层人物相握告别，后方的小像是一位正在弹琴的塞壬。碑下另有一幅小浮雕，一名女子将浅盘伸向缠绕在树干上的蛇。",
+      "The figures clasp hands in farewell. Behind them a tiny Siren plays a lyre. In a separate relief below, a woman extends a shallow bowl towards a snake coiled around a tree trunk."
+    ],
+    "medium": [
+      "普罗孔内索斯大理石",
+      "Proconnesian marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000277108/0000622447_OG.JPG",
+    "credit": "© 2009 Musée du Louvre, Dist. GrandPalaisRmn / Daniel Lebée/Carine Deambrosis",
+    "pixels": [
+      511,
+      768
+    ],
+    "measuredCm": [
+      {
+        "height": 107.5,
+        "width": 51.0,
+        "depth": 11.0
+      }
+    ]
+  }
+]

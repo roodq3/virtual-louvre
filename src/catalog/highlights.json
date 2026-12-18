@@ -1,0 +1,354 @@
+[
+  {
+    "id": 100,
+    "ark": "cl010065872",
+    "inv": "RF 129",
+    "width": 3.25,
+    "height": 2.6,
+    "ratio": 1.25,
+    "source": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      3072
+    ],
+    "n": "700"
+  },
+  {
+    "id": 101,
+    "ark": "cl010059199",
+    "inv": "INV 4884",
+    "width": 7.16,
+    "height": 4.91,
+    "ratio": 1.46509,
+    "source": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      2621
+    ],
+    "n": "700"
+  },
+  {
+    "id": 102,
+    "ark": "cl010065720",
+    "inv": "INV 3699",
+    "width": 9.79,
+    "height": 6.21,
+    "ratio": 1.59006,
+    "source": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      2415
+    ],
+    "n": "702"
+  },
+  {
+    "id": 103,
+    "ark": "cl010062239",
+    "inv": "INV 3692",
+    "width": 4.25,
+    "height": 3.3,
+    "ratio": 1.28946,
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      2978
+    ],
+    "n": "702"
+  },
+  {
+    "id": 104,
+    "ark": "cl010062373",
+    "inv": "INV 777",
+    "width": 1.22,
+    "height": 1.995,
+    "ratio": 0.63054,
+    "source": "https://commons.wikimedia.org/wiki/File:Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      2774,
+      4400
+    ],
+    "n": "710"
+  },
+  {
+    "id": 105,
+    "ark": "cl010066107",
+    "inv": "INV 776",
+    "width": 1.13,
+    "height": 1.68,
+    "ratio": 0.7562,
+    "source": "https://commons.wikimedia.org/wiki/File:Sainte_Anne_Leonard.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3327,
+      4400
+    ],
+    "n": "710"
+  },
+  {
+    "id": 107,
+    "ark": "cl010066418",
+    "inv": "INV 611",
+    "width": 0.67,
+    "height": 0.82,
+    "ratio": 0.80385,
+    "source": "https://commons.wikimedia.org/wiki/File:Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3537,
+      4400
+    ],
+    "n": "712"
+  },
+  {
+    "id": 108,
+    "ark": "cl010060771",
+    "inv": "INV 610",
+    "width": 1.6,
+    "height": 2.68,
+    "ratio": 0.59159,
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Grand_Saint_Michel%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      2603,
+      4400
+    ],
+    "n": "710"
+  },
+  {
+    "id": 109,
+    "ark": "cl010064918",
+    "inv": "MI 1448",
+    "width": 0.21,
+    "height": 0.24,
+    "ratio": 0.87213,
+    "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3837,
+      4400
+    ],
+    "n": "837"
+  },
+  {
+    "id": 110,
+    "ark": "cl010064324",
+    "inv": "RF 1983 28",
+    "width": 0.45,
+    "height": 0.51,
+    "ratio": 0.88013,
+    "source": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      4363
+    ],
+    "n": "837"
+  },
+  {
+    "id": 111,
+    "ark": "cl010062528",
+    "inv": "INV 7300",
+    "width": 1.21,
+    "height": 0.85,
+    "ratio": 1.403,
+    "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_%28deuxi%C3%A8me_version%29.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      2737
+    ],
+    "n": "825"
+  },
+  {
+    "id": 112,
+    "ark": "cl010061995",
+    "inv": "INV 8525",
+    "width": 1.94,
+    "height": 1.29,
+    "ratio": 1.52502,
+    "source": "https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      2518
+    ],
+    "n": "917"
+  },
+  {
+    "id": 114,
+    "ark": "cl010277627",
+    "inv": "LL 299",
+    "width": null,
+    "height": 2.04,
+    "ratio": 0.53171,
+    "source": "https://commons.wikimedia.org/wiki/File:Front_views_of_the_Venus_de_Milo.jpg",
+    "credit": "Livioandronico2013",
+    "lic": "CC BY-SA 4.0",
+    "pixels": [
+      2340,
+      4400
+    ],
+    "n": "345"
+  },
+  {
+    "id": 115,
+    "ark": "cl010252531",
+    "inv": "NIII 2447",
+    "width": 1.78,
+    "height": 5.64,
+    "ratio": 0.75338,
+    "source": "https://commons.wikimedia.org/wiki/File:Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg",
+    "credit": "Musée du Louvre",
+    "lic": "CC0",
+    "pixels": [
+      3315,
+      4400
+    ],
+    "n": "703"
+  },
+  {
+    "id": 116,
+    "ark": "cl010174436",
+    "inv": "SB 8",
+    "width": 0.79,
+    "height": 2.25,
+    "ratio": 0.6075,
+    "source": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+    "credit": "Mbzt",
+    "lic": "CC BY 3.0",
+    "pixels": [
+      2673,
+      4400
+    ],
+    "n": "227"
+  },
+  {
+    "id": 117,
+    "ark": "cl010006582",
+    "inv": "E 3023",
+    "width": 0.44,
+    "height": 0.537,
+    "ratio": 0.89531,
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg",
+    "credit": "Musée du Louvre",
+    "lic": "CC0",
+    "pixels": [
+      3840,
+      4289
+    ],
+    "n": "635"
+  },
+  {
+    "id": 118,
+    "ark": "cl010010062",
+    "inv": "N 23",
+    "width": 1.54,
+    "height": 1.83,
+    "ratio": 1.22566,
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_sphinx_de_Tanis_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_N_23_%3B_A_23_%3B_Salt_3837.jpg",
+    "credit": "Musée du Louvre",
+    "lic": "CC0",
+    "pixels": [
+      3840,
+      3133
+    ],
+    "n": "338"
+  },
+  {
+    "id": 121,
+    "ark": "cl010065402",
+    "inv": "RF 1937 1",
+    "width": 1.25,
+    "height": 0.96,
+    "ratio": 1.34454,
+    "source": "https://commons.wikimedia.org/wiki/File:Gabrielle_d%27Estr%C3%A9es_et_une_de_ses_s%C5%93urs_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1937_1.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      2856
+    ],
+    "n": "824"
+  },
+  {
+    "id": 123,
+    "ark": "cl010066276",
+    "inv": "RF 1972 8",
+    "width": 1.46,
+    "height": 1.06,
+    "ratio": 1.37783,
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      2787
+    ],
+    "n": "912"
+  },
+  {
+    "id": 125,
+    "ark": "cl010065566",
+    "inv": "RF 1158",
+    "width": 1.62,
+    "height": 0.91,
+    "ratio": 1.79188,
+    "source": "https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      2143
+    ],
+    "n": "702"
+  },
+  {
+    "id": 126,
+    "ark": "cl010065757",
+    "inv": "RF 2346",
+    "width": 4.96,
+    "height": 3.92,
+    "ratio": 1.27787,
+    "source": "https://commons.wikimedia.org/wiki/File:La_Mort_de_Sardanapale_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2346.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3840,
+      3005
+    ],
+    "n": "700"
+  },
+  {
+    "id": 127,
+    "ark": "cl010062374",
+    "inv": "INV 775",
+    "width": 0.563,
+    "height": 0.729,
+    "ratio": 0.77248,
+    "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      3399,
+      4400
+    ],
+    "n": "710"
+  }
+]

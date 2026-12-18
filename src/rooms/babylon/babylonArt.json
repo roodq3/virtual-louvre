@@ -1,0 +1,145 @@
+[
+  {
+    "id": 761,
+    "ark": "cl010121492",
+    "inv": "SB 61",
+    "width": 0.52,
+    "height": 0.89,
+    "depth": 0.555,
+    "file": "761",
+    "lic": "Louvre CGU 4.1.1.2",
+    "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Philippe Fuzeau",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000121492/0000557974_OG.JPG",
+    "pixels": [
+      1069,
+      1500
+    ],
+    "title": [
+      "合手祈祷的君王坐像",
+      "Seated ruler in prayer"
+    ],
+    "description": [
+      "君王合掌坐在方座上，长袍露出右肩。原有的阿卡德语铭文被埃兰王舒特鲁克·纳洪特命人磨去，石像由此留下两段历史。",
+      "The ruler sits with clasped hands and a bare right shoulder. The Elamite king Shutruk-Nahhunte had the earlier Akkadian inscription erased."
+    ],
+    "artist": [
+      "美索不达米亚",
+      "Mesopotamia"
+    ],
+    "date": [
+      "公元前 2000–1800 年",
+      "2000–1800 BC"
+    ],
+    "medium": [
+      "辉长岩",
+      "Gabbro"
+    ]
+  },
+  {
+    "id": 763,
+    "ark": "cl010144552",
+    "inv": "AO 19825",
+    "width": 1.235,
+    "height": 0.76,
+    "file": "763",
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000144552/0000217072_OG.JPG",
+    "credit": "© 2009 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      890
+    ],
+    "title": [
+      "主持献祭的君王",
+      "The master of the sacrifice"
+    ],
+    "description": [
+      "马里王宫壁画保留了一列走向祭场的人物和一头公牛。人物大小悬殊，服饰最华丽的君王统领着队列。",
+      "A bull and a procession of figures survive on this wall painting from the palace of Mari. The change in scale draws attention to the richly dressed king."
+    ],
+    "date": [
+      "约公元前 1780 年",
+      "c. 1780 BC"
+    ],
+    "artist": [
+      "马里王宫",
+      "Palace of Mari"
+    ],
+    "medium": [
+      "灰泥壁画",
+      "Painting on plaster"
+    ]
+  },
+  {
+    "id": 765,
+    "ark": "cl010152047",
+    "inv": "AO 2776",
+    "width": 0.55,
+    "height": 0.49,
+    "depth": 0.16,
+    "file": "765",
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000152047/0000558507_OG.JPG",
+    "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1124
+    ],
+    "title": [
+      "马尔丁石碑",
+      "Stele of Mardin"
+    ],
+    "description": [
+      "石碑的一角保留了战胜者与俘虏的形象。斜向展开的肢体和衣褶把目光引向两个人物相接的地方。",
+      "The surviving section of this diorite stele sets a victorious ruler against a captive. The diagonals of limbs and drapery draw the two figures together."
+    ],
+    "date": [
+      "公元前 1807–1775 年",
+      "1807–1775 BC"
+    ],
+    "artist": [
+      "美索不达米亚",
+      "Mesopotamia"
+    ],
+    "medium": [
+      "闪长岩",
+      "Diorite"
+    ]
+  },
+  {
+    "id": 767,
+    "ark": "cl010174435",
+    "inv": "SB 7",
+    "width": 0.615,
+    "height": 0.843,
+    "depth": 0.135,
+    "file": "767",
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000174435/0000371681_OG.JPG",
+    "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1193,
+      1500
+    ],
+    "title": [
+      "棕榈树前的奠酒图石碑",
+      "Stele with a libation before a palm"
+    ],
+    "description": [
+      "站立的人物在棕榈树前奠酒，端坐的神祇手执环与杖。上端的星体符号与下方的人物分处两层。",
+      "A standing figure pours a libation before a palm, facing a seated deity with a rod and ring. Celestial emblems occupy the curved top."
+    ],
+    "date": [
+      "公元前 2112–2004 年",
+      "2112–2004 BC"
+    ],
+    "artist": [
+      "乌尔第三王朝",
+      "Third Dynasty of Ur"
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "cl010115582": [
+    {
+      "file": "cl010115582-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "pixels": [
+        434,
+        650
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000115582/0000955007_OG.JPG",
+      "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Olivier Ouadah"
+    },
+    {
+      "file": "cl010115582-2",
+      "label": [
+        "馆藏图 3",
+        "Museum image 3"
+      ],
+      "pixels": [
+        758,
+        506
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000115582/0000955008_OG.JPG",
+      "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Olivier Ouadah"
+    },
+    {
+      "file": "cl010115582-3",
+      "label": [
+        "馆藏图 4",
+        "Museum image 4"
+      ],
+      "pixels": [
+        434,
+        650
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000115582/0000955009_OG.JPG",
+      "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Olivier Ouadah"
+    },
+    {
+      "file": "cl010115582-4",
+      "label": [
+        "馆藏图 5",
+        "Museum image 5"
+      ],
+      "pixels": [
+        434,
+        650
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000115582/0000955010_OG.JPG",
+      "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Olivier Ouadah"
+    },
+    {
+      "file": "cl010115582-5",
+      "label": [
+        "馆藏图 6",
+        "Museum image 6"
+      ],
+      "pixels": [
+        758,
+        506
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000115582/0000955011_OG.JPG",
+      "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Olivier Ouadah"
+    },
+    {
+      "file": "cl010115582-6",
+      "label": [
+        "馆藏图 7",
+        "Museum image 7"
+      ],
+      "pixels": [
+        434,
+        650
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000115582/0000955012_OG.JPG",
+      "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Olivier Ouadah"
+    }
+  ]
+}

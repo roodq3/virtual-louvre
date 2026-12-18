@@ -1,0 +1,116 @@
+{
+  "cl010260927": [
+    {
+      "file": "cl010260927-3",
+      "label": [
+        "馆藏图 4",
+        "Museum image 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000260927/0000825491_OG.JPG",
+      "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1125,
+        1500
+      ]
+    }
+  ],
+  "cl010263891": [
+    {
+      "file": "cl010263891-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000263891/0000625474_OG.JPG",
+      "credit": "© 2009 Musée du Louvre, Dist. GrandPalaisRmn / Daniel Lebée/Carine Deambrosis",
+      "pixels": [
+        512,
+        768
+      ]
+    }
+  ],
+  "cl010274421": [
+    {
+      "file": "cl010274421-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000274421/0001121362_OG.JPG",
+      "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+      "pixels": [
+        1316,
+        1500
+      ]
+    }
+  ],
+  "cl010284066": [
+    {
+      "file": "cl010284066-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000284066/0000626983_OG.JPG",
+      "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+      "pixels": [
+        1123,
+        1500
+      ]
+    }
+  ],
+  "cl010286384": [
+    {
+      "file": "cl010286384-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000286384/0000625300_OG.JPG",
+      "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010286384-3",
+      "label": [
+        "馆藏图 4",
+        "Museum image 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000286384/0000625303_OG.JPG",
+      "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+      "pixels": [
+        1355,
+        1500
+      ]
+    },
+    {
+      "file": "cl010286384-5",
+      "label": [
+        "馆藏图 6",
+        "Museum image 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000286384/0000622043_OG.JPG",
+      "credit": "© 1997 Musée du Louvre, Dist. GrandPalaisRmn / Christian Larrieu",
+      "pixels": [
+        1021,
+        1500
+      ]
+    },
+    {
+      "file": "cl010286384-6",
+      "label": [
+        "馆藏图 7",
+        "Museum image 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000286384/0000622041_OG.JPG",
+      "credit": "© 1996 Musée du Louvre, Dist. GrandPalaisRmn / Christian Larrieu",
+      "pixels": [
+        1044,
+        1500
+      ]
+    }
+  ]
+}

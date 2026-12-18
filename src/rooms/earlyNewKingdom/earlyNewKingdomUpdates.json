@@ -1,0 +1,386 @@
+{
+  "changed": {
+    "cl010007065": {
+      "location": "non exposé",
+      "date": "2026-08-11",
+      "inv": "E 4877",
+      "inventory": [
+        "E 4877",
+        "Raifé n°295"
+      ]
+    },
+    "cl010007859": {
+      "location": "Turin (Italie), Museo Egizio",
+      "date": "2026-08-11",
+      "inv": "E 13988",
+      "inventory": [
+        "E 13988"
+      ]
+    },
+    "cl010009028": {
+      "location": "Sully, [AE] Salle 637 - Le Nouvel Empire - De la reconquête à Aménophis III, Vitrine 12",
+      "date": "2026-03-24",
+      "inv": "N 1147 A",
+      "inventory": [
+        "N 1147 A",
+        "Drovetti n°223"
+      ]
+    },
+    "cl010009291": {
+      "location": "Sully, [AE] Salle 637 - Le Nouvel Empire - De la reconquête à Aménophis III, Vitrine 2",
+      "date": "2026-04-23",
+      "inv": "E 7166",
+      "inventory": [
+        "E 7166",
+        "E 7659"
+      ]
+    },
+    "cl010014500": {
+      "location": "non exposé",
+      "date": "2026-04-04",
+      "inv": "E 1069",
+      "inventory": [
+        "E 1069",
+        "N 787 B",
+        "Clot bey C 21 P n°95"
+      ]
+    }
+  },
+  "more": {
+    "cl010006685": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000006685/0001344237_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Stéphane Maréchalle",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000006685/0001344238_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Stéphane Maréchalle",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000006685/0001344239_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Stéphane Maréchalle",
+        "type": ""
+      }
+    ],
+    "cl010007049": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007049/0001344240_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Stéphane Maréchalle",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007049/0001344241_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Stéphane Maréchalle",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007049/0001344245_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Stéphane Maréchalle",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000007049/0001344242_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Stéphane Maréchalle",
+        "type": ""
+      }
+    ],
+    "cl010009291": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009291/0001328574_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Benoît Touchard SUMMUM3D",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009291/0001328578_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Benoît Touchard SUMMUM3D",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009291/0001328581_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Benoît Touchard SUMMUM3D",
+        "type": ""
+      }
+    ],
+    "cl010009292": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009292/0001328585_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Benoît Touchard SUMMUM3D",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009292/0001328587_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Benoît Touchard SUMMUM3D",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009292/0001328589_OG.JPG",
+        "credit": "© 2025 Musée du Louvre, Dist. GrandPalaisRmn / Benoît Touchard SUMMUM3D",
+        "type": ""
+      }
+    ],
+    "cl010009927": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009927/0001372042_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009927/0001372164_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000009927/0001372165_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010019368": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000019368/0001381264_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010021442": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021442/0001372029_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021442/0001372131_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021442/0001372132_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010021447": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021447/0001372133_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021447/0001372134_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010021449": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021449/0001372030_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021449/0001372135_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021449/0001372136_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021449/0001372137_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010021456": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021456/0001372031_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000021456/0001372054_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010025830": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000025830/0001372034_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000025830/0001372066_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000025830/0001372082_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000025830/0001372095_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010028862": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000028862/0001381311_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030057": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030057/0001390562_OG.JPG",
+        "credit": "© 2026 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+        "type": ""
+      }
+    ],
+    "cl010030333": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030333/0001368785_OG.JPG",
+        "credit": "© 2026 Musée du Louvre / Département des Antiquités égyptiennes",
+        "type": ""
+      }
+    ],
+    "cl010030425": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030425/0001381277_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030425/0001381282_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030426": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030426/0001381279_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030426/0001381283_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030426/0001381296_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030428": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030428/0001381278_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030428/0001381285_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030458": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030458/0001381293_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030458/0001381294_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030548": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030548/0001381272_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030560": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030560/0001381263_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030560/0001381266_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030561": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030561/0001381267_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030561/0001381268_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030562": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030562/0001381275_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      },
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030562/0001381276_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030573": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030573/0001381312_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030574": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030574/0001381292_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030607": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030607/0001381291_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030608": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030608/0001381287_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ],
+    "cl010030630": [
+      {
+        "url": "https://collections.louvre.fr/media/cache/large/0000000021/0000030630/0001381286_OG.JPG",
+        "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+        "type": ""
+      }
+    ]
+  },
+  "parts": {}
+}

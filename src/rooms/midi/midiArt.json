@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1882,
+    "n": "165624",
+    "ark": "cl010007400",
+    "inv": "N 21",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Egypt"
+    ],
+    "date": [
+      "约公元前 1738 至前 1719 年，后经改刻",
+      "About 1738–1719 BC, later reinscribed"
+    ],
+    "title": [
+      "塔尼斯的王者狮身人面像",
+      "Royal sphinx from Tanis"
+    ],
+    "description": [
+      "狮身伏在石座上，人的面孔朝前，条纹头巾垂落在胸前。王者的额上有蛇形徽饰，下颌留着笔直的假须。这尊雕像出土于尼罗河三角洲东部的塔尼斯，后来曾为拉美西斯二世和梅伦普塔赫所用。象形文字的刻痕里还留有颜料。",
+      "A human face rises above the reclining body of a lion. The striped nemes headdress falls over the chest, framing a straight ceremonial beard. A royal cobra crowns the brow. Found at Tanis in the eastern Nile Delta, the sphinx was reused by Ramesses II and Merneptah. Traces of paint survive in the carved hieroglyphs."
+    ],
+    "medium": [
+      "粉红花岗岩，留有颜料",
+      "Pink granite with traces of paint"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007400/0001392608_OG.JPG",
+    "credit": "© 2024 Musée du Louvre, Dist. GrandPalaisRmn / Audrey Viger",
+    "pixels": [
+      1500,
+      1000
+    ],
+    "measuredCm": [
+      {
+        "height": 170.0,
+        "length": 322.0
+      }
+    ],
+    "height": 1.7,
+    "length": 3.22
+  },
+  {
+    "id": 1883,
+    "n": "165624",
+    "ark": "cl010095564",
+    "inv": "RF 4637",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "博纳布·德·鲁热子爵",
+      "Vicomte Bonabes de Rougé"
+    ],
+    "date": [
+      "年代未详",
+      "Undated"
+    ],
+    "title": [
+      "商博良",
+      "Champollion"
+    ],
+    "description": [
+      "胸像纪念法国学者让－弗朗索瓦·商博良。他在 1822 年发表的研究为释读古埃及象形文字奠定了基础。雕刻家沿双颊刻出浓密的鬓角，细密的发卷与平滑的胸部形成对照。底座正面刻着他的姓氏 CHAMPOLLION。",
+      "This bust commemorates the French scholar Jean-François Champollion, whose work published in 1822 laid the foundations for deciphering Egyptian hieroglyphs. The finely carved curls and full sideburns contrast with the smooth marble of the chest. His surname appears in capital letters across the base."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000095564/0001150418_OG.JPG",
+    "credit": "© 2022 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      976,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 64.0,
+        "width": 35.0,
+        "diameter": 30.5
+      }
+    ],
+    "height": 0.64,
+    "width": 0.35,
+    "diameter": 0.305
+  },
+  {
+    "id": 1884,
+    "n": "165624",
+    "ark": "cl010472801",
+    "inv": "RFML.HL.2020.3.1",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃利亚斯·克雷斯潘",
+      "Elias Crespin"
+    ],
+    "date": [
+      "2020 年",
+      "2020"
+    ],
+    "title": [
+      "南楼梯的波动",
+      "L’Onde du Midi"
+    ],
+    "description": [
+      "抬头看，128 根涂成蓝色和黑色的铝管悬在柱列之间。电机牵动纤细的尼龙线，使横杆依次升降、倾斜。从桥的一端看过去，平行线时而汇成一片，时而像波浪一样展开。卢浮宫为纪念玻璃金字塔落成三十周年，委托克雷斯潘为这里创作了这件动态装置。",
+      "Above the landing, 128 aluminium tubes painted blue and black hang between the columns. Motors draw on fine nylon threads, raising and tilting the bars in sequence. Seen from one end of the bridge, the lines gather into a plane and open into waves. The Louvre commissioned Crespin to create the work to mark the thirtieth anniversary of the Pyramid."
+    ],
+    "medium": [
+      "铝、尼龙",
+      "Aluminium and nylon"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000472801/0001341166_OG.JPG",
+    "credit": "© Elias Crespin, L'Onde du Midi, 2025 © 2025 Musée du Louvre, Dist. GrandPalaisRmn / Mehrak Habibi",
+    "pixels": [
+      1000,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "width": 150.0,
+        "depth": 953.0
+      }
+    ],
+    "width": 1.5,
+    "depth": 9.53
+  }
+]

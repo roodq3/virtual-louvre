@@ -1,0 +1,555 @@
+[
+  {
+    "id": 1740,
+    "n": "336",
+    "ark": "cl010010155",
+    "inv": "E 17111",
+    "width": 0.775,
+    "height": 0.49,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "阿蒙涅姆赫特二世至塞努斯雷特二世时期",
+      "Amenemhat II to Senusret II"
+    ],
+    "title": [
+      "运送木乃伊的葬船模型",
+      "Model funerary boat carrying a mummy"
+    ],
+    "description": [
+      "船中央的篷顶下安放着一张防腐床，木乃伊平躺在上面。身披斗篷的人蹲坐在床旁。彩绘小像将运送死者的河上行程保存在这艘木船里。",
+      "A mummy lies on an embalming bed beneath the canopy in the middle of the boat. A cloaked figure crouches beside the bed. The painted figures preserve a moment on the river journey of the dead."
+    ],
+    "medium": [
+      "彩绘木",
+      "Painted wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010155/0000144688_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      1123
+    ],
+    "measuredCm": [
+      {
+        "height": 49.0,
+        "length": 77.5,
+        "width": 19.0
+      }
+    ],
+    "depth": 0.19
+  },
+  {
+    "id": 1741,
+    "n": "336",
+    "ark": "cl010010160",
+    "inv": "E 11993",
+    "width": 0.89,
+    "height": 0.285,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十二王朝早期",
+      "Early Dynasty 12"
+    ],
+    "title": [
+      "饰有乌加特眼的六桨船模型",
+      "Model boat with six oars and a wedjat eye"
+    ],
+    "description": [
+      "一只乌加特眼画在黄色船身上。十个人物分布在船上，六支细长的桨向舷外伸出。桨手前倾的姿态与两端直立的人物相互呼应。",
+      "A wedjat eye is painted on the yellow hull. Ten figures occupy the boat and six long oars project over the sides. The forward lean of the rowers sets them apart from the upright figures at the ends."
+    ],
+    "medium": [
+      "彩绘木",
+      "Painted wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010160/0000145939_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      1123
+    ],
+    "measuredCm": [
+      {
+        "height": 28.5,
+        "length": 89.0
+      }
+    ]
+  },
+  {
+    "id": 1742,
+    "n": "336",
+    "ark": "cl010021667",
+    "inv": "N 2457",
+    "width": 1.073,
+    "height": 0.308,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第六王朝至第一中间期",
+      "Dynasty 6 to the First Intermediate Period"
+    ],
+    "title": [
+      "两端上翘的木舟模型",
+      "Wooden model boat with upturned ends"
+    ],
+    "description": [
+      "船体从低垂的中段向两端翘起。工匠在木胎上敷灰，再施以彩绘。船上的人物有的蹲坐，有的直立，旧日的色彩在人物身上仍清晰可辨。",
+      "The hull curves up at each end from a low central section. The wood was coated with plaster and then painted. Traces of colour are still clear on the standing and crouching figures aboard."
+    ],
+    "medium": [
+      "敷灰彩绘木",
+      "Painted and plastered wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000021667/0000348640_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1075
+    ],
+    "measuredCm": [
+      {
+        "height": 30.8,
+        "length": 107.3,
+        "width": 21.0
+      }
+    ],
+    "depth": 0.21
+  },
+  {
+    "id": 1743,
+    "n": "336",
+    "ark": "cl010036906",
+    "inv": "E 32566",
+    "width": 1.35,
+    "height": 0.21,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第六王朝",
+      "Dynasty 6"
+    ],
+    "title": [
+      "二十九名桨手的长舟模型",
+      "Model longboat with twenty-nine rowers"
+    ],
+    "description": [
+      "长舟全长 135 厘米，宽仅 11 厘米。船上的三十二个人物中有二十九名桨手、一名船主和一名探水员，另有一人是后来添配的。沿船身依次坐开的桨手几乎占满了整条船。",
+      "The hull measures 135 cm in length and just 11 cm across. Its thirty-two figures include twenty-nine rowers, the owner and a man who sounds the depth of the water. One figure was added later. The seated rowers occupy almost the entire length of the boat."
+    ],
+    "medium": [
+      "敷灰彩绘木",
+      "Painted and plastered wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000036906/0000147462_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      1123
+    ],
+    "measuredCm": [
+      {
+        "height": 21.0,
+        "length": 135.0,
+        "width": 11.0
+      }
+    ],
+    "depth": 0.11
+  },
+  {
+    "id": 1744,
+    "n": "336",
+    "ark": "cl010010154",
+    "inv": "E 11999 + E 12027",
+    "width": 0.81,
+    "height": 0.385,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十二王朝早期",
+      "Early Dynasty 12"
+    ],
+    "title": [
+      "绿船身的彩绘木船模型",
+      "Painted model boat with a green hull"
+    ],
+    "description": [
+      "船上有十个人物，前后分布着船桨和操纵航向的舵桨。绿色船身上画有一只乌加特眼，细长的桨杆从两舷斜伸向水面。",
+      "Ten figures share the boat with its rowing and steering oars. A wedjat eye is painted on the green hull. The slender shafts of the oars angle down from both sides towards the water."
+    ],
+    "medium": [
+      "彩绘木",
+      "Painted wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010154/0000144946_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      1123
+    ],
+    "measuredCm": [
+      {
+        "height": 38.5,
+        "length": 81.0
+      }
+    ]
+  },
+  {
+    "id": 1745,
+    "n": "336",
+    "ark": "cl010011465",
+    "inv": "E 5539",
+    "width": 0.503,
+    "height": 0.11599999999999999,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "中王国时期",
+      "Middle Kingdom"
+    ],
+    "title": [
+      "小木舟模型",
+      "Small wooden model boat"
+    ],
+    "description": [
+      "这只小舟长约半米，两端渐细上翘。没有船篷或人物遮挡，船舷下弯的弧线和两端不同的轮廓一目了然。",
+      "The little boat is about half a metre long. Both ends taper and turn upwards. With no figures or canopy to interrupt the outline, the sweep of the gunwale and the different shapes of the two ends are easy to see."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000011465/0000060114_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      977
+    ],
+    "measuredCm": [
+      {
+        "height": 11.6,
+        "length": 50.3,
+        "width": 8.7
+      }
+    ],
+    "depth": 0.087
+  },
+  {
+    "id": 1746,
+    "n": "336",
+    "ark": "cl010004064",
+    "inv": "E 27136",
+    "width": 0.621,
+    "height": 0.253,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "早王朝时期",
+      "Early Dynastic Period"
+    ],
+    "title": [
+      "饰人字纹的陶船模型",
+      "Terracotta boat with chevron decoration"
+    ],
+    "description": [
+      "陶船两端高高翘起，船舱里有一块倾斜的突起。船身带有刻划和彩绘的人字纹及带状装饰。",
+      "The ends of this terracotta boat rise steeply. An angled projection stands inside the hull. Incision and paint were used to decorate the vessel with chevrons and bands."
+    ],
+    "medium": [
+      "彩绘陶",
+      "Painted terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000004064/0001124595_OG.JPG",
+    "credit": "© GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      640,
+      472
+    ],
+    "measuredCm": [
+      {
+        "height": 25.3,
+        "length": 62.1
+      }
+    ]
+  },
+  {
+    "id": 1747,
+    "n": "336",
+    "ark": "cl010010150",
+    "inv": "E 284",
+    "width": 0.67,
+    "height": 0.295,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "中王国时期",
+      "Middle Kingdom"
+    ],
+    "title": [
+      "带弧顶船篷的木船模型",
+      "Wooden model boat with an arched canopy"
+    ],
+    "description": [
+      "船篷由细柱撑起，弧形的篷顶上绘有一道道深色条纹。船上共有八个人物，船端站立的人俯身握住一根长桨。",
+      "Slender posts support a curved canopy painted with dark stripes. Among the eight figures aboard, a man standing at the end of the boat leans into a long oar."
+    ],
+    "medium": [
+      "彩绘木",
+      "Painted wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010150/0000146705_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      1123
+    ],
+    "measuredCm": [
+      {
+        "height": 29.5,
+        "length": 67.0,
+        "thickness": 15.5
+      }
+    ],
+    "depth": 0.155
+  },
+  {
+    "id": 1748,
+    "n": "336",
+    "ark": "cl010004193",
+    "inv": "E 26092",
+    "width": 1.57,
+    "height": 0.55,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "可能为第五至第六王朝",
+      "Possibly Dynasty 5 or 6"
+    ],
+    "title": [
+      "持叉捕鱼图浮雕残片",
+      "Fragment of a relief of fishing with a harpoon"
+    ],
+    "description": [
+      "这块石灰岩浮雕保留了捕鱼场景的下半部。蓝色水纹之间可以辨认出罗非鱼、鲶鱼和鳗鱼等不同的鱼。工匠用浅浮雕勾出鱼身，再以颜色表现鳞片和鱼鳍。",
+      "The lower part of a fishing scene survives on this limestone relief. Tilapia, catfish and eels are among the fish that can be distinguished in the blue water. Raised outlines define the bodies, with paint picking out scales and fins."
+    ],
+    "medium": [
+      "彩绘石灰岩",
+      "Painted limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000004193/0000333525_OG.JPG",
+    "credit": "© 2014 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      612
+    ],
+    "measuredCm": [
+      {
+        "height": 55.0,
+        "width": 157.0,
+        "thickness": 3.5
+      }
+    ],
+    "depth": 0.035
+  },
+  {
+    "id": 1749,
+    "n": "336",
+    "ark": "cl010045176",
+    "inv": "AF 6270",
+    "width": 0.462,
+    "height": 0.165,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "可能为拜占庭时期",
+      "Possibly Byzantine"
+    ],
+    "title": [
+      "尼罗河沼泽景象",
+      "A marsh on the Nile"
+    ],
+    "description": [
+      "两块相接的石灰岩残片上刻有纸莎草、渔人和小船。两个人坐在船中，另一人手中的物体看起来像一只鸟。",
+      "Two joined limestone fragments show papyrus, fishermen and a small boat. Two men sit in the boat while another figure appears to hold a bird."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000045176/0000083774_OG.JPG",
+    "credit": "© 2009 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "thickness": 7.0,
+        "height": 16.5,
+        "length": 46.2
+      }
+    ],
+    "depth": 0.07
+  },
+  {
+    "id": 1750,
+    "n": "336",
+    "ark": "cl010024582",
+    "inv": "E 27208",
+    "width": 0.485,
+    "height": 0.87,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十五王朝",
+      "Dynasty 25"
+    ],
+    "title": [
+      "哈比神进献供品的墙面浮雕",
+      "Wall relief of Hapy bringing offerings"
+    ],
+    "description": [
+      "上层刻着两位哈比神的形象，手中托着供桌和水壶。下层刻着一排护佑符号。图案向砂岩表面以下凿入，人物的轮廓在侧光下显得格外清楚。",
+      "Two figures of Hapy bearing offerings and ewers occupy the upper register. A frieze of protective signs runs below them. The outlines were cut into the sandstone in sunk relief and stand out in raking light."
+    ],
+    "medium": [
+      "砂岩",
+      "Sandstone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000024582/0000836235_OG.JPG",
+    "credit": "© 2018 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 87.0,
+        "width": 48.5,
+        "thickness": 9.0
+      }
+    ],
+    "depth": 0.09
+  },
+  {
+    "id": 1751,
+    "n": "336",
+    "ark": "cl010010955",
+    "inv": "AF 10010",
+    "width": 0.66,
+    "height": 0.73,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "麦伦普塔时期",
+      "Reign of Merneptah"
+    ],
+    "title": [
+      "刻有克努姆神的过梁残片",
+      "Lintel fragment with the god Khnum"
+    ],
+    "description": [
+      "残存的砂岩过梁上，公羊头的克努姆神戴着阿特夫冠，手持曲剑和权杖。成列的神祇原本分成两组，左右对称。",
+      "On the surviving sandstone lintel, the ram-headed god Khnum wears an atef crown and holds a curved sword and a sceptre. The procession of deities was organised into two symmetrical groups."
+    ],
+    "medium": [
+      "彩绘砂岩",
+      "Painted sandstone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010955/0000342589_OG.JPG",
+    "credit": "© 2014 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1149,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 73.0,
+        "width": 66.0,
+        "thickness": 15.5
+      }
+    ],
+    "depth": 0.155
+  },
+  {
+    "id": 1752,
+    "n": "336",
+    "ark": "cl010021396",
+    "inv": "E 20043",
+    "width": 0.408,
+    "height": 0.485,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十一至二十二王朝",
+      "Dynasties 21–22"
+    ],
+    "title": [
+      "绘有上下埃及统一图案的棺板",
+      "Coffin panel depicting the union of the Two Lands"
+    ],
+    "description": [
+      "木棺侧板上绘有象征上下埃及统一的图案。图中还能看到奥西里斯的王名圈、荷鲁斯和站在西方符号上的凤凰。木板背面留有沥青。",
+      "The painted side of a wooden coffin depicts the union of Upper and Lower Egypt. A cartouche of Osiris, Horus and a phoenix standing on the sign for the west also appear. Bitumen survives on the reverse."
+    ],
+    "medium": [
+      "木、沥青与彩绘",
+      "Painted wood and bitumen"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000021396/0000383484_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1124,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 48.5,
+        "width": 40.8,
+        "thickness": 3.1
+      }
+    ],
+    "depth": 0.031
+  }
+]

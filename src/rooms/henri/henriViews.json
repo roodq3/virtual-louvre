@@ -1,0 +1,86 @@
+{
+  "cl010258242": [
+    {
+      "file": "cl010258242-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000258242/0000634851_OG.JPG",
+      "credit": "© 2014 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        1071,
+        1500
+      ]
+    },
+    {
+      "file": "cl010258242-2",
+      "label": [
+        "馆藏图 3",
+        "Museum image 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000258242/0000634852_OG.JPG",
+      "credit": "© 2014 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        950,
+        1500
+      ]
+    },
+    {
+      "file": "cl010258242-3",
+      "label": [
+        "馆藏图 4",
+        "Museum image 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000258242/0000634853_OG.JPG",
+      "credit": "© 2014 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        1215,
+        1500
+      ]
+    },
+    {
+      "file": "cl010258242-4",
+      "label": [
+        "馆藏图 5",
+        "Museum image 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000258242/0000634854_OG.JPG",
+      "credit": "© 2014 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        1500,
+        1209
+      ]
+    }
+  ],
+  "cl010258244": [
+    {
+      "file": "cl010258244-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000258244/0001090769_OG.JPG",
+      "credit": "© Musée du Louvre / Département des Antiquités grecques, étrusques et romaines",
+      "pixels": [
+        1068,
+        1072
+      ]
+    }
+  ],
+  "cl010258269": [
+    {
+      "file": "cl010258269-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000258269/0000432127_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        407,
+        583
+      ]
+    }
+  ]
+}

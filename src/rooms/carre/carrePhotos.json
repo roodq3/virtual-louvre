@@ -1,0 +1,74 @@
+[
+  [
+    "carre-room",
+    ["沿中轴望向大画廊 · 2015", "Looking west along the central aisle · 2015"],
+    "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Antoine Mongodin",
+    "https://collections.louvre.fr/media/room_image/MO151003.jpg",
+    [
+      [479, 9.6, 60],
+      [489, 28.5, 64],
+      [471, 34, 60],
+      [474, 34, 65.3],
+      [483, 41, 57.6],
+      [486, 38.6, 65],
+      [470, 40.7, 64.2],
+      [482, 46, 65],
+      [478, 54.75, 59],
+      [490, 55.1, 65],
+      [473, 58.3, 62.4],
+      [494, 73.2, 56.5],
+      [477, 87.3, 54.6],
+      [488, 87.6, 63.1],
+      [484, 96.7, 61.7]
+    ]
+  ],
+  [
+    "carre-west",
+    ["西北角的两排画作 · 2011", "Two registers in the northwest corner · 2011"],
+    "huangjiahui · CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Louvre_-_Denon_Room_3_-_01.jpg",
+    [
+      [471, 17, 53],
+      [474, 16.7, 65.5],
+      [483, 32, 50],
+      [470, 27, 65],
+      [486, 32, 65],
+      [478, 61, 52],
+      [490, 62, 65],
+      [491, 90, 53]
+    ]
+  ],
+  [
+    "carre-entry",
+    ["通往大画廊 · 2018", "Looking towards the Grande Galerie · 2018"],
+    "Tangopaso · Public domain",
+    "https://commons.wikimedia.org/wiki/File:Salon_Carr%C3%A9_D201805_1.jpg",
+    [
+      [479, 16, 81],
+      [489, 36, 84],
+      [471, 43, 80],
+      [474, 42, 85],
+      [483, 51, 77],
+      [494, 82, 76]
+    ]
+  ],
+  [
+    "carre-east",
+    ["东墙与双面隔墙 · 2018", "East wall and the double-sided partition · 2018"],
+    "Tangopaso · Public domain",
+    "https://commons.wikimedia.org/wiki/File:Salon_Carr%C3%A9_D201805_2.jpg",
+    [
+      [491, 9, 79],
+      [475, 36, 79],
+      [485, 54, 78],
+      [495, 69, 77]
+    ]
+  ],
+  [
+    "carre-sky",
+    ["方形厅的玻璃天窗 · 2023", "Skylight of the Salon Carré · 2023"],
+    "APK · CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Salon_Carr%C3%A9_-_ceiling.jpg",
+    []
+  ]
+]

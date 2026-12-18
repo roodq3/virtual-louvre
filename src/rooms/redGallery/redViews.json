@@ -1,0 +1,5370 @@
+{
+  "cl010059198": [
+    {
+      "file": "cl010059198-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059198/0000050023_OG.JPG",
+      "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        623,
+        768
+      ]
+    },
+    {
+      "file": "cl010059198-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059198/0000133957_OG.JPG",
+      "credit": "© 1995 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1151,
+        1500
+      ]
+    }
+  ],
+  "cl010059199": [
+    {
+      "file": "cl010059199-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000560597_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1022
+      ]
+    },
+    {
+      "file": "cl010059199-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868033_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1174,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059199-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868034_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1096,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059199-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868035_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1373
+      ]
+    },
+    {
+      "file": "cl010059199-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868036_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1222
+      ]
+    },
+    {
+      "file": "cl010059199-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868037_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1159,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059199-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868038_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1118
+      ]
+    },
+    {
+      "file": "cl010059199-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868039_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1034
+      ]
+    },
+    {
+      "file": "cl010059199-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868040_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1210,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059199-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868041_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1067,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059199-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868042_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1128
+      ]
+    },
+    {
+      "file": "cl010059199-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868043_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1050
+      ]
+    },
+    {
+      "file": "cl010059199-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000868044_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1296
+      ]
+    },
+    {
+      "file": "cl010059199-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059199/0000597399_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        554
+      ]
+    },
+    {
+      "file": "cl010059199-14",
+      "label": [
+        "馆图 15",
+        "View 15"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059199/0000050022_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        549
+      ]
+    },
+    {
+      "file": "cl010059199-15",
+      "label": [
+        "馆图 16",
+        "View 16"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000133499_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1198,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059199-16",
+      "label": [
+        "馆图 17",
+        "View 17"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000133500_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1500,
+        1179
+      ]
+    },
+    {
+      "file": "cl010059199-17",
+      "label": [
+        "馆图 18",
+        "View 18"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000133501_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1500,
+        1140
+      ]
+    },
+    {
+      "file": "cl010059199-18",
+      "label": [
+        "馆图 19",
+        "View 19"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000389198_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1201,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059199-19",
+      "label": [
+        "馆图 20",
+        "View 20"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000389200_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1189,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059199-20",
+      "label": [
+        "馆图 21",
+        "View 21"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000389203_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1500,
+        1209
+      ]
+    },
+    {
+      "file": "cl010059199-21",
+      "label": [
+        "馆图 22",
+        "View 22"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059199/0000904491_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1500,
+        1028
+      ]
+    }
+  ],
+  "cl010059200": [
+    {
+      "file": "cl010059200-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059200/0000050021_OG.JPG",
+      "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        659,
+        768
+      ]
+    },
+    {
+      "file": "cl010059200-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059200/0000389750_OG.JPG",
+      "credit": "© 1991 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        532,
+        650
+      ]
+    }
+  ],
+  "cl010060739": [
+    {
+      "file": "cl010060739-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000060739/0000050120_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        999,
+        768
+      ]
+    },
+    {
+      "file": "cl010060739-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060739/0000133912_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1161
+      ]
+    }
+  ],
+  "cl010060951": [
+    {
+      "file": "cl010060951-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000060951/0000050522_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        631
+      ]
+    },
+    {
+      "file": "cl010060951-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060951/0000385506_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1188
+      ]
+    }
+  ],
+  "cl010062510": [
+    {
+      "file": "cl010062510-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062510/0000053062_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        510,
+        768
+      ]
+    },
+    {
+      "file": "cl010062510-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062510/0000372861_OG.JPG",
+      "credit": "© 1995 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        915,
+        1500
+      ]
+    }
+  ],
+  "cl010062570": [
+    {
+      "file": "cl010062570-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000800444_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1104
+      ]
+    },
+    {
+      "file": "cl010062570-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000800445_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1287
+      ]
+    },
+    {
+      "file": "cl010062570-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000800446_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1333
+      ]
+    },
+    {
+      "file": "cl010062570-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000800447_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1190,
+        1500
+      ]
+    },
+    {
+      "file": "cl010062570-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000133996_OG.JPG",
+      "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1500,
+        1170
+      ]
+    },
+    {
+      "file": "cl010062570-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062570/0000134041_OG.JPG",
+      "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        768,
+        567
+      ]
+    },
+    {
+      "file": "cl010062570-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000357371_OG.JPG",
+      "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1159,
+        1500
+      ]
+    },
+    {
+      "file": "cl010062570-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000357372_OG.JPG",
+      "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1202,
+        1500
+      ]
+    },
+    {
+      "file": "cl010062570-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062570/0000050090_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        564
+      ]
+    },
+    {
+      "file": "cl010062570-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000389650_OG.JPG",
+      "credit": "© 1985 GrandPalaisRmn (musée du Louvre) / Arnaudet/Schormans",
+      "pixels": [
+        1500,
+        1070
+      ]
+    },
+    {
+      "file": "cl010062570-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062570/0000367744_OG.JPG",
+      "credit": "© 1985 GrandPalaisRmn (musée du Louvre) / RMN Agence photo",
+      "pixels": [
+        1500,
+        1109
+      ]
+    }
+  ],
+  "cl010062901": [
+    {
+      "file": "cl010062901-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062901/0000052299_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        611,
+        768
+      ]
+    },
+    {
+      "file": "cl010062901-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062901/0000353384_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1211,
+        1500
+      ]
+    },
+    {
+      "file": "cl010062901-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062901/0001330792_OG.JPG",
+      "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+      "pixels": [
+        1167,
+        1500
+      ]
+    }
+  ],
+  "cl010062961": [
+    {
+      "file": "cl010062961-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062961/0000049709_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        505
+      ]
+    },
+    {
+      "file": "cl010062961-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062961/0000049708_OG.JPG",
+      "credit": "© 2000 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        570
+      ]
+    },
+    {
+      "file": "cl010062961-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062961/0000762040_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        612,
+        480
+      ]
+    }
+  ],
+  "cl010063644": [
+    {
+      "file": "cl010063644-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063644/0000049293_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        633,
+        768
+      ]
+    }
+  ],
+  "cl010064361": [
+    {
+      "file": "cl010064361-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064361/0001246436_OG.JPG",
+      "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+      "pixels": [
+        1151,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064361-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064361/0000050093_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        630,
+        768
+      ]
+    },
+    {
+      "file": "cl010064361-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064361/0000356163_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1236,
+        1500
+      ]
+    }
+  ],
+  "cl010064747": [
+    {
+      "file": "cl010064747-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064747/0000052971_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        647,
+        768
+      ]
+    },
+    {
+      "file": "cl010064747-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064747/0000741240_OG.JPG",
+      "credit": "© 1995 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1205,
+        1500
+      ]
+    }
+  ],
+  "cl010064853": [
+    {
+      "file": "cl010064853-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064853/0000134258_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064853-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064853/0000134259_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064853-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064853/0000134260_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064853-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064853/0000049974_OG.JPG",
+      "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        666
+      ]
+    }
+  ],
+  "cl010065580": [
+    {
+      "file": "cl010065580-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065580/0000772155_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1088
+      ]
+    },
+    {
+      "file": "cl010065580-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065580/0000050155_OG.JPG",
+      "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        543
+      ]
+    }
+  ],
+  "cl010065733": [
+    {
+      "file": "cl010065733-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065733/0000053240_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        465
+      ]
+    }
+  ],
+  "cl010065747": [
+    {
+      "file": "cl010065747-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065747/0000050201_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        604,
+        768
+      ]
+    },
+    {
+      "file": "cl010065747-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065747/0000373048_OG.JPG",
+      "credit": "© 1995 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        486,
+        650
+      ]
+    }
+  ],
+  "cl010065757": [
+    {
+      "file": "cl010065757-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0001224148_OG.JPG",
+      "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1182
+      ]
+    },
+    {
+      "file": "cl010065757-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0001224176_OG.JPG",
+      "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1455,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065757-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0001224177_OG.JPG",
+      "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1137,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065757-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0001224178_OG.JPG",
+      "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1091,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065757-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0001224179_OG.JPG",
+      "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1013,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065757-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0001224180_OG.JPG",
+      "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1125
+      ]
+    },
+    {
+      "file": "cl010065757-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0001224181_OG.JPG",
+      "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1125
+      ]
+    },
+    {
+      "file": "cl010065757-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0000772140_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1185
+      ]
+    },
+    {
+      "file": "cl010065757-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0000772141_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1119
+      ]
+    },
+    {
+      "file": "cl010065757-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0000772142_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1418,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065757-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0000772143_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1121,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065757-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0000772144_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1061,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065757-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065757/0000049658_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        615
+      ]
+    },
+    {
+      "file": "cl010065757-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0000133562_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1184
+      ]
+    },
+    {
+      "file": "cl010065757-14",
+      "label": [
+        "馆图 15",
+        "View 15"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065757/0000133563_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        452,
+        600
+      ]
+    },
+    {
+      "file": "cl010065757-15",
+      "label": [
+        "馆图 16",
+        "View 16"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065757/0000133564_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        568
+      ]
+    },
+    {
+      "file": "cl010065757-16",
+      "label": [
+        "馆图 17",
+        "View 17"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065757/0000133565_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        615,
+        600
+      ]
+    },
+    {
+      "file": "cl010065757-17",
+      "label": [
+        "馆图 18",
+        "View 18"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065757/0000133566_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        692,
+        600
+      ]
+    },
+    {
+      "file": "cl010065757-18",
+      "label": [
+        "馆图 19",
+        "View 19"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065757/0001384485_OG.JPG",
+      "credit": "© 2026 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1500,
+        1172
+      ]
+    }
+  ],
+  "cl010065869": [
+    {
+      "file": "cl010065869-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0001113207_OG.JPG",
+      "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1419,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065869-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0001113208_OG.JPG",
+      "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1469
+      ]
+    },
+    {
+      "file": "cl010065869-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0001113209_OG.JPG",
+      "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1378,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065869-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0001114962_OG.JPG",
+      "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        554,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065869-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0000752972_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1186
+      ]
+    },
+    {
+      "file": "cl010065869-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0000752973_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1299,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065869-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0000752974_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1363,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065869-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0000752975_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1407,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065869-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0000752976_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        569,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065869-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065869/0000597867_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        630
+      ]
+    },
+    {
+      "file": "cl010065869-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065869/0000049705_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        632
+      ]
+    },
+    {
+      "file": "cl010065869-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0000367180_OG.JPG",
+      "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1500,
+        1192
+      ]
+    },
+    {
+      "file": "cl010065869-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0000390578_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Photographe inconnu",
+      "pixels": [
+        1189,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065869-14",
+      "label": [
+        "馆图 15",
+        "View 15"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065869/0001384476_OG.JPG",
+      "credit": "© 2026 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1500,
+        1214
+      ]
+    }
+  ],
+  "cl010065870": [
+    {
+      "file": "cl010065870-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974321_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1283,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974322_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1500,
+        1285
+      ]
+    },
+    {
+      "file": "cl010065870-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974323_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1285,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974324_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974325_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974326_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1500,
+        1200
+      ]
+    },
+    {
+      "file": "cl010065870-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974327_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974328_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974329_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        1500,
+        1200
+      ]
+    },
+    {
+      "file": "cl010065870-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000974330_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+      "pixels": [
+        750,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718453_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1271,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718454_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1491,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718455_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1009,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718456_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1500,
+        1433
+      ]
+    },
+    {
+      "file": "cl010065870-14",
+      "label": [
+        "馆图 15",
+        "View 15"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718457_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1088,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-15",
+      "label": [
+        "馆图 16",
+        "View 16"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718458_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1123,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-16",
+      "label": [
+        "馆图 17",
+        "View 17"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718459_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1500,
+        1299
+      ]
+    },
+    {
+      "file": "cl010065870-17",
+      "label": [
+        "馆图 18",
+        "View 18"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718460_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1115,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-18",
+      "label": [
+        "馆图 19",
+        "View 19"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000718461_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Maréchalle/Didierjean",
+      "pixels": [
+        1500,
+        1165
+      ]
+    },
+    {
+      "file": "cl010065870-19",
+      "label": [
+        "馆图 20",
+        "View 20"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000147647_OG.JPG",
+      "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1266,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-20",
+      "label": [
+        "馆图 21",
+        "View 21"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000147648_OG.JPG",
+      "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1500,
+        1198
+      ]
+    },
+    {
+      "file": "cl010065870-21",
+      "label": [
+        "馆图 22",
+        "View 22"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0000147649_OG.JPG",
+      "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1257,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065870-22",
+      "label": [
+        "馆图 23",
+        "View 23"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065870/0000133531_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        580,
+        699
+      ]
+    },
+    {
+      "file": "cl010065870-23",
+      "label": [
+        "馆图 24",
+        "View 24"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065870/0001384486_OG.JPG",
+      "credit": "© 2026 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1305,
+        1500
+      ]
+    }
+  ],
+  "cl010065871": [
+    {
+      "file": "cl010065871-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000752968_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1180
+      ]
+    },
+    {
+      "file": "cl010065871-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000752969_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1127
+      ]
+    },
+    {
+      "file": "cl010065871-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000752970_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1309,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065871-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000752971_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        798
+      ]
+    },
+    {
+      "file": "cl010065871-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000849405_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1085
+      ]
+    },
+    {
+      "file": "cl010065871-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000391207_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1206,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065871-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000391208_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1500,
+        1197
+      ]
+    },
+    {
+      "file": "cl010065871-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000391212_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1500,
+        1151
+      ]
+    },
+    {
+      "file": "cl010065871-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000391215_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1500,
+        1149
+      ]
+    },
+    {
+      "file": "cl010065871-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065871/0000049706_OG.JPG",
+      "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        601
+      ]
+    },
+    {
+      "file": "cl010065871-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065871/0000393653_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Photographe inconnu",
+      "pixels": [
+        758,
+        573
+      ]
+    },
+    {
+      "file": "cl010065871-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065871/0000393654_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Photographe inconnu",
+      "pixels": [
+        1500,
+        1186
+      ]
+    },
+    {
+      "file": "cl010065871-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065871/0000393655_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Photographe inconnu",
+      "pixels": [
+        758,
+        583
+      ]
+    }
+  ],
+  "cl010065872": [
+    {
+      "file": "cl010065872-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001264365_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1500,
+        1200
+      ]
+    },
+    {
+      "file": "cl010065872-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280917_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1077,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280919_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1299,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280921_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1268,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280923_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1072,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280927_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1500,
+        1159
+      ]
+    },
+    {
+      "file": "cl010065872-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280928_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1500,
+        915
+      ]
+    },
+    {
+      "file": "cl010065872-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280929_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1210,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280930_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        932,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001280931_OG.JPG",
+      "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Rabeau/Didierjean",
+      "pixels": [
+        1298,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168915_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1198
+      ]
+    },
+    {
+      "file": "cl010065872-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168917_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1300,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168918_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        756,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168919_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        705
+      ]
+    },
+    {
+      "file": "cl010065872-14",
+      "label": [
+        "馆图 15",
+        "View 15"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168920_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        715
+      ]
+    },
+    {
+      "file": "cl010065872-15",
+      "label": [
+        "馆图 16",
+        "View 16"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168921_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1239,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-16",
+      "label": [
+        "馆图 17",
+        "View 17"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168922_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1298,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-17",
+      "label": [
+        "馆图 18",
+        "View 18"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168923_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        982,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-18",
+      "label": [
+        "馆图 19",
+        "View 19"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000168924_OG.JPG",
+      "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        982,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-19",
+      "label": [
+        "馆图 20",
+        "View 20"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065872/0000597857_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        631
+      ]
+    },
+    {
+      "file": "cl010065872-20",
+      "label": [
+        "馆图 21",
+        "View 21"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065872/0000049734_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        631
+      ]
+    },
+    {
+      "file": "cl010065872-21",
+      "label": [
+        "馆图 22",
+        "View 22"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000133513_OG.JPG",
+      "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1191,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-22",
+      "label": [
+        "馆图 23",
+        "View 23"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000133514_OG.JPG",
+      "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1137,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-23",
+      "label": [
+        "馆图 24",
+        "View 24"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000393410_OG.JPG",
+      "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1239
+      ]
+    },
+    {
+      "file": "cl010065872-24",
+      "label": [
+        "馆图 25",
+        "View 25"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000393414_OG.JPG",
+      "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1175
+      ]
+    },
+    {
+      "file": "cl010065872-25",
+      "label": [
+        "馆图 26",
+        "View 26"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000393417_OG.JPG",
+      "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1118,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-26",
+      "label": [
+        "馆图 27",
+        "View 27"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000393418_OG.JPG",
+      "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1192,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-27",
+      "label": [
+        "馆图 28",
+        "View 28"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065872/0000133512_OG.JPG",
+      "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        618
+      ]
+    },
+    {
+      "file": "cl010065872-28",
+      "label": [
+        "馆图 29",
+        "View 29"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065872/0000133776_OG.JPG",
+      "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        400
+      ]
+    },
+    {
+      "file": "cl010065872-29",
+      "label": [
+        "馆图 30",
+        "View 30"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000393657_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1221,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-30",
+      "label": [
+        "馆图 31",
+        "View 31"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0000393658_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1097,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065872-31",
+      "label": [
+        "馆图 32",
+        "View 32"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065872/0001384480_OG.JPG",
+      "credit": "© 2026 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1500,
+        1185
+      ]
+    }
+  ],
+  "cl010065873": [
+    {
+      "file": "cl010065873-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065873/0001074950_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+      "pixels": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065873-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065873/0001074951_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+      "pixels": [
+        1200,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065873-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065873/0000135653_OG.JPG",
+      "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        1500,
+        1255
+      ]
+    },
+    {
+      "file": "cl010065873-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065873/0000049749_OG.JPG",
+      "credit": "© 1999 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        662
+      ]
+    }
+  ],
+  "cl010065914": [
+    {
+      "file": "cl010065914-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065914/0001179040_OG.JPG",
+      "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1061
+      ]
+    },
+    {
+      "file": "cl010065914-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065914/0000391217_OG.JPG",
+      "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1500,
+        1083
+      ]
+    },
+    {
+      "file": "cl010065914-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065914/0000053227_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        565
+      ]
+    }
+  ],
+  "cl010065982": [
+    {
+      "file": "cl010065982-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065982/0001008346_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1193,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065982-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065982/0001008347_OG.JPG",
+      "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1082,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065982-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065982/0000053231_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        567
+      ]
+    },
+    {
+      "file": "cl010065982-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065982/0000134042_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1500,
+        1074
+      ]
+    }
+  ],
+  "cl010066413": [
+    {
+      "file": "cl010066413-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066413/0000048964_OG.JPG",
+      "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        517
+      ]
+    },
+    {
+      "file": "cl010066413-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066413/0000389770_OG.JPG",
+      "credit": "© 1991 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        758,
+        512
+      ]
+    }
+  ],
+  "cl010066429": [
+    {
+      "file": "cl010066429-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066429/0000049648_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        563
+      ]
+    },
+    {
+      "file": "cl010066429-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066429/0000393230_OG.JPG",
+      "credit": "© 1990 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1099
+      ]
+    },
+    {
+      "file": "cl010066429-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066429/0000133508_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        850,
+        474
+      ]
+    },
+    {
+      "file": "cl010066429-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066429/0000133509_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        441
+      ]
+    },
+    {
+      "file": "cl010066429-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066429/0000133877_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        419
+      ]
+    }
+  ],
+  "cl010066486": [
+    {
+      "file": "cl010066486-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066486/0000772145_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        997
+      ]
+    },
+    {
+      "file": "cl010066486-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066486/0000772146_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1126
+      ]
+    },
+    {
+      "file": "cl010066486-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066486/0000772147_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1127,
+        1500
+      ]
+    },
+    {
+      "file": "cl010066486-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066486/0000772148_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        984,
+        1500
+      ]
+    },
+    {
+      "file": "cl010066486-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066486/0000772149_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1025
+      ]
+    },
+    {
+      "file": "cl010066486-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066486/0000050097_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        512
+      ]
+    },
+    {
+      "file": "cl010066486-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066486/0000393338_OG.JPG",
+      "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        758,
+        500
+      ]
+    },
+    {
+      "file": "cl010066486-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066486/0000393340_OG.JPG",
+      "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        758,
+        602
+      ]
+    },
+    {
+      "file": "cl010066486-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066486/0000393341_OG.JPG",
+      "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        758,
+        578
+      ]
+    },
+    {
+      "file": "cl010066486-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066486/0000393343_OG.JPG",
+      "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        503,
+        650
+      ]
+    }
+  ],
+  "cl010434940": [
+    {
+      "file": "cl010434940-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000434940/0000878809_OG.JPG",
+      "credit": "© 2019 Musée du Louvre, Dist. GrandPalaisRmn / Philippe Fuzeau",
+      "pixels": [
+        1500,
+        1207
+      ]
+    }
+  ],
+  "cl010457022": [
+    {
+      "file": "cl010457022-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000457022/0000967936_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+      "pixels": [
+        1050,
+        1500
+      ]
+    },
+    {
+      "file": "cl010457022-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000457022/0000967937_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+      "pixels": [
+        1500,
+        1500
+      ]
+    },
+    {
+      "file": "cl010457022-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000457022/0000967938_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+      "pixels": [
+        1200,
+        1500
+      ]
+    }
+  ],
+  "cl010059203": [
+    {
+      "file": "cl010059203-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059203/0000049601_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        652,
+        768
+      ]
+    }
+  ],
+  "cl010059562": [
+    {
+      "file": "cl010059562-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059562/0000050215_OG.JPG",
+      "credit": "© 2000 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        623,
+        768
+      ]
+    },
+    {
+      "file": "cl010059562-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059562/0000387938_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        493,
+        650
+      ]
+    }
+  ],
+  "cl010059773": [
+    {
+      "file": "cl010059773-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059773/0000135528_OG.JPG",
+      "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Martine Beck-Coppola",
+      "pixels": [
+        1208,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059773-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059773/0000049598_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        638,
+        768
+      ]
+    }
+  ],
+  "cl010059913": [
+    {
+      "file": "cl010059913-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059913/0000050454_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        615,
+        768
+      ]
+    },
+    {
+      "file": "cl010059913-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059913/0000388926_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Jean Popovitch",
+      "pixels": [
+        1130,
+        1500
+      ]
+    }
+  ],
+  "cl010059985": [
+    {
+      "file": "cl010059985-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059985/0000134322_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1165,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059985-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059985/0000134323_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059985-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059985/0000134324_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059985-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059985/0000050209_OG.JPG",
+      "credit": "© 2000 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        629,
+        768
+      ]
+    },
+    {
+      "file": "cl010059985-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059985/0000387924_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        1228,
+        1500
+      ]
+    }
+  ],
+  "cl010059986": [
+    {
+      "file": "cl010059986-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059986/0000135482_OG.JPG",
+      "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        1151,
+        1500
+      ]
+    },
+    {
+      "file": "cl010059986-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059986/0000135484_OG.JPG",
+      "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        1500,
+        1463
+      ]
+    },
+    {
+      "file": "cl010059986-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059986/0000597767_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        613,
+        768
+      ]
+    }
+  ],
+  "cl010059992": [
+    {
+      "file": "cl010059992-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059992/0000050103_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        571,
+        768
+      ]
+    }
+  ],
+  "cl010059995": [
+    {
+      "file": "cl010059995-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059995/0000050231_OG.JPG",
+      "credit": "© 2000 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        585,
+        768
+      ]
+    },
+    {
+      "file": "cl010059995-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059995/0000356789_OG.JPG",
+      "credit": "© 2000 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        451,
+        650
+      ]
+    },
+    {
+      "file": "cl010059995-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059995/0000904859_OG.JPG",
+      "credit": "© 2000 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        1500,
+        839
+      ]
+    }
+  ],
+  "cl010060092": [
+    {
+      "file": "cl010060092-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000060092/0000053061_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        657,
+        768
+      ]
+    },
+    {
+      "file": "cl010060092-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060092/0000390182_OG.JPG",
+      "credit": "© 1995 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1228,
+        1500
+      ]
+    }
+  ],
+  "cl010061403": [
+    {
+      "file": "cl010061403-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000061403/0000053003_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        725
+      ]
+    }
+  ],
+  "cl010061828": [
+    {
+      "file": "cl010061828-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000061828/0000052594_OG.JPG",
+      "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        562,
+        768
+      ]
+    }
+  ],
+  "cl010061844": [
+    {
+      "file": "cl010061844-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000061844/0000052611_OG.JPG",
+      "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        585
+      ]
+    }
+  ],
+  "cl010062238": [
+    {
+      "file": "cl010062238-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000851084_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1500,
+        1148
+      ]
+    },
+    {
+      "file": "cl010062238-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000846209_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1500,
+        1177
+      ]
+    },
+    {
+      "file": "cl010062238-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000851085_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1500,
+        1157
+      ]
+    },
+    {
+      "file": "cl010062238-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000851086_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1079,
+        1500
+      ]
+    },
+    {
+      "file": "cl010062238-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000851087_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1121,
+        1500
+      ]
+    },
+    {
+      "file": "cl010062238-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000851088_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1500,
+        1410
+      ]
+    },
+    {
+      "file": "cl010062238-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062238/0000049591_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        608
+      ]
+    },
+    {
+      "file": "cl010062238-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062238/0000133485_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        583,
+        700
+      ]
+    },
+    {
+      "file": "cl010062238-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000133486_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        1064,
+        1500
+      ]
+    },
+    {
+      "file": "cl010062238-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000133491_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        1500,
+        1143
+      ]
+    },
+    {
+      "file": "cl010062238-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062238/0000133881_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        672,
+        506
+      ]
+    },
+    {
+      "file": "cl010062238-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062238/0000393647_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        1500,
+        1088
+      ]
+    }
+  ],
+  "cl010062239": [
+    {
+      "file": "cl010062239-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062239/0000846222_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1165
+      ]
+    },
+    {
+      "file": "cl010062239-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062239/0000846232_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1241
+      ]
+    },
+    {
+      "file": "cl010062239-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062239/0000846224_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1296
+      ]
+    },
+    {
+      "file": "cl010062239-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062239/0000846231_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1123
+      ]
+    },
+    {
+      "file": "cl010062239-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062239/0000049576_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        612
+      ]
+    },
+    {
+      "file": "cl010062239-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062239/0000393626_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        1500,
+        1176
+      ]
+    },
+    {
+      "file": "cl010062239-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062239/0000393627_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        1500,
+        1140
+      ]
+    },
+    {
+      "file": "cl010062239-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062239/0000393628_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        1500,
+        1214
+      ]
+    },
+    {
+      "file": "cl010062239-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062239/0000393629_OG.JPG",
+      "credit": "© 1988 GrandPalaisRmn (musée du Louvre) / Blot/Jean",
+      "pixels": [
+        1500,
+        1062
+      ]
+    }
+  ],
+  "cl010062529": [
+    {
+      "file": "cl010062529-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062529/0000053112_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        635,
+        768
+      ]
+    },
+    {
+      "file": "cl010062529-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062529/0000133515_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        768,
+        495
+      ]
+    },
+    {
+      "file": "cl010062529-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062529/0000133516_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        609,
+        700
+      ]
+    },
+    {
+      "file": "cl010062529-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000062529/0000133876_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        768,
+        580
+      ]
+    }
+  ],
+  "cl010063138": [
+    {
+      "file": "cl010063138-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063138/0000763003_OG.JPG",
+      "credit": "© 1963 Agraci / R.M.N.",
+      "pixels": [
+        1500,
+        1173
+      ]
+    }
+  ],
+  "cl010063515": [
+    {
+      "file": "cl010063515-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063515/0000134147_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1500,
+        1125
+      ]
+    },
+    {
+      "file": "cl010063515-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063515/0000134148_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010063515-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063515/0000134149_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1500,
+        1125
+      ]
+    },
+    {
+      "file": "cl010063515-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063515/0000053006_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        576
+      ]
+    }
+  ],
+  "cl010063629": [
+    {
+      "file": "cl010063629-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063629/0000049531_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        636,
+        768
+      ]
+    },
+    {
+      "file": "cl010063629-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063629/0000133622_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        519,
+        650
+      ]
+    },
+    {
+      "file": "cl010063629-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063629/0000392619_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        598,
+        480
+      ]
+    },
+    {
+      "file": "cl010063629-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063629/0000392621_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        1500,
+        1192
+      ]
+    },
+    {
+      "file": "cl010063629-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063629/0000907030_OG.JPG",
+      "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        951,
+        1500
+      ]
+    }
+  ],
+  "cl010063647": [
+    {
+      "file": "cl010063647-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063647/0000597835_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        652
+      ]
+    },
+    {
+      "file": "cl010063647-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063647/0000049579_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        651
+      ]
+    },
+    {
+      "file": "cl010063647-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063647/0000392869_OG.JPG",
+      "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        1500,
+        1223
+      ]
+    },
+    {
+      "file": "cl010063647-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063647/0000356131_OG.JPG",
+      "credit": "© 1989 GrandPalaisRmn (musée du Louvre) / Christian Jean",
+      "pixels": [
+        1063,
+        1500
+      ]
+    },
+    {
+      "file": "cl010063647-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063647/0000761608_OG.JPG",
+      "credit": "© 1989 GrandPalaisRmn (musée du Louvre) / Christian Jean",
+      "pixels": [
+        640,
+        456
+      ]
+    },
+    {
+      "file": "cl010063647-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063647/0000761609_OG.JPG",
+      "credit": "© 1989 GrandPalaisRmn (musée du Louvre) / Christian Jean",
+      "pixels": [
+        449,
+        640
+      ]
+    },
+    {
+      "file": "cl010063647-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000063647/0000761610_OG.JPG",
+      "credit": "© 1989 GrandPalaisRmn (musée du Louvre) / Christian Jean",
+      "pixels": [
+        640,
+        454
+      ]
+    }
+  ],
+  "cl010064491": [
+    {
+      "file": "cl010064491-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064491/0000053071_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        653
+      ]
+    },
+    {
+      "file": "cl010064491-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064491/0000375536_OG.JPG",
+      "credit": "© 1985 GrandPalaisRmn (musée du Louvre) / Jean/Schormans",
+      "pixels": [
+        1087,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064491-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064491/0000375589_OG.JPG",
+      "credit": "© 1985 GrandPalaisRmn (musée du Louvre) / Jean/Schormans",
+      "pixels": [
+        463,
+        640
+      ]
+    },
+    {
+      "file": "cl010064491-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064491/0000375591_OG.JPG",
+      "credit": "© 1985 GrandPalaisRmn (musée du Louvre) / Jean/Schormans",
+      "pixels": [
+        469,
+        640
+      ]
+    },
+    {
+      "file": "cl010064491-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064491/0000375592_OG.JPG",
+      "credit": "© 1985 GrandPalaisRmn (musée du Louvre) / Jean/Schormans",
+      "pixels": [
+        640,
+        455
+      ]
+    }
+  ],
+  "cl010064776": [
+    {
+      "file": "cl010064776-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064776/0000050087_OG.JPG",
+      "credit": "© 2000 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        505,
+        768
+      ]
+    },
+    {
+      "file": "cl010064776-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064776/0000389283_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        941,
+        1500
+      ]
+    }
+  ],
+  "cl010064829": [
+    {
+      "file": "cl010064829-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064829/0001014862_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1263
+      ]
+    },
+    {
+      "file": "cl010064829-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064829/0001014863_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064829-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064829/0000597866_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        626
+      ]
+    },
+    {
+      "file": "cl010064829-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064829/0000050036_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        620
+      ]
+    },
+    {
+      "file": "cl010064829-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064829/0000367564_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        1500,
+        1176
+      ]
+    }
+  ],
+  "cl010064830": [
+    {
+      "file": "cl010064830-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000136184_OG.JPG",
+      "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1058
+      ]
+    },
+    {
+      "file": "cl010064830-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000136185_OG.JPG",
+      "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1296,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064830-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000136186_OG.JPG",
+      "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1035,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064830-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000136187_OG.JPG",
+      "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1090,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064830-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000394460_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1277
+      ]
+    },
+    {
+      "file": "cl010064830-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000394461_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1154,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064830-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000394462_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1136,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064830-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000394463_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064830-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000394465_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064830-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000394466_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1208
+      ]
+    },
+    {
+      "file": "cl010064830-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000394468_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1125
+      ]
+    },
+    {
+      "file": "cl010064830-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064830/0000394469_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010064830-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064830/0000050035_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        641,
+        768
+      ]
+    }
+  ],
+  "cl010064831": [
+    {
+      "file": "cl010064831-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064831/0000597698_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        610
+      ]
+    },
+    {
+      "file": "cl010064831-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064831/0000050034_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        599
+      ]
+    },
+    {
+      "file": "cl010064831-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064831/0000133510_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        768,
+        625
+      ]
+    },
+    {
+      "file": "cl010064831-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064831/0000133511_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        764,
+        657
+      ]
+    }
+  ],
+  "cl010064837": [
+    {
+      "file": "cl010064837-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000064837/0000049807_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        553
+      ]
+    }
+  ],
+  "cl010065425": [
+    {
+      "file": "cl010065425-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065425/0000851079_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1500,
+        1126
+      ]
+    },
+    {
+      "file": "cl010065425-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065425/0000846207_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1500,
+        1158
+      ]
+    },
+    {
+      "file": "cl010065425-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065425/0000851080_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1343,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065425-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065425/0000851081_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1243,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065425-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065425/0000851082_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1003,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065425-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065425/0000851083_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+      "pixels": [
+        1500,
+        1349
+      ]
+    },
+    {
+      "file": "cl010065425-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065425/0000049587_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        585
+      ]
+    },
+    {
+      "file": "cl010065425-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065425/0000367568_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        1500,
+        1123
+      ]
+    }
+  ],
+  "cl010065426": [
+    {
+      "file": "cl010065426-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0001319152_OG.JPG",
+      "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Chan-Liat/Rabeau",
+      "pixels": [
+        1500,
+        1113
+      ]
+    },
+    {
+      "file": "cl010065426-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0001321704_OG.JPG",
+      "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Chan-Liat/Rabeau",
+      "pixels": [
+        1099,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065426-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000868032_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1150
+      ]
+    },
+    {
+      "file": "cl010065426-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000846221_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1134
+      ]
+    },
+    {
+      "file": "cl010065426-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000846223_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        899,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065426-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000846226_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1254,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065426-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000846227_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        962
+      ]
+    },
+    {
+      "file": "cl010065426-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000846228_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        1439
+      ]
+    },
+    {
+      "file": "cl010065426-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000846229_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1075,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065426-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065426/0000597837_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        580
+      ]
+    },
+    {
+      "file": "cl010065426-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065426/0000049581_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        577
+      ]
+    },
+    {
+      "file": "cl010065426-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000367571_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        1500,
+        1118
+      ]
+    },
+    {
+      "file": "cl010065426-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000388313_OG.JPG",
+      "credit": "© 1987 GrandPalaisRmn (musée du Louvre) / Arnaudet/Jean",
+      "pixels": [
+        1072,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065426-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000388315_OG.JPG",
+      "credit": "© 1987 GrandPalaisRmn (musée du Louvre) / Arnaudet/Jean",
+      "pixels": [
+        1043,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065426-14",
+      "label": [
+        "馆图 15",
+        "View 15"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065426/0000388316_OG.JPG",
+      "credit": "© 1987 GrandPalaisRmn (musée du Louvre) / Arnaudet/Jean",
+      "pixels": [
+        995,
+        1500
+      ]
+    }
+  ],
+  "cl010065443": [
+    {
+      "file": "cl010065443-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065443/0000752978_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1129,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065443-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065443/0000849414_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        992,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065443-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065443/0000597726_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        603,
+        768
+      ]
+    },
+    {
+      "file": "cl010065443-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065443/0000049558_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        610,
+        768
+      ]
+    },
+    {
+      "file": "cl010065443-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065443/0000392827_OG.JPG",
+      "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        481,
+        650
+      ]
+    }
+  ],
+  "cl010065444": [
+    {
+      "file": "cl010065444-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065444/0000752980_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1131,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065444-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065444/0000597402_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        605,
+        768
+      ]
+    },
+    {
+      "file": "cl010065444-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065444/0000049557_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        608,
+        768
+      ]
+    },
+    {
+      "file": "cl010065444-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065444/0000392865_OG.JPG",
+      "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        483,
+        650
+      ]
+    }
+  ],
+  "cl010065566": [
+    {
+      "file": "cl010065566-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0000752986_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        883
+      ]
+    },
+    {
+      "file": "cl010065566-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0001305757_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1152
+      ]
+    },
+    {
+      "file": "cl010065566-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0000752987_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        1109
+      ]
+    },
+    {
+      "file": "cl010065566-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0000752988_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1500,
+        989
+      ]
+    },
+    {
+      "file": "cl010065566-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0000849436_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1191,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065566-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0000597405_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        1500,
+        998
+      ]
+    },
+    {
+      "file": "cl010065566-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065566/0000050227_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        514
+      ]
+    },
+    {
+      "file": "cl010065566-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065566/0000357375_OG.JPG",
+      "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        758,
+        444
+      ]
+    },
+    {
+      "file": "cl010065566-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0000357376_OG.JPG",
+      "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1500,
+        1198
+      ]
+    },
+    {
+      "file": "cl010065566-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0000388640_OG.JPG",
+      "credit": "© 1989 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1072
+      ]
+    },
+    {
+      "file": "cl010065566-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065566/0000388312_OG.JPG",
+      "credit": "© 1987 GrandPalaisRmn (musée du Louvre) / Blot/Schormans",
+      "pixels": [
+        1094,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065566-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065566/0000133487_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        430
+      ]
+    },
+    {
+      "file": "cl010065566-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065566/0000133488_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        686
+      ]
+    },
+    {
+      "file": "cl010065566-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065566/0000133489_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        471
+      ]
+    },
+    {
+      "file": "cl010065566-14",
+      "label": [
+        "馆图 15",
+        "View 15"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065566/0000133490_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        768,
+        641
+      ]
+    }
+  ],
+  "cl010065587": [
+    {
+      "file": "cl010065587-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065587/0000597697_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        688
+      ]
+    },
+    {
+      "file": "cl010065587-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065587/0000050100_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        686
+      ]
+    }
+  ],
+  "cl010065590": [
+    {
+      "file": "cl010065590-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065590/0000050102_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        732,
+        768
+      ]
+    }
+  ],
+  "cl010065720": [
+    {
+      "file": "cl010065720-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000855965_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+      "pixels": [
+        1500,
+        941
+      ]
+    },
+    {
+      "file": "cl010065720-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000846181_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        1135,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065720-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000846183_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        1500,
+        1113
+      ]
+    },
+    {
+      "file": "cl010065720-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000846184_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        962,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065720-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000846185_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        1500,
+        1355
+      ]
+    },
+    {
+      "file": "cl010065720-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000846186_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        1500,
+        1092
+      ]
+    },
+    {
+      "file": "cl010065720-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000846187_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        1500,
+        1119
+      ]
+    },
+    {
+      "file": "cl010065720-7",
+      "label": [
+        "馆图 8",
+        "View 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000846225_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        1500,
+        1469
+      ]
+    },
+    {
+      "file": "cl010065720-8",
+      "label": [
+        "馆图 9",
+        "View 9"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000879657_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        1044,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065720-9",
+      "label": [
+        "馆图 10",
+        "View 10"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000879658_OG.JPG",
+      "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Urtado/Rabeau",
+      "pixels": [
+        1020,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065720-10",
+      "label": [
+        "馆图 11",
+        "View 11"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065720/0000597395_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        497
+      ]
+    },
+    {
+      "file": "cl010065720-11",
+      "label": [
+        "馆图 12",
+        "View 12"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065720/0000049596_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        484
+      ]
+    },
+    {
+      "file": "cl010065720-12",
+      "label": [
+        "馆图 13",
+        "View 13"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000388919_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        955
+      ]
+    },
+    {
+      "file": "cl010065720-13",
+      "label": [
+        "馆图 14",
+        "View 14"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000388921_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1197
+      ]
+    },
+    {
+      "file": "cl010065720-14",
+      "label": [
+        "馆图 15",
+        "View 15"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000388922_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1174
+      ]
+    },
+    {
+      "file": "cl010065720-15",
+      "label": [
+        "馆图 16",
+        "View 16"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000388923_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1186
+      ]
+    },
+    {
+      "file": "cl010065720-16",
+      "label": [
+        "馆图 17",
+        "View 17"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000388924_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1211,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065720-17",
+      "label": [
+        "馆图 18",
+        "View 18"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000388925_OG.JPG",
+      "credit": "© 1993 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1178
+      ]
+    },
+    {
+      "file": "cl010065720-18",
+      "label": [
+        "馆图 19",
+        "View 19"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000388806_OG.JPG",
+      "credit": "© 1989 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1500,
+        1066
+      ]
+    },
+    {
+      "file": "cl010065720-19",
+      "label": [
+        "馆图 20",
+        "View 20"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065720/0000388807_OG.JPG",
+      "credit": "© 1989 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1061,
+        1500
+      ]
+    }
+  ],
+  "cl010065727": [
+    {
+      "file": "cl010065727-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065727/0000917607_OG.JPG",
+      "credit": "© 2019 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1268,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065727-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065727/0000917608_OG.JPG",
+      "credit": "© 2019 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1180,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065727-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065727/0000917609_OG.JPG",
+      "credit": "© 2019 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1500,
+        1419
+      ]
+    },
+    {
+      "file": "cl010065727-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065727/0000134252_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        1280,
+        1500
+      ]
+    },
+    {
+      "file": "cl010065727-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065727/0000387929_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        1320,
+        1500
+      ]
+    }
+  ],
+  "cl010065748": [
+    {
+      "file": "cl010065748-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065748/0001305755_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        1500,
+        1348
+      ]
+    },
+    {
+      "file": "cl010065748-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065748/0001305756_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        1500,
+        1349
+      ]
+    },
+    {
+      "file": "cl010065748-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065748/0000134320_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1500,
+        1367
+      ]
+    },
+    {
+      "file": "cl010065748-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065748/0000134321_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1500,
+        1492
+      ]
+    },
+    {
+      "file": "cl010065748-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065748/0000050204_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        566
+      ]
+    },
+    {
+      "file": "cl010065748-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065748/0000367567_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+      "pixels": [
+        1500,
+        1130
+      ]
+    }
+  ],
+  "cl010066320": [
+    {
+      "file": "cl010066320-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066320/0000210885_OG.JPG",
+      "credit": "© 2014 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1151,
+        1500
+      ]
+    },
+    {
+      "file": "cl010066320-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066320/0000597839_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        618,
+        768
+      ]
+    },
+    {
+      "file": "cl010066320-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066320/0000053601_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        612,
+        768
+      ]
+    }
+  ],
+  "cl010066611": [
+    {
+      "file": "cl010066611-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066611/0000752994_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1304,
+        1500
+      ]
+    },
+    {
+      "file": "cl010066611-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066611/0000752995_OG.JPG",
+      "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+      "pixels": [
+        1127,
+        1500
+      ]
+    },
+    {
+      "file": "cl010066611-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066611/0000597720_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        1017,
+        1500
+      ]
+    },
+    {
+      "file": "cl010066611-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066611/0000055054_OG.JPG",
+      "credit": "© 2000 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        521,
+        768
+      ]
+    },
+    {
+      "file": "cl010066611-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066611/0000375450_OG.JPG",
+      "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        412,
+        650
+      ]
+    }
+  ],
+  "cl010066818": [
+    {
+      "file": "cl010066818-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000066818/0000049861_OG.JPG",
+      "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        607,
+        768
+      ]
+    }
+  ],
+  "cl010067016": [
+    {
+      "file": "cl010067016-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000067016/0000597702_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        644,
+        768
+      ]
+    },
+    {
+      "file": "cl010067016-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067016/0000134145_OG.JPG",
+      "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+      "pixels": [
+        1125,
+        1500
+      ]
+    },
+    {
+      "file": "cl010067016-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000067016/0000406680_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Harry Bréjat",
+      "pixels": [
+        1064,
+        1280
+      ]
+    },
+    {
+      "file": "cl010067016-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000067016/0000406681_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Harry Bréjat",
+      "pixels": [
+        999,
+        1280
+      ]
+    },
+    {
+      "file": "cl010067016-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067016/0001328677_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Harry Bréjat",
+      "pixels": [
+        1171,
+        1500
+      ]
+    },
+    {
+      "file": "cl010067016-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067016/0001328678_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Harry Bréjat",
+      "pixels": [
+        1162,
+        1500
+      ]
+    }
+  ],
+  "cl010067324": [
+    {
+      "file": "cl010067324-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067324/0000916356_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+      "pixels": [
+        1500,
+        1137
+      ]
+    },
+    {
+      "file": "cl010067324-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067324/0000916358_OG.JPG",
+      "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+      "pixels": [
+        1115,
+        1500
+      ]
+    },
+    {
+      "file": "cl010067324-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000067324/0000597719_OG.JPG",
+      "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        639,
+        768
+      ]
+    },
+    {
+      "file": "cl010067324-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000067324/0000055349_OG.JPG",
+      "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        642,
+        768
+      ]
+    },
+    {
+      "file": "cl010067324-5",
+      "label": [
+        "馆图 6",
+        "View 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067324/0000354617_OG.JPG",
+      "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+      "pixels": [
+        1216,
+        1500
+      ]
+    },
+    {
+      "file": "cl010067324-6",
+      "label": [
+        "馆图 7",
+        "View 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000067324/0000055350_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        626,
+        768
+      ]
+    }
+  ],
+  "cl010510041": [
+    {
+      "file": "cl010510041-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000510041/0001240486_OG.JPG",
+      "credit": "© 2023 Musée du Louvre / Département des Peintures",
+      "pixels": [
+        1106,
+        1500
+      ]
+    }
+  ],
+  "cl010059215": [
+    {
+      "file": "cl010059215-0",
+      "label": [
+        "馆图 1",
+        "View 1"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059215/0000134039_OG.JPG",
+      "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+      "pixels": [
+        1500,
+        1069
+      ]
+    },
+    {
+      "file": "cl010059215-1",
+      "label": [
+        "馆图 2",
+        "View 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000059215/0000049597_OG.JPG",
+      "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+      "pixels": [
+        768,
+        580
+      ]
+    },
+    {
+      "file": "cl010059215-2",
+      "label": [
+        "馆图 3",
+        "View 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059215/0001335178_OG.JPG",
+      "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Didierjean/Chan-Liat",
+      "pixels": [
+        1500,
+        1071
+      ]
+    },
+    {
+      "file": "cl010059215-3",
+      "label": [
+        "馆图 4",
+        "View 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059215/0001335180_OG.JPG",
+      "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Didierjean/Chan-Liat",
+      "pixels": [
+        1500,
+        1403
+      ]
+    },
+    {
+      "file": "cl010059215-4",
+      "label": [
+        "馆图 5",
+        "View 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059215/0001335182_OG.JPG",
+      "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Didierjean/Chan-Liat",
+      "pixels": [
+        1500,
+        1444
+      ]
+    }
+  ]
+}

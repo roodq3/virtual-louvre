@@ -1,0 +1,3710 @@
+[
+  {
+    "id": 1200,
+    "n": "709",
+    "ark": "cl010053682",
+    "inv": "INV 20438",
+    "width": 0.42,
+    "height": 0.6,
+    "frame": [
+      0.55,
+      0.73
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "圣母怜子画师",
+        "Master of the Pietà"
+      ],
+      "1350–1375",
+      "圣母怜子",
+      "Pietà",
+      "玛利亚俯身托住死去的基督，蓝色斗篷衬出他苍白的身体。高耸在身后的十字架与横卧的身体形成鲜明对照。",
+      "Mary bends over the dead Christ, her blue mantle setting off his pale body. The cross rises behind them in contrast to the figure across her lap.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000053682/0001178446_OG.JPG",
+    "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1073,
+      1500
+    ]
+  },
+  {
+    "id": 1201,
+    "n": "709",
+    "ark": "cl010059074",
+    "inv": "RF 2106",
+    "width": 0.61,
+    "height": 0.61,
+    "frame": [
+      0.96,
+      0.96
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "索多马",
+        "Sodoma"
+      ],
+      "1475–1525",
+      "爱情与慈爱",
+      "Love and Charity",
+      "两位女子和几个孩子聚在树下。枝叶从两侧向内伸展，顺着圆形画面的弧度，把这一幕寓意场景围在林间。",
+      "Two women and several children gather under the trees. Branches reach in from either side, following the curve of the panel to enclose the allegorical scene.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059074/0000142019_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1500,
+      1500
+    ],
+    "diameter": 0.61
+  },
+  {
+    "id": 1202,
+    "n": "709",
+    "ark": "cl010059891",
+    "inv": "RF 1271 B",
+    "width": 0.11,
+    "height": 0.265,
+    "frame": [
+      0.13,
+      0.28
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "埃尔科莱·德·罗贝尔蒂",
+        "Ercole de’ Roberti"
+      ],
+      "1450–1475",
+      "圣米迦勒",
+      "Saint Michael",
+      "大天使披甲执矛，脚下的怪物蜷曲在狭窄的画面底端。坚硬的盔甲与扬起的翅膀勾勒出战胜恶魔的一刻。",
+      "The armoured archangel grips a spear as the monster curls at his feet. The hard edges of his armour and the sweep of his wings frame the moment of victory.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000059891/0001254245_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      646,
+      1500
+    ]
+  },
+  {
+    "id": 1203,
+    "n": "709",
+    "ark": "cl010060366",
+    "inv": "RF 1272",
+    "width": 0.438,
+    "height": 0.595,
+    "frame": [
+      0.585,
+      0.705
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佚名",
+        "Anonymous"
+      ],
+      "1450–1500",
+      "圣母子与两位天使",
+      "Madonna and Child with Two Angels",
+      "两位天使托起圣婴，玛利亚低头靠近孩子。越过他们的肩头，一条河流和远方城镇在柔和的光线中展开。",
+      "Two angels lift the infant as Mary inclines her head towards him. Beyond their shoulders, a river and a distant town emerge in soft light.",
+      [
+        "木板画",
+        "Painting on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060366/0000391560_OG.JPG",
+    "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "pixels": [
+      1115,
+      1500
+    ]
+  },
+  {
+    "id": 1204,
+    "n": "709",
+    "ark": "cl010060915",
+    "inv": "DL 1973 15",
+    "width": 0.55,
+    "height": 0.5,
+    "frame": [
+      0.68,
+      0.63
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "西莫内·德伊·克罗奇菲西",
+        "Simone dei Crocifissi"
+      ],
+      "1300–1400",
+      "圣母子三联圣物匣",
+      "Triptych Reliquary with the Virgin and Child",
+      "两扇活动翼板在中央的圣母子像前开合。上部的尖拱、花饰与细小立柱使圣物匣仿佛一座微型哥特式建筑。",
+      "Two hinged wings close over the central Virgin and Child. Pointed arches, tracery and slender columns give this reliquary the appearance of a miniature Gothic building.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000060915/0000312807_OG.JPG",
+    "credit": "© 1990 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      1046,
+      1500
+    ]
+  },
+  {
+    "id": 1205,
+    "n": "709",
+    "ark": "cl010061055",
+    "inv": "RF 1984 157",
+    "width": 0.405,
+    "height": 0.235,
+    "frame": [
+      0.535,
+      0.365
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "彼得罗·迪·乔瓦尼·达安布罗焦",
+        "Pietro di Giovanni d’Ambrogio"
+      ],
+      "1400–1500",
+      "圣巴多罗买殉难",
+      "The Beheading of Saint Bartholomew",
+      "圣人跪在前景，刽子手高举手臂。围观的人群分列两侧，远处城墙和起伏的山丘把视线引向画面深处。",
+      "The saint kneels in front of the executioner’s raised arm. Onlookers gather to either side, while walls and rolling hills lead the eye into the distance.",
+      [
+        "木板蛋彩",
+        "Tempera on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061055/0001254246_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1500,
+      886
+    ]
+  },
+  {
+    "id": 1206,
+    "n": "709",
+    "ark": "cl010061056",
+    "inv": "DL 1973 17",
+    "width": 0.43,
+    "height": 0.57,
+    "frame": [
+      0.56,
+      0.7
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "彼得罗·迪·乔瓦尼·达安布罗焦",
+        "Pietro di Giovanni d’Ambrogio"
+      ],
+      "1400–1450",
+      "圣母子、天使与女圣徒",
+      "Madonna and Child with Angels and Female Saints",
+      "天使和女圣徒层层围绕圣母子，金色光环彼此交叠。画面顶端，圣父在圆形光轮中举手祝福。",
+      "Angels and female saints crowd around Mary and her child, their golden haloes overlapping. Above them God the Father raises his hand in blessing within a circle of light.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061056/0000134227_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "pixels": [
+      1129,
+      1500
+    ]
+  },
+  {
+    "id": 1207,
+    "n": "709",
+    "ark": "cl010061279",
+    "inv": "RF 1986 56",
+    "width": 0.475,
+    "height": 0.695,
+    "frame": [
+      0.605,
+      0.825
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "锡耶纳的乌戈利诺",
+        "Ugolino da Siena"
+      ],
+      [
+        "约 1315–1320",
+        "c. 1315–1320"
+      ],
+      "金地圣母子",
+      "Madonna and Child on a Gold Ground",
+      "圣母微微低头，一手稳稳托住孩子。深色斗篷与圣婴浅色的衣衫在金地前相互映衬。",
+      "Mary inclines her head and supports her child with one hand. Her dark mantle and his light garment stand out against the gold ground.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061279/0000385614_OG.JPG",
+    "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1031,
+      1500
+    ]
+  },
+  {
+    "id": 1208,
+    "n": "709",
+    "ark": "cl010061315",
+    "inv": "RF 1988 9",
+    "width": 0.587,
+    "height": 0.453,
+    "frame": [
+      0.717,
+      0.583
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "萨塞塔",
+        "Sassetta"
+      ],
+      "1425–1450",
+      "拉涅里修士向会众展示异象",
+      "Blessed Ranieri Shows the Friars a Vision",
+      "修士们围坐祈祷，拉涅里指向厅堂上方。在那里，恶魔正带走奇泰尔纳一名吝啬鬼的灵魂。",
+      "As the friars gather in prayer, Ranieri points above the hall. Demons carry away the soul of a miser from Citerna in a vision revealed to the community.",
+      [
+        "木板蛋彩",
+        "Tempera on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061315/0001287805_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      1156
+    ]
+  },
+  {
+    "id": 1209,
+    "n": "709",
+    "ark": "cl010061339",
+    "inv": "RF 1984 156",
+    "width": 0.405,
+    "height": 0.235,
+    "frame": [
+      0.535,
+      0.365
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "彼得罗·迪·乔瓦尼·达安布罗焦",
+        "Pietro di Giovanni d’Ambrogio"
+      ],
+      "1400–1500",
+      "圣巴多罗买布道",
+      "Saint Bartholomew Preaching",
+      "圣人在街道上举手讲道，听众从两侧向他靠拢。彩色墙面与一扇扇门窗为人群划出清晰的层次。",
+      "The saint raises a hand to preach in a street as listeners approach from either side. Coloured façades, doors and windows give the crowd a rhythmic setting.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061339/0001254247_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1500,
+      885
+    ]
+  },
+  {
+    "id": 1210,
+    "n": "709",
+    "ark": "cl010061567",
+    "inv": "DL 1973 25",
+    "width": 0.2,
+    "height": 0.29,
+    "frame": [
+      0.33,
+      0.42
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佚名",
+        "Anonymous"
+      ],
+      "1300–1350",
+      "基督升天",
+      "The Ascension",
+      "基督在杏仁形光轮中升向天空。下方的圣母与门徒仰起脸，目光与伸出的手势一同指向上方。",
+      "Christ rises in an almond-shaped aureole. Below, the Virgin and disciples lift their faces, their glances and gestures following him upwards.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061567/0000136001_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1070,
+      1500
+    ]
+  },
+  {
+    "id": 1211,
+    "n": "709",
+    "ark": "cl010061643",
+    "inv": "RF 1986 2",
+    "width": 0.24,
+    "height": 0.33,
+    "frame": [
+      0.37,
+      0.46
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "彼得罗·洛伦泽蒂",
+        "Pietro Lorenzetti"
+      ],
+      "1325–1350",
+      "三王来朝",
+      "The Adoration of the Magi",
+      "一位国王在圣婴脚下俯身行礼，另外两人携礼物等候。简朴的棚屋把身披深蓝衣袍的玛利亚和孩子围在画面右侧。",
+      "One king bows at the child’s feet while his companions wait with gifts. A simple shelter frames the Virgin in her deep blue mantle on the right.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061643/0000684342_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1088,
+      1500
+    ]
+  },
+  {
+    "id": 1212,
+    "n": "709",
+    "ark": "cl010061657",
+    "inv": "DL 1973 14B",
+    "width": 0.185,
+    "height": 0.27,
+    "frame": [
+      0.315,
+      0.4
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "圣基亚拉表现派画师",
+        "Expressionist Master of Santa Chiara"
+      ],
+      "1300–1400",
+      "髑髅地",
+      "Calvary",
+      "圣母与约翰隔着十字架相对而立。克制的人物动作与大面积的金色背景，使哀悼的气氛显得格外沉静。",
+      "Mary and John face one another across the foot of the cross. Restrained gestures and a broad expanse of gold give the scene of mourning a remarkable stillness.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061657/0001254270_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1046,
+      1500
+    ]
+  },
+  {
+    "id": 1213,
+    "n": "709",
+    "ark": "cl010061661",
+    "inv": "DL 1967 1 B",
+    "width": 0.29,
+    "height": 0.64,
+    "frame": [
+      0.42,
+      0.77
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "梅米家族",
+        "Memmi family"
+      ],
+      "1300–1350",
+      "圣马丁分赠披风",
+      "Saint Martin Dividing His Cloak",
+      "年轻的马丁将自己的披风分给衣不蔽体的穷人。在这块尖顶小画板上，红色披风将两个人物连在一起。",
+      "The young Martin shares his cloak with a poorly clothed man. On this small pointed panel the red cloth links the two figures.",
+      [
+        "布面金地绘画",
+        "Gold ground on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061661/0000684404_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      685,
+      1500
+    ]
+  },
+  {
+    "id": 1214,
+    "n": "709",
+    "ark": "cl010061662",
+    "inv": "DL 1967 1 A",
+    "width": 0.29,
+    "height": 0.64,
+    "frame": [
+      0.42,
+      0.77
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "梅米家族",
+        "Memmi family"
+      ],
+      "1300–1350",
+      "叛逆天使的坠落",
+      "The Fall of the Rebel Angels",
+      "尖顶内的天界与下方坠落的身影形成对照。天使纷纷翻转着身体，从上部的秩序中跌入混乱。",
+      "Heaven occupies the pointed summit. Below it the rebels tumble headlong, their twisting bodies breaking away from the ordered ranks above.",
+      [
+        "布面金地绘画",
+        "Gold ground on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061662/0000684403_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      686,
+      1500
+    ]
+  },
+  {
+    "id": 1215,
+    "n": "709",
+    "ark": "cl010061668",
+    "inv": "RF 1984 31",
+    "width": 0.288,
+    "height": 0.608,
+    "frame": [
+      0.418,
+      0.738
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "梅米家族",
+        "Memmi family"
+      ],
+      [
+        "约 1340",
+        "c. 1340"
+      ],
+      "基督受难",
+      "The Crucifixion",
+      "十字架一直伸向画板的尖顶。下方的哀悼者分成两组，深色衣袍在发亮的金地上留下鲜明的剪影。",
+      "The cross extends into the pointed top of the panel. Mourners gather in two groups below, their dark garments sharply outlined against luminous gold.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061668/0000684335_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      716,
+      1500
+    ]
+  },
+  {
+    "id": 1216,
+    "n": "709",
+    "ark": "cl010061716",
+    "inv": "RF 1983 45",
+    "width": 0.64,
+    "height": 0.64,
+    "frame": [
+      0.715,
+      0.88
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "摩德纳的乔瓦尼",
+        "Giovanni da Modena"
+      ],
+      "1400–1500",
+      "相依的圣母子",
+      "The Virgin and Child Embracing",
+      "圣母把脸贴近孩子，圣婴也伸手靠向她。两人交叠的手和倾斜的面孔构成一个紧密的圆弧。",
+      "Mary brings her face close to her child as he reaches towards her. Overlapping hands and inclined heads trace a tight curve around the pair.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061716/0000684333_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1124,
+      1500
+    ]
+  },
+  {
+    "id": 1217,
+    "n": "709",
+    "ark": "cl010061883",
+    "inv": "DL 1973 22",
+    "width": 0.12,
+    "height": 0.12,
+    "frame": [
+      0.25,
+      0.25
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗拉·安杰利科",
+        "Fra Angelico"
+      ],
+      "1425–1450",
+      "降福的基督",
+      "Christ Blessing",
+      "基督身着深蓝衣袍，在圆形金地上举手祝福。这枚小圆画可能曾嵌在祭坛画主画幅上方的尖顶装饰里。",
+      "Clothed in deep blue, Christ raises his hand against a disk of gold. This small medallion probably fitted into a pinnacle above the main panel of an altarpiece.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061883/0000916378_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1500,
+      1477
+    ],
+    "diameter": 0.12
+  },
+  {
+    "id": 1218,
+    "n": "709",
+    "ark": "cl010062342",
+    "inv": "INV 814",
+    "width": 0.445,
+    "height": 0.225,
+    "frame": [
+      0.695,
+      0.475
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "马泰奥·迪·乔瓦尼",
+        "Matteo di Giovanni"
+      ],
+      "1425–1450",
+      "圣母诞生",
+      "The Birth of the Virgin",
+      "安娜躺在床上，侍女们照料初生的玛利亚。画家把卧房像舞台一样敞开，柱廊旁还站着前来探视的妇人。",
+      "Anne rests in bed as attendants tend the newborn Mary. The bedchamber opens like a stage, with visitors waiting beside the arcade.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062342/0000142018_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1500,
+      789
+    ]
+  },
+  {
+    "id": 1219,
+    "n": "709",
+    "ark": "cl010062623",
+    "inv": "RF 965",
+    "width": 0.127,
+    "height": 0.66,
+    "frame": [
+      0.257,
+      0.79
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "洛伦佐·莫纳科",
+        "Lorenzo Monaco"
+      ],
+      "1408",
+      "橄榄园的基督与墓前的圣妇",
+      "Christ in the Garden and the Holy Women at the Tomb",
+      "两道狭长的尖拱内并列着受难前后的两个时刻。一边是基督在橄榄园祈祷，另一边是圣妇们来到坟墓前。",
+      "Two slender pointed arches frame episodes before and after the Passion. Christ prays in the garden on one side and the holy women visit his tomb on the other.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062623/0001254248_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      655,
+      1500
+    ]
+  },
+  {
+    "id": 1220,
+    "n": "709",
+    "ark": "cl010062898",
+    "inv": "RF 1947 17",
+    "width": 0.4,
+    "height": 0.48,
+    "frame": [
+      0.435,
+      0.505
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佚名",
+        "Anonymous"
+      ],
+      "1260–1300",
+      "圣母子与圣方济各领受圣痕",
+      "The Virgin and Child with the Stigmatisation of Saint Francis",
+      "孩子依偎在母亲怀里，红色衣袍在暗色斗篷前格外明亮。画面右方隐约保留着圣方济各领受圣痕的情景。",
+      "The child nestles against his mother, his red garment bright against her dark mantle. A faint scene at the right shows Saint Francis receiving the stigmata.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062898/0000356164_OG.JPG",
+    "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "pixels": [
+      1307,
+      1500
+    ]
+  },
+  {
+    "id": 1221,
+    "n": "709",
+    "ark": "cl010062903",
+    "inv": "RF 1981 48",
+    "width": 0.73,
+    "height": 0.965,
+    "frame": [
+      0.86,
+      1.095
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "圣方济各画师",
+        "Master of Saint Francis"
+      ],
+      "1250–1275",
+      "彩绘十字架",
+      "Painted Crucifix",
+      "画板沿十字架的轮廓裁切，基督的身体向一旁弯曲。横梁下方左右两格中的哀悼者将视线引回中央。",
+      "The panel follows the outline of the cross as Christ’s body curves to one side. Mourners in the compartments beneath the crossbar turn attention back to the centre.",
+      [
+        "木板蛋彩",
+        "Tempera on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000062903/0001224144_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1089,
+      1500
+    ]
+  },
+  {
+    "id": 1222,
+    "n": "709",
+    "ark": "cl010063418",
+    "inv": "RF 1965 2",
+    "width": 0.633,
+    "height": 0.434,
+    "frame": [
+      0.763,
+      0.564
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "萨塞塔",
+        "Sassetta"
+      ],
+      "1400–1425",
+      "拉涅里修士解救佛罗伦萨的囚徒",
+      "Blessed Ranieri Freeing Prisoners in Florence",
+      "拉涅里身披修士袍，从空中飞向监狱。倾倒的墙体打开一条出路，衣衫褴褛的人们从洞口争相逃出。",
+      "Ranieri flies towards the prison in his friar’s habit. Falling masonry opens a passage and the poorly clad prisoners hurry out through the breach.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063418/0001287806_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      1069
+    ]
+  },
+  {
+    "id": 1223,
+    "n": "709",
+    "ark": "cl010063522",
+    "inv": "RF 202",
+    "width": 0.535,
+    "height": 0.24,
+    "frame": [
+      0.665,
+      0.37
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "里米尼的乔瓦尼·弗朗切斯科",
+        "Giovanni Francesco da Rimini"
+      ],
+      "1450–1475",
+      "圣尼古拉的慈善",
+      "The Charity of Saint Nicholas of Bari",
+      "画家把房屋正面敞开，让人同时看见屋外悄悄送来钱财的圣尼古拉和屋内陷入困境的一家人。这一幕原是祭坛画底部叙事的一部分。",
+      "An open façade reveals both Nicholas secretly bringing money from outside and the impoverished family indoors. The scene formed part of a narrative predella.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063522/0001015377_OG.JPG",
+    "credit": "© 2020 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1500,
+      699
+    ]
+  },
+  {
+    "id": 1224,
+    "n": "709",
+    "ark": "cl010063650",
+    "inv": "RF 1939",
+    "width": 0.32,
+    "height": 0.43,
+    "frame": [
+      0.45,
+      0.56
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "内罗乔·德·兰迪",
+        "Neroccio de’ Landi"
+      ],
+      "1475–1500",
+      "圣母子与施洗者约翰、圣安东尼",
+      "Virgin and Child with John the Baptist and Saint Anthony",
+      "玛利亚低下头，手臂护在孩子身边。两位圣人的脸从左右两侧探出，窄小的画面容下了四个人物亲密的交谈。",
+      "Mary lowers her head and shelters the child with her arms. Two saints look in from either side, bringing four figures into close conversation within a narrow space.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063650/0001015061_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+    "pixels": [
+      1143,
+      1500
+    ]
+  },
+  {
+    "id": 1225,
+    "n": "709",
+    "ark": "cl010063672",
+    "inv": "RF 2096",
+    "width": 0.205,
+    "height": 0.3,
+    "frame": [
+      0.335,
+      0.43
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安布罗焦·洛伦泽蒂",
+        "Ambrogio Lorenzetti"
+      ],
+      "1325–1350",
+      "圣尼古拉暗中赠金",
+      "Saint Nicholas Giving Gold in Secret",
+      "圣尼古拉站在房外，把金钱送给贫穷的父亲和女儿们。画家用一面剖开的墙，将安静的卧室与屋外的街道并列。",
+      "Nicholas stands outside a house, bringing gold to a poor father and his daughters. A cutaway wall sets the quiet bedchamber beside the street.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000063672/0000690794_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1020,
+      1500
+    ]
+  },
+  {
+    "id": 1226,
+    "n": "709",
+    "ark": "cl010064020",
+    "inv": "RF 2287",
+    "width": 0.36,
+    "height": 0.43,
+    "frame": [
+      0.38,
+      0.452
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "里米尼的彼得罗",
+        "Pietro da Rimini"
+      ],
+      "1325–1350",
+      "基督下十字架",
+      "The Deposition from the Cross",
+      "两架梯子斜靠在十字架上。众人伸手接住基督的身体，弯曲的脊背与交错的手臂勾勒出缓缓下移的动作。",
+      "Two ladders lean against the cross. Bent backs and interlocking arms trace the movement of Christ’s body as the figures reach up to lower him.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064020/0000135100_OG.JPG",
+    "credit": "© 2009 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "pixels": [
+      1244,
+      1500
+    ]
+  },
+  {
+    "id": 1227,
+    "n": "709",
+    "ark": "cl010064417",
+    "inv": "INV 290 A",
+    "width": 0.677,
+    "height": 0.338,
+    "frame": [
+      0.807,
+      0.46
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "洛伦佐·莫纳科",
+        "Lorenzo Monaco"
+      ],
+      "1375–1425",
+      "希律王的宴席、希罗底与萨洛米",
+      "The Banquet of Herod, Herodias and Salome",
+      "一排拱券把宴席和邻室连在一起。长桌后宾客仍在席间，萨洛米的身影则引向施洗者约翰遇害的故事。",
+      "An arcade connects the banquet to an adjoining chamber. Guests remain at the long table as Salome’s presence recalls the story of John the Baptist’s death.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064417/0001287808_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      763
+    ]
+  },
+  {
+    "id": 1228,
+    "n": "709",
+    "ark": "cl010064432",
+    "inv": "INV 53 A",
+    "width": 0.19,
+    "height": 0.39,
+    "frame": [
+      0.32,
+      0.52
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "尼科洛·迪·利贝拉托雷",
+        "Niccolò di Liberatore"
+      ],
+      "1475–1500",
+      "两位天使托举铭牌",
+      "Two Angels Holding a Cartouche",
+      "两位小天使抬起一块远比自己高大的铭牌。身后的拱门与地面收拢的线条，为这块祭坛画底座的小画营造出纵深。",
+      "Two small angels lift a cartouche much larger than themselves. An arch and converging lines in the pavement open a deep space in this little predella panel.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064432/0001221770_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      727,
+      1500
+    ]
+  },
+  {
+    "id": 1229,
+    "n": "709",
+    "ark": "cl010064451",
+    "inv": "INV 295",
+    "width": 0.625,
+    "height": 0.265,
+    "frame": [
+      0.72,
+      0.36
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "法布里亚诺的真蒂莱",
+        "Gentile da Fabriano"
+      ],
+      "1400–1425",
+      "献圣婴于圣殿",
+      "The Presentation in the Temple",
+      "宏伟建筑的中央拱门下，玛利亚将圣婴带到西面面前。白色立柱把人群分为几组，地砖的线条朝祭台汇拢。",
+      "Mary brings the infant Christ to Simeon under a grand central arch. Pale columns divide the company into groups as lines of paving converge on the altar.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064451/0000134212_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "pixels": [
+      1500,
+      650
+    ]
+  },
+  {
+    "id": 1230,
+    "n": "709",
+    "ark": "cl010064466",
+    "inv": "INV 53 B",
+    "width": 0.8,
+    "height": 0.39,
+    "frame": [
+      0.93,
+      0.52
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "尼科洛·迪·利贝拉托雷",
+        "Niccolò di Liberatore"
+      ],
+      "1475–1500",
+      "橄榄园的祈祷与基督受鞭刑",
+      "The Agony in the Garden and the Flagellation",
+      "左边的夜色中，基督在熟睡的门徒身旁祈祷。右边敞开的柱廊内，士兵已将他缚在柱子上。两段接连发生的故事共用一块画板。",
+      "At left Christ prays near his sleeping disciples in the dark garden. At right soldiers have bound him to a column in an open arcade. The panel joins successive episodes of the Passion.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064466/0001221772_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1500,
+      745
+    ]
+  },
+  {
+    "id": 1231,
+    "n": "709",
+    "ark": "cl010064467",
+    "inv": "INV 53 C",
+    "width": 0.66,
+    "height": 0.39,
+    "frame": [
+      0.79,
+      0.52
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "尼科洛·迪·利贝拉托雷",
+        "Niccolò di Liberatore"
+      ],
+      [
+        "年代未详",
+        "Undated"
+      ],
+      "基督背负十字架",
+      "Christ Carrying the Cross",
+      "长长的队伍离开城门，沿山路走向髑髅地。沉重的十字架斜压在人群上方，基督在队伍中俯下身来。",
+      "A long procession leaves the city and follows the hillside towards Calvary. The heavy cross cuts diagonally across the crowd as Christ bends beneath it.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064467/0001221773_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1500,
+      891
+    ]
+  },
+  {
+    "id": 1232,
+    "n": "709",
+    "ark": "cl010064468",
+    "inv": "INV 53 D",
+    "width": 0.8,
+    "height": 0.4,
+    "frame": [
+      0.93,
+      0.53
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "尼科洛·迪·利贝拉托雷",
+        "Niccolò di Liberatore"
+      ],
+      "1475–1500",
+      "髑髅地的三座十字架",
+      "The Crucifixion on Calvary",
+      "画家在横长的画板上排开三座十字架。下方挤满骑马的士兵和哀悼者，马背与旗帜间还能看见远处的山谷。",
+      "Three crosses rise above a crowded landscape. Mounted soldiers and mourners fill the foreground, with a distant valley glimpsed between horses and standards.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064468/0001221775_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1500,
+      743
+    ]
+  },
+  {
+    "id": 1233,
+    "n": "709",
+    "ark": "cl010064469",
+    "inv": "INV 53 E",
+    "width": 0.19,
+    "height": 0.4,
+    "frame": [
+      0.32,
+      0.53
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "尼科洛·迪·利贝拉托雷",
+        "Niccolò di Liberatore"
+      ],
+      "1475–1500",
+      "前往髑髅地的约瑟与尼哥底母",
+      "Joseph of Arimathea and Nicodemus on the Way to Calvary",
+      "两位男子沿岩石间的小路前行。远处地平线上竖着十字架，点明他们将往何处安葬基督。",
+      "Two men follow a rocky path. Crosses on the far horizon mark their destination as they set out to prepare Christ’s body for burial.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064469/0001221777_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      716,
+      1500
+    ]
+  },
+  {
+    "id": 1234,
+    "n": "709",
+    "ark": "cl010064724",
+    "inv": "RF 1731",
+    "width": 0.23,
+    "height": 0.37,
+    "frame": [
+      0.36,
+      0.5
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗拉·安杰利科",
+        "Fra Angelico"
+      ],
+      "1425–1450",
+      "敬拜的天使",
+      "Angel in Adoration",
+      "天使身穿粉色长袍，低头合掌。蓝色羽翼斜向身后，金地上细密的装饰纹样环绕着头部。",
+      "An angel in a pink robe bows with hands joined. A blue wing sweeps back diagonally while fine patterns in the gold ground encircle the head.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064724/0001254250_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      953,
+      1500
+    ]
+  },
+  {
+    "id": 1235,
+    "n": "709",
+    "ark": "cl010064751",
+    "inv": "MI 381",
+    "width": 0.54,
+    "height": 0.92,
+    "frame": [
+      0.67,
+      1.05
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "洛伦佐·莫纳科工作室",
+        "Workshop of Lorenzo Monaco"
+      ],
+      "1375–1425",
+      "谦卑圣母哺乳图",
+      "The Madonna of Humility Nursing the Child",
+      "玛利亚坐在低处，用蓝色披风围护怀中的孩子。纤细的尖顶与镂空花饰在母子身边构成一座金色小堂。",
+      "Mary sits close to the ground and shelters the child in a blue mantle. Slender pinnacles and openwork ornament form a golden chapel around the pair.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064751/0001287810_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      983,
+      1500
+    ]
+  },
+  {
+    "id": 1236,
+    "n": "709",
+    "ark": "cl010064798",
+    "inv": "MI 585",
+    "width": 1.18,
+    "height": 0.39,
+    "frame": [
+      1.33,
+      0.515
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "维罗纳的利贝拉莱",
+        "Liberale da Verona"
+      ],
+      "1475–1500",
+      "欧罗巴被劫",
+      "The Abduction of Europa",
+      "化作白牛的朱庇特载着欧罗巴涉入水中，岸上的同伴目送她离去。狭长的木板原本装饰在一只婚礼用箱的正面。",
+      "Jupiter, disguised as a white bull, carries Europa into the water as her companions watch from the shore. This long panel once decorated the front of a marriage chest.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064798/0000684332_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      468
+    ]
+  },
+  {
+    "id": 1237,
+    "n": "709",
+    "ark": "cl010064805",
+    "inv": "MI 574",
+    "width": 0.41,
+    "height": 0.592,
+    "frame": [
+      0.54,
+      0.722
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "平图里基奥",
+        "Pinturicchio"
+      ],
+      "1500–1525",
+      "圣母子与两位教会圣人",
+      "Madonna and Child with Two Saints",
+      "圣婴转过身，圣母伸手扶住他。两旁的圣人中，右边是教宗格里高利一世，另一位可能是圣哲罗姆。",
+      "The child turns as Mary steadies him with her hands. Pope Gregory the Great appears at the right. The other saint may be Jerome.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064805/0000142972_OG.JPG",
+    "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1039,
+      1500
+    ]
+  },
+  {
+    "id": 1238,
+    "n": "709",
+    "ark": "cl010064808",
+    "inv": "RF 1945 21",
+    "width": 0.412,
+    "height": 0.882,
+    "frame": [
+      0.542,
+      1.012
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "德奥达托·奥兰迪",
+        "Deodato Orlandi"
+      ],
+      "1300–1325",
+      "宝座上的圣母子",
+      "Virgin and Child Enthroned",
+      "圣母正面端坐，怀中的孩子举起手。深色披风的轮廓衬着明亮的金地，衣缘的线条沿膝盖曲折垂下。",
+      "The Virgin sits frontally as the child in her arms raises a hand. Her dark mantle stands out against the bright gold ground, its borders cascading over her knees.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064808/0000684337_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      708,
+      1500
+    ]
+  },
+  {
+    "id": 1239,
+    "n": "709",
+    "ark": "cl010064813",
+    "inv": "MI 690",
+    "width": 0.442,
+    "height": 0.94,
+    "frame": [
+      0.572,
+      1.07
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "利波·梅米",
+        "Lippo Memmi"
+      ],
+      "1325–1350",
+      "圣彼得",
+      "Saint Peter",
+      "彼得在尖拱下正面站立，白须衬着深色面庞。他手中的钥匙指向基督交托天国钥匙的故事。这块画板原在多联祭坛画的右翼。",
+      "Peter faces the viewer beneath a pointed arch, his white beard framing his face. The keys recall Christ entrusting him with the kingdom of heaven. This panel formed a right wing of a polyptych.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064813/0000981726_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      783,
+      1500
+    ]
+  },
+  {
+    "id": 1240,
+    "n": "709",
+    "ark": "cl010064817",
+    "inv": "MI 466",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "献圣婴于圣殿",
+      "The Presentation of Christ in the Temple",
+      "几个人物在石柱之间相向而立。襁褓中的孩子处在双手交接的地方，背景的圆拱把视线引向这场仪式。",
+      "The figures face one another between stone columns. The infant lies where their hands meet, framed by the rounded arches of the sanctuary.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064817/0000897985_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      753,
+      1500
+    ]
+  },
+  {
+    "id": 1241,
+    "n": "709",
+    "ark": "cl010064818",
+    "inv": "MI 465",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "耶稣诞生",
+      "The Nativity",
+      "玛利亚俯身朝向地上的婴儿。山石沿画面向上叠起，高处的小小人物和天使让人从近处的宁静望向远方。",
+      "Mary bends over the infant on the ground. A succession of crags leads the eye from the quiet foreground to tiny figures and angels high above.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064818/0000897984_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      753,
+      1500
+    ]
+  },
+  {
+    "id": 1242,
+    "n": "709",
+    "ark": "cl010064819",
+    "inv": "MI 464",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "圣约瑟与求婚者",
+      "Saint Joseph and the Suitors",
+      "求婚者带着手杖聚集在一起。按照圣母生平的传说，约瑟的手杖出现了奇迹，表明他被选为玛利亚的丈夫。",
+      "The suitors gather with their rods. According to the legend of the Virgin, a miracle involving Joseph’s rod identified him as Mary’s chosen husband.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064819/0000897987_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      750,
+      1500
+    ]
+  },
+  {
+    "id": 1243,
+    "n": "709",
+    "ark": "cl010064820",
+    "inv": "MI 463",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "圣母诞生",
+      "The Birth of the Virgin",
+      "一张挂着帷幔的床占据内室。妇女在床前照料新生的玛利亚，敞开的门洞让观者从外面望见这户人家的日常生活。",
+      "A curtained bed fills the chamber. Women tend the newborn Mary at its foot, while an open doorway gives a glimpse of the household from outside.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064820/0000897986_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      753,
+      1500
+    ]
+  },
+  {
+    "id": 1244,
+    "n": "709",
+    "ark": "cl010064821",
+    "inv": "MI 462",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "天使向约阿敬显现",
+      "The Angel Appears to Joachim",
+      "天使从左上方俯身而来，约阿敬在岩坡上抬头仰望。两者之间斜贯而下的视线穿过放牧的山野。",
+      "An angel leans down from the upper left as Joachim looks up from a rocky slope. Their exchange of glances cuts diagonally across the grazing land.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064821/0000897912_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      753,
+      1500
+    ]
+  },
+  {
+    "id": 1245,
+    "n": "709",
+    "ark": "cl010064822",
+    "inv": "MI 461",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "少年耶稣与经师论道",
+      "Christ among the Doctors",
+      "年幼的耶稣坐在圣殿深处，经师分列两侧。柱列和地面向中心汇聚，使这个身材最小的人物成为辩论的中心。",
+      "The young Christ sits deep inside the temple, flanked by learned men. The lines of the floor and colonnade converge on the smallest figure in the debate.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064822/0000897910_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      763,
+      1500
+    ]
+  },
+  {
+    "id": 1246,
+    "n": "709",
+    "ark": "cl010064823",
+    "inv": "MI 460",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "圣母入殿",
+      "The Presentation of the Virgin in the Temple",
+      "台阶斜贯画面，把年幼的玛利亚与下方的人群分开。她独自走向等候在圣殿入口的祭司。",
+      "A staircase cuts across the scene, separating the young Mary from the group below. She makes her way alone towards the priest awaiting her at the temple.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064823/0000897978_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      757,
+      1500
+    ]
+  },
+  {
+    "id": 1247,
+    "n": "709",
+    "ark": "cl010064824",
+    "inv": "MI 459",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "逃往埃及",
+      "The Flight into Egypt",
+      "玛利亚抱着圣婴骑在驴背上，约瑟步行在前。起伏的山径和挤在一起的树冠给这段旅程划出狭长的通道。",
+      "Mary rides a donkey with the child in her arms as Joseph walks ahead. A rising track and closely packed trees mark out a narrow passage for the travellers.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064824/0000897961_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      761,
+      1500
+    ]
+  },
+  {
+    "id": 1248,
+    "n": "709",
+    "ark": "cl010064825",
+    "inv": "MI 458",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "圣母往访",
+      "The Visitation",
+      "玛利亚与亲属伊丽莎白在屋外相见。门口的拱券在她们头上合拢，两位女子伸手相迎，随从在一旁见证重逢。",
+      "Mary meets her kinswoman Elizabeth outside a house. The arch over the doorway encloses their greeting as companions look on.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064825/0000897919_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      746,
+      1500
+    ]
+  },
+  {
+    "id": 1249,
+    "n": "709",
+    "ark": "cl010064826",
+    "inv": "MI 457",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "圣母登上圣殿台阶",
+      "The Virgin Ascending the Temple Steps",
+      "画家用一道长阶压缩了前庭与殿门之间的距离。栏杆的斜线与身后笔直的圆柱交错，衬出玛利亚登阶的动作。",
+      "A long stair compresses the distance between the courtyard and the temple door. Its sloping rail crosses the upright columns, accentuating Mary’s climb.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064826/0000897943_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      759,
+      1500
+    ]
+  },
+  {
+    "id": 1250,
+    "n": "709",
+    "ark": "cl010064919",
+    "inv": "MI 483",
+    "width": 0.298,
+    "height": 0.309,
+    "frame": [
+      0.428,
+      0.439
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佩鲁吉诺",
+        "Perugino"
+      ],
+      "1450–1475",
+      "圣杰罗姆使安德烈亚主教复生",
+      "Saint Jerome Restoring Bishop Andrea to Life",
+      "主教躺在床上，身边的人转向半空中显现的圣杰罗姆。画家把奇迹安置在一间陈设简朴、地面铺砖的房间里。",
+      "The bishop lies in bed as the witnesses turn towards Saint Jerome appearing in the air. The miracle takes place in a sparsely furnished room with a tiled floor.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064919/0001221747_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1487,
+      1500
+    ]
+  },
+  {
+    "id": 1251,
+    "n": "709",
+    "ark": "cl010064925",
+    "inv": "MI 592",
+    "width": 0.56,
+    "height": 0.38,
+    "frame": [
+      0.69,
+      0.51
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "帕伦佐的贝尔纳迪诺",
+        "Bernardino da Parenzo"
+      ],
+      "1450–1475",
+      "三王来朝",
+      "The Adoration of the Magi",
+      "一支队伍从远山绕向前景的棚屋，衣着华丽的国王向圣婴献礼。弯曲的山道让人看见他们抵达之前的漫长旅途。",
+      "A procession winds down from distant hills to the shelter where richly dressed kings bring gifts to the child. The bends in the road trace their long journey.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064925/0001254252_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1500,
+      1046
+    ]
+  },
+  {
+    "id": 1252,
+    "n": "709",
+    "ark": "cl010064926",
+    "inv": "MI 396 ter",
+    "width": 0.525,
+    "height": 0.834,
+    "frame": [
+      0.655,
+      0.964
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "保罗·韦内齐亚诺",
+        "Paolo Veneziano"
+      ],
+      "1350–1375",
+      "福音书作者圣约翰与帕多瓦的圣安东尼",
+      "Saint John the Evangelist and Saint Anthony of Padua",
+      "两位圣徒各站在金色拱顶下。约翰的披风形成宽阔的色块，安东尼的修士袍则以细密的直褶垂至脚边。",
+      "Each saint stands beneath a gilded arch. Broad folds shape John’s cloak, while narrow vertical pleats carry Anthony’s friar’s habit down to his feet.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064926/0000134351_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      961,
+      1500
+    ]
+  },
+  {
+    "id": 1253,
+    "n": "709",
+    "ark": "cl010064927",
+    "inv": "MI 396 bis",
+    "width": 0.531,
+    "height": 0.833,
+    "frame": [
+      0.661,
+      0.963
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "保罗·韦内齐亚诺",
+        "Paolo Veneziano"
+      ],
+      "1350–1375",
+      "阿西西的圣方济各与施洗者圣约翰",
+      "Saint Francis of Assisi and Saint John the Baptist",
+      "方济各与约翰分立在细柱两旁。修士朴素的长袍与先知露出双腿的粗衣，分别唤起修会生活和旷野中的苦修。",
+      "Francis and John stand on either side of a slender column. The friar’s plain habit and the prophet’s rough, short garment evoke two different lives of austerity.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064927/0000134349_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      972,
+      1500
+    ]
+  },
+  {
+    "id": 1254,
+    "n": "709",
+    "ark": "cl010064928",
+    "inv": "MI 396",
+    "width": 0.605,
+    "height": 1.0,
+    "frame": [
+      0.735,
+      1.13
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "保罗·韦内齐亚诺",
+        "Paolo Veneziano"
+      ],
+      "1354",
+      "圣母子",
+      "The Virgin and Child",
+      "圣母端坐在拱形宝座上，孩子转向她。衣料上的纹样、座椅的镂空装饰和金色光环让这对母子的形象显得格外庄重。",
+      "The Virgin sits on an arched throne as the child turns towards her. Patterned cloth, pierced ornament and gold halos lend solemnity to their encounter.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064928/0000134347_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      936,
+      1500
+    ]
+  },
+  {
+    "id": 1255,
+    "n": "709",
+    "ark": "cl010064930",
+    "inv": "RF 48",
+    "width": 2.83,
+    "height": 1.4,
+    "frame": [
+      3.17,
+      1.74
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "拉斐尔工作室",
+        "Workshop of Raphael"
+      ],
+      "1500–1525",
+      "天使环绕中降福的圣父",
+      "God the Father Blessing among Angels",
+      "圣父探身伸手降福，天使簇拥在云层之中。人物沿着弧形画面的边缘展开，仿佛从高处的开口向下俯望。",
+      "God the Father reaches forward in blessing, surrounded by angels in clouds. The figures follow the curve of the painting as if looking down through an opening overhead.",
+      [
+        "壁画，转移至画布",
+        "Fresco transferred to canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064930/0000134346_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      1500,
+      847
+    ]
+  },
+  {
+    "id": 1256,
+    "n": "709",
+    "ark": "cl010064932",
+    "inv": "RF 1978 1",
+    "width": 0.34,
+    "height": 0.449,
+    "frame": [
+      0.645,
+      0.752
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮耶罗·德拉·弗朗切斯卡",
+        "Piero della Francesca"
+      ],
+      "1450–1475",
+      "里米尼领主西吉斯蒙多·马拉泰斯塔肖像",
+      "Portrait of Sigismondo Malatesta, Lord of Rimini",
+      "深色背景几乎吞没了帽子的轮廓，光线却清晰勾出额头、鼻梁和下巴。严格的侧面像沿用了古代钱币上统治者肖像的形式。",
+      "The cap almost disappears into the dark ground, while light sharply traces the forehead, nose and chin. The strict profile recalls rulers on ancient coins.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064932/0001254253_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1165,
+      1500
+    ]
+  },
+  {
+    "id": 1257,
+    "n": "709",
+    "ark": "cl010064934",
+    "inv": "RF 370",
+    "width": 0.29,
+    "height": 0.39,
+    "frame": [
+      0.504,
+      0.79
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佩鲁吉诺",
+        "Perugino"
+      ],
+      "1475–1500",
+      "阿波罗与牧人达夫尼斯",
+      "Apollo and the Shepherd Daphnis",
+      "坐着的青年吹奏管乐，阿波罗倚着长杖倾听。两棵细树框住远处的河谷，人物之间留出的空隙让目光一直延伸到蓝色山峦。",
+      "A seated youth plays a pipe while Apollo leans on a staff and listens. Two slender trees frame the valley, and the space between the figures opens onto blue hills.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064934/0001288781_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1110,
+      1500
+    ]
+  },
+  {
+    "id": 1258,
+    "n": "709",
+    "ark": "cl010064935",
+    "inv": "MI 481",
+    "width": 0.282,
+    "height": 0.302,
+    "frame": [
+      0.412,
+      0.432
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佩鲁吉诺",
+        "Perugino"
+      ],
+      "1450–1475",
+      "墓中的基督",
+      "The Dead Christ in the Tomb",
+      "基督的上身从石棺中显露出来，身后的十字架和梯子唤起受难的经过。横向的棺沿把他的身体推到观者眼前。",
+      "Christ’s torso rises above the stone sarcophagus. The cross and ladder recall the Passion, while the horizontal rim brings his body close to the viewer.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064935/0001221730_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1414,
+      1500
+    ]
+  },
+  {
+    "id": 1259,
+    "n": "709",
+    "ark": "cl010064936",
+    "inv": "MI 482",
+    "width": 0.302,
+    "height": 0.306,
+    "frame": [
+      0.432,
+      0.436
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佩鲁吉诺",
+        "Perugino"
+      ],
+      "1450–1475",
+      "圣杰罗姆托住两名蒙冤被绞的青年",
+      "Saint Jerome Supporting Two Wrongly Condemned Young Men",
+      "身穿红袍的杰罗姆站在绞架下，托起两名青年的身体。两侧的立柱和顶部的横梁把救援的场面框在开阔的风景中。",
+      "Jerome, dressed in red, supports the two young men beneath the gallows. The posts and crossbeam frame the rescue against an open landscape.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064936/0001221738_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1487,
+      1500
+    ]
+  },
+  {
+    "id": 1260,
+    "n": "709",
+    "ark": "cl010064950",
+    "inv": "MI 455",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "圣母的婚礼",
+      "The Marriage of the Virgin",
+      "祭司站在玛利亚与约瑟之间，引导两人的手相接。脚下地砖的深浅方格将目光从围观者引向婚礼中央。",
+      "A priest stands between Mary and Joseph, guiding their hands together. Alternating light and dark floor tiles lead from the witnesses towards the marriage rite.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064950/0000897988_OG.JPG",
+    "credit": "© 1977 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      760,
+      1500
+    ]
+  },
+  {
+    "id": 1261,
+    "n": "709",
+    "ark": "cl010064951",
+    "inv": "RF 766",
+    "width": 0.3,
+    "height": 0.43,
+    "frame": [
+      0.535,
+      0.655
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "皮萨内洛",
+        "Pisanello"
+      ],
+      "1425–1450",
+      "埃斯特家族公主肖像",
+      "Portrait of a Princess of the House of Este",
+      "公主侧身朝左，发髻上缠着白色丝带。花叶间的蝴蝶呼应衣袖的色彩，深暗的枝叶则衬出她额头到颈部的明亮轮廓。",
+      "The princess faces left, a white ribbon wound around her hair. Butterflies among the flowers echo the hues of her sleeve. Dark leaves set off the luminous line of her forehead and neck.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064951/0000561993_OG.JPG",
+    "credit": "© 2016 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1068,
+      1500
+    ]
+  },
+  {
+    "id": 1262,
+    "n": "709",
+    "ark": "cl010064954",
+    "inv": "INV 815 bis",
+    "width": 0.21,
+    "height": 0.565,
+    "frame": [
+      0.34,
+      0.695
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "圣乔治抄本画师",
+        "Master of the Saint George Codex"
+      ],
+      "1300–1400",
+      "圣母子与天使及四位圣徒",
+      "The Virgin and Child Enthroned with Angels and Four Saints",
+      "高耸的尖顶下，宝座占据画面中轴，两旁的圣徒与天使依次排开。精细的金色建筑把不同层次的人物纳入一座微型圣殿。",
+      "The throne rises on the central axis beneath a tall gable. Saints and angels flank it in tiers, gathered into a miniature sanctuary by intricate gilded architecture.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064954/0000684343_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      655,
+      1500
+    ]
+  },
+  {
+    "id": 1263,
+    "n": "709",
+    "ark": "cl010064965",
+    "inv": "RF 41",
+    "width": 0.4,
+    "height": 0.6,
+    "frame": [
+      0.565,
+      0.755
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "雅科波·贝利尼",
+        "Jacopo Bellini"
+      ],
+      "1425–1450",
+      "埃斯特家族王子敬拜谦卑圣母",
+      "An Este Prince Adoring the Madonna of Humility",
+      "玛利亚坐在低处，俯身抱着孩子。一位衣着华丽的王子跪在左下角，抬头仰望，身形远小于圣母子。",
+      "Mary sits close to the earth, bending over her child. A richly dressed prince kneels at the lower left, looking up at a mother and child who tower above him.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064965/0000868069_OG.JPG",
+    "credit": "© 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1025,
+      1500
+    ]
+  },
+  {
+    "id": 1264,
+    "n": "709",
+    "ark": "cl010064972",
+    "inv": "MI 395",
+    "width": 0.56,
+    "height": 1.26,
+    "frame": [
+      0.826,
+      1.526
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "洛伦佐·韦内齐亚诺",
+        "Lorenzo Veneziano"
+      ],
+      "1372",
+      "圣母子",
+      "The Virgin and Child",
+      "母子紧贴在狭长的尖拱之中。孩子伸手靠向母亲的脸，衣袍下摆密集的蓝金纹样与上方细小的建筑装饰彼此呼应。",
+      "Mother and child nestle under a narrow pointed arch. The child reaches towards Mary’s face. Dense blue and gold patterns at the hem echo the architectural detail overhead.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064972/0000969674_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      670,
+      1500
+    ]
+  },
+  {
+    "id": 1265,
+    "n": "709",
+    "ark": "cl010064973",
+    "inv": "MI 598",
+    "width": 0.607,
+    "height": 0.162,
+    "frame": [
+      0.737,
+      0.292
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "洛伦佐·迪·克雷迪",
+        "Lorenzo di Credi"
+      ],
+      [
+        "约 1475–1500",
+        "c. 1475–1500"
+      ],
+      "天使报喜",
+      "The Annunciation",
+      "天使与玛利亚分处庭院两侧，之间留出一段空地。低矮的围墙外，田野与建筑一直延伸到远山。",
+      "The angel and Mary face each other across an open courtyard. Beyond a low wall, fields and buildings stretch to the distant hills.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064973/0001202912_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1500,
+      406
+    ]
+  },
+  {
+    "id": 1266,
+    "n": "709",
+    "ark": "cl010064976",
+    "inv": "RF 1968 9",
+    "width": 0.475,
+    "height": 0.364,
+    "frame": [
+      0.5,
+      0.39
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "锡耶纳的圭多",
+        "Guido da Siena"
+      ],
+      "1250–1275",
+      "耶稣诞生",
+      "The Nativity",
+      "玛利亚横卧在山洞中，红色卧垫沿着她的身体弯曲。天使、牧人和为婴儿沐浴的女子分布在四周，把几个时刻汇入同一画面。",
+      "Mary reclines on a curved red mattress in a cave. Angels, shepherds and women bathing the infant gather around her, bringing several moments together in one scene.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064976/0001254254_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1500,
+      1137
+    ]
+  },
+  {
+    "id": 1267,
+    "n": "709",
+    "ark": "cl010064979",
+    "inv": "MI 587",
+    "width": 0.717,
+    "height": 0.717,
+    "frame": [
+      0.847,
+      0.847
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "吉罗拉莫·迪·本韦努托",
+        "Girolamo di Benvenuto"
+      ],
+      "1475–1525",
+      "帕里斯的裁判",
+      "The Judgement of Paris",
+      "三位女神来到牧人帕里斯面前，由他评判谁最美。树木顺着圆形画面的边缘生长，河谷则在人物身后渐渐展开。",
+      "Three goddesses ask the shepherd Paris to judge which of them is the fairest. Trees follow the edge of the circular panel as a river valley opens behind the figures.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064979/0000136204_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      1493,
+      1500
+    ],
+    "diameter": 0.717
+  },
+  {
+    "id": 1268,
+    "n": "709",
+    "ark": "cl010064980",
+    "inv": "RF 672",
+    "width": 0.425,
+    "height": 0.4,
+    "frame": [
+      0.555,
+      0.53
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "乔瓦尼·迪·保罗",
+        "Giovanni di Paolo"
+      ],
+      "1450–1475",
+      "瘟疫期间大格里高利在圣天使堡的行列",
+      "The Procession of Saint Gregory the Great at Castel Sant’Angelo during the Plague",
+      "行列从桥上走向城堡，队伍上方出现了天使。按照罗马的传说，格里高利看见天使将剑收回鞘中，预示瘟疫平息。",
+      "The procession crosses a bridge towards the fortress, an angel appearing above. According to Roman legend, Gregory saw the angel sheathe a sword, heralding the end of the plague.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064980/0001015057_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+    "pixels": [
+      1500,
+      1325
+    ]
+  },
+  {
+    "id": 1269,
+    "n": "709",
+    "ark": "cl010064997",
+    "inv": "RF 1968 10",
+    "width": 0.485,
+    "height": 0.345,
+    "frame": [
+      0.51,
+      0.37
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "锡耶纳的圭多",
+        "Guido da Siena"
+      ],
+      "1250–1275",
+      "献圣婴于圣殿",
+      "The Presentation in the Temple",
+      "玛利亚把婴儿递向西缅。两人俯身相对，袖口之间小小的身躯正好落在祭坛和柱顶华盖的中轴上。",
+      "Mary offers the infant to Simeon. As they lean towards one another, the tiny body between their sleeves falls on the axis of the altar and its canopy.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000064997/0001254255_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1500,
+      1074
+    ]
+  },
+  {
+    "id": 1270,
+    "n": "709",
+    "ark": "cl010065008",
+    "inv": "MI 489",
+    "width": 0.12,
+    "height": 0.167,
+    "frame": [
+      0.25,
+      0.297
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "卡洛·克里韦利",
+        "Carlo Crivelli"
+      ],
+      "1477",
+      "两位天使扶持墓中的基督",
+      "The Dead Christ Supported by Two Angels",
+      "两位小天使从两侧托住基督的双臂。苍白的身体、绷紧的手指与石棺边缘上的彩色石纹都被刻画得十分清晰。",
+      "Two small angels support Christ’s arms. The pale torso, taut fingers and veins of coloured stone along the tomb’s edge are picked out with equal precision.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065008/0000134190_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "pixels": [
+      1077,
+      1500
+    ]
+  },
+  {
+    "id": 1271,
+    "n": "709",
+    "ark": "cl010065043",
+    "inv": "RF 1996 4",
+    "width": 0.22,
+    "height": 0.41,
+    "frame": [
+      0.35,
+      0.54
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "马泰奥·乔万内蒂",
+        "Matteo Giovannetti"
+      ],
+      "1300–1400",
+      "报喜天使",
+      "The Angel of the Annunciation",
+      "天使屈膝面向右方，翅膀沿着斜边向上伸展。画板收窄的形状在天使与对面的玛利亚之间留出一道拱形空间。",
+      "The angel kneels facing right, wings rising along the sloping edge. The tapering panel leaves space for an arch between the angel and Mary on the opposite side.",
+      [
+        "金地画布，裱于木板",
+        "Gold ground on canvas mounted on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065043/0000684341_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      783,
+      1500
+    ]
+  },
+  {
+    "id": 1272,
+    "n": "709",
+    "ark": "cl010065044",
+    "inv": "RF 1996 3",
+    "width": 0.22,
+    "height": 0.41,
+    "frame": [
+      0.35,
+      0.54
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "马泰奥·乔万内蒂",
+        "Matteo Giovannetti"
+      ],
+      "1300–1400",
+      "领报的圣母",
+      "The Virgin of the Annunciation",
+      "身穿蓝袍的玛利亚转向左边传来消息的天使。她的身影紧贴斜边，和另一侧跪着的天使形成呼应。",
+      "Mary, dressed in blue, turns left towards the angel bringing the news. Her figure follows the diagonal edge, answering the kneeling angel opposite.",
+      [
+        "金地画布，裱于木板",
+        "Gold ground on canvas mounted on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065044/0000684340_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      758,
+      1500
+    ]
+  },
+  {
+    "id": 1273,
+    "n": "709",
+    "ark": "cl010065238",
+    "inv": "INV 670",
+    "width": 0.7,
+    "height": 0.315,
+    "frame": [
+      0.83,
+      0.445
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "卢卡·西尼奥雷利",
+        "Luca Signorelli"
+      ],
+      "1475–1500",
+      "施洗者圣约翰的诞生与命名",
+      "The Birth and Naming of Saint John the Baptist",
+      "两组人物在室内分头忙碌。按照《路加福音》的记述，失语的撒迦利亚在写字板上写下孩子的名字约翰，随即恢复了说话的能力。",
+      "Two groups are busy in the shadowed interior. In Luke’s Gospel, Zechariah, unable to speak, writes the name John on a tablet and immediately regains his voice.",
+      [
+        "木板画",
+        "Painting on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065238/0001015062_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+    "pixels": [
+      1500,
+      689
+    ]
+  },
+  {
+    "id": 1274,
+    "n": "709",
+    "ark": "cl010065249",
+    "inv": "RF 1981 55",
+    "width": 0.36,
+    "height": 0.58,
+    "frame": [
+      0.385,
+      0.595
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "拉斐尔",
+        "Raphael"
+      ],
+      "1500–1525",
+      "手持卷轴的天使",
+      "Angel Holding a Scroll",
+      "天使侧过脸，目光向下。弯曲的卷轴从画面下方穿过，浅色的纸面和深色的字迹在衣袍前格外醒目。",
+      "The angel turns slightly and looks down. A scroll curves across the lower edge, its pale surface and dark lettering standing out against the robe.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065249/0000168904_OG.JPG",
+    "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      936,
+      1500
+    ]
+  },
+  {
+    "id": 1275,
+    "n": "709",
+    "ark": "cl010065341",
+    "inv": "MI 486",
+    "width": 0.31,
+    "height": 0.71,
+    "frame": [
+      0.44,
+      0.84
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "科斯梅·图拉",
+        "Cosmè Tura"
+      ],
+      "1450–1475",
+      "阅读中的帕多瓦圣安东尼",
+      "Saint Anthony of Padua Reading",
+      "安东尼低头阅读手中摊开的书。他的身材修长，修士袍在腰带和膝部折成棱角分明的褶纹，脚下只留一小块地面。",
+      "Anthony bows over an open book. His habit breaks into sharp folds at the belt and knees, and only a narrow strip of ground supports his tall figure.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065341/0000900327_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      876,
+      1500
+    ]
+  },
+  {
+    "id": 1276,
+    "n": "709",
+    "ark": "cl010065355",
+    "inv": "RF 1956 11 A",
+    "width": 1.18,
+    "height": 2.07,
+    "frame": [
+      1.446,
+      2.336
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "萨塞塔",
+        "Sassetta"
+      ],
+      "1400–1425",
+      "六位天使环绕的圣母子",
+      "Virgin and Child Surrounded by Six Angels",
+      "深蓝的披风铺满了宝座前的台阶，六位天使在母子身旁层叠出现。1437年，圣塞波尔克罗的方济各会修士为教堂主祭坛委托创作了这组祭坛画。",
+      "A deep blue mantle spreads over the steps of the throne as six angels cluster around mother and child. Franciscan friars in Sansepolcro commissioned the altarpiece for their high altar in 1437.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065355/0000136421_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      899,
+      1500
+    ]
+  },
+  {
+    "id": 1277,
+    "n": "709",
+    "ark": "cl010065437",
+    "inv": "MI 539",
+    "width": 0.417,
+    "height": 0.645,
+    "frame": [
+      0.432,
+      0.67
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佚名",
+        "Anonymous"
+      ],
+      "1450–1500",
+      "圣母子与两位奏乐天使",
+      "The Virgin and Child with Two Musician Angels",
+      "两位天使在宝座旁奏乐。明暗相间的石拱和上方层层叠起的装饰让这幅小画有了殿堂般的纵深。",
+      "Two angels play music beside the throne. Alternating light and dark stones in the arch and tiers of ornament above give this small painting the depth of a great hall.",
+      [
+        "木板画",
+        "Painting on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065437/0000142022_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      961,
+      1500
+    ]
+  },
+  {
+    "id": 1278,
+    "n": "709",
+    "ark": "cl010065522",
+    "inv": "RF 975",
+    "width": 0.39,
+    "height": 0.95,
+    "frame": [
+      0.52,
+      1.08
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佚名",
+        "Anonymous"
+      ],
+      "1225–1250",
+      "阿西西的圣方济各",
+      "Saint Francis of Assisi",
+      "方济各身穿深色修士袍，赤脚站在金色背景前。腰间打结的绳索和朴素的衣着点明了他奉行的清贫生活。",
+      "Francis stands barefoot against gold in a dark habit. The knotted cord at his waist and plain clothing speak of his commitment to poverty.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065522/0000142020_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      622,
+      1500
+    ]
+  },
+  {
+    "id": 1279,
+    "n": "709",
+    "ark": "cl010065523",
+    "inv": "INV 20197",
+    "width": 0.73,
+    "height": 1.35,
+    "frame": [
+      0.996,
+      5.0
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "1333年画师",
+        "Master of 1333"
+      ],
+      "1333",
+      "耶稣受难与圣母加冕三联画",
+      "Triptych of the Crucifixion and Coronation of the Virgin",
+      "基督受难的场景占据中幅，圣母加冕位于上方的尖顶内。展开活动双翼，报喜天使和玛利亚便隔着中幅遥遥相对。",
+      "The Crucifixion fills the centre, with the Coronation of the Virgin in the gable. When the hinged wings open, the angel and Mary face each other across the central panel.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065523/0000900330_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      1413
+    ]
+  },
+  {
+    "id": 1280,
+    "n": "709",
+    "ark": "cl010065661",
+    "inv": "RF 1979 18",
+    "width": 0.2,
+    "height": 0.29,
+    "frame": [
+      0.33,
+      0.42
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "佚名",
+        "Anonymous"
+      ],
+      "1300–1350",
+      "多马的疑惑",
+      "The Incredulity of Saint Thomas",
+      "复活的基督向多马展示肋旁的伤口。使徒们排成一圈，视线和伸出的手都朝向多马求证的那一刻。",
+      "The risen Christ shows Thomas the wound in his side. The surrounding apostles direct their eyes and outstretched hands towards the moment Thomas seeks proof.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065661/0000136000_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      1073,
+      1500
+    ]
+  },
+  {
+    "id": 1281,
+    "n": "709",
+    "ark": "cl010065684",
+    "inv": "RF 1981 57",
+    "width": 0.44,
+    "height": 1.26,
+    "frame": [
+      0.706,
+      1.526
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "萨塞塔",
+        "Sassetta"
+      ],
+      "1425–1450",
+      "巴里的圣尼古拉",
+      "Saint Nicholas of Bari",
+      "圣尼古拉身着主教礼服，站在狭长的圆拱下。白色披带沿红色衣袍垂下，手中的牧杖标示出他的主教身份。",
+      "Nicholas stands beneath a narrow arch in episcopal vestments. A white band descends over his red robe, and the crozier identifies his office as bishop.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065684/0000898241_OG.JPG",
+    "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      535,
+      1500
+    ]
+  },
+  {
+    "id": 1282,
+    "n": "709",
+    "ark": "cl010065764",
+    "inv": "RF 2062",
+    "width": 0.49,
+    "height": 0.69,
+    "frame": [
+      0.73,
+      0.93
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为卢卡·西尼奥雷利",
+        "Attributed to Luca Signorelli"
+      ],
+      "1475–1500",
+      "入神的圣杰罗姆",
+      "Saint Jerome in Ecstasy",
+      "年老的杰罗姆仰头望向空中的天使，一只手按在胸前。画家把人物拉到近景，让仰起的脸和绷紧的颈部显得格外突出。",
+      "The aged Jerome looks up towards an angel, one hand pressed to his chest. The close viewpoint brings his upturned face and taut neck into sharp relief.",
+      [
+        "布面金地蛋彩",
+        "Tempera on gold ground on canvas"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065764/0000684338_OG.JPG",
+    "credit": "© 2017 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1066,
+      1500
+    ]
+  },
+  {
+    "id": 1283,
+    "n": "709",
+    "ark": "cl010066120",
+    "inv": "MI 456",
+    "width": 0.298,
+    "height": 0.593,
+    "frame": [
+      0.428,
+      0.723
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为里米尼的乔瓦尼·弗朗切斯科",
+        "Attributed to Giovanni Francesco da Rimini"
+      ],
+      "1425–1450",
+      "割礼",
+      "The Circumcision",
+      "人们在华盖下围住幼小的耶稣。由前景向内延伸的地砖和拱顶下的阴影，把这场仪式安置在圣殿深处。",
+      "The group gathers around the infant Jesus beneath a canopy. Receding tiles and the shadows beneath the vault place the ritual deep inside the temple.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066120/0000897990_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+    "pixels": [
+      755,
+      1500
+    ]
+  },
+  {
+    "id": 1284,
+    "n": "709",
+    "ark": "cl010066121",
+    "inv": "MI 394",
+    "width": 1.25,
+    "height": 1.9,
+    "frame": [
+      1.516,
+      2.166
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "巴尔托洛·迪·弗雷迪",
+        "Bartolo di Fredi"
+      ],
+      "1375–1400",
+      "献圣婴于圣殿",
+      "The Presentation in the Temple",
+      "三座拱门中，中央最高，玛利亚与西缅在拱下交接圣婴。这是1388年为圣吉米尼亚诺圣奥古斯丁教堂绘制的多联祭坛画中幅。",
+      "Mary and Simeon hold the infant beneath the tallest of three arches. This was the centre of a polyptych painted in 1388 for Sant’Agostino in San Gimignano.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066121/0001015055_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+    "pixels": [
+      1085,
+      1500
+    ]
+  },
+  {
+    "id": 1285,
+    "n": "709",
+    "ark": "cl010066148",
+    "inv": "RF 2470",
+    "width": 0.59,
+    "height": 0.73,
+    "frame": [
+      0.72,
+      0.86
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "严规派画师",
+        "Master of the Osservanza"
+      ],
+      "1425–1450",
+      "修院长圣安东尼",
+      "Saint Anthony Abbot",
+      "白须垂到摊开的书页上，老人用手指按住书中的一行。粗木杖与深色披风从两侧围住他专注的面庞。",
+      "A white beard falls towards the open book where the old man rests a finger on a line. A wooden staff and dark cloak frame his absorbed face.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066148/0001287817_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1178,
+      1500
+    ]
+  },
+  {
+    "id": 1286,
+    "n": "709",
+    "ark": "cl010066165",
+    "inv": "RF 196",
+    "width": 0.305,
+    "height": 0.195,
+    "frame": [
+      0.325,
+      0.22
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗拉·安杰利科",
+        "Fra Angelico"
+      ],
+      "1425–1450",
+      "施洗者圣约翰被斩首与希律的宴席",
+      "The Beheading of Saint John the Baptist and the Feast of Herod",
+      "墙壁把左侧的行刑场与右侧灯火明亮的宴席隔开。长桌旁宾客依然端坐，两个相邻的空间讲述了故事中先后发生的事件。",
+      "A wall separates the execution at left from Herod’s bright banqueting room. Guests remain seated at the long table as adjoining spaces unfold successive moments of the story.",
+      [
+        "木板画",
+        "Painting on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066165/0000142023_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1500,
+      973
+    ]
+  },
+  {
+    "id": 1287,
+    "n": "709",
+    "ark": "cl010066261",
+    "inv": "INV 872",
+    "width": 0.36,
+    "height": 0.46,
+    "frame": [
+      0.49,
+      0.59
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安东尼奥·维瓦里尼",
+        "Antonio Vivarini"
+      ],
+      "1440–1460",
+      "图卢兹的圣路易",
+      "Saint Louis of Toulouse",
+      "年轻的主教戴着饰有珠宝的礼冠，华贵的披风上缀满百合花。百合花让人想起他出身的安茹王室。",
+      "The young bishop wears a jewelled mitre and a sumptuous cope strewn with fleurs-de-lis. The lilies recall his descent from the royal house of Anjou.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066261/0000909380_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1172,
+      1500
+    ]
+  },
+  {
+    "id": 1288,
+    "n": "709",
+    "ark": "cl010066517",
+    "inv": "INV 312",
+    "width": 0.77,
+    "height": 0.436,
+    "frame": [
+      0.924,
+      0.61
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "巴尔托洛梅奥·布尔加里尼",
+        "Bartolomeo Bulgarini"
+      ],
+      "1325–1350",
+      "耶稣受难",
+      "The Crucifixion",
+      "十字架将横长的画面分为两组。左边的人们扶住悲伤的圣母，另一边聚集着士兵，鲜明的蓝色与红色在金地上交替出现。",
+      "The cross divides the long panel into two groups. At left the mourning Virgin is supported by companions, while soldiers gather opposite. Blues and reds alternate against gold.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066517/0000134328_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "pixels": [
+      1500,
+      853
+    ]
+  },
+  {
+    "id": 1289,
+    "n": "709",
+    "ark": "cl010066518",
+    "inv": "RF 1968 4",
+    "width": 0.72,
+    "height": 1.09,
+    "frame": [
+      0.986,
+      1.356
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "摩德纳的巴尔纳巴",
+        "Barnaba da Modena"
+      ],
+      [
+        "约 1350–1400",
+        "c. 1350–1400"
+      ],
+      "圣母子",
+      "The Virgin and Child",
+      "孩子斜倚在母亲臂弯里，抬起头看她。玛利亚微微偏头，弧形的衣缘从肩头绕到孩子身下，把两个身影连在一起。",
+      "The child reclines in his mother’s arms and looks up at her. As Mary tilts her head, the curved border of her mantle runs from her shoulder under his body.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066518/0000375479_OG.JPG",
+    "credit": "© 1997 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      1003,
+      1500
+    ]
+  },
+  {
+    "id": 1290,
+    "n": "709",
+    "ark": "cl010066523",
+    "inv": "MI 541",
+    "width": 0.73,
+    "height": 1.09,
+    "frame": [
+      1.035,
+      1.37
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "卢卡·西尼奥雷利",
+        "Luca Signorelli"
+      ],
+      "1475–1500",
+      "十五人立像群",
+      "Group of Fifteen Standing Figures",
+      "人物肩挨着肩，前排扭转的身体挡住后排，只露出一层层面孔。侧脸、正脸和低垂的目光让人群显出不同的反应。",
+      "Shoulder to shoulder, the twisting figures in front conceal all but the faces of those behind. Profiles, frontal faces and lowered eyes give the crowd a range of reactions.",
+      [
+        "木板画",
+        "Painting on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066523/0001015063_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Benoît Touchard",
+    "pixels": [
+      1007,
+      1500
+    ]
+  },
+  {
+    "id": 1291,
+    "n": "709",
+    "ark": "cl010066541",
+    "inv": "RF 1996 19",
+    "width": 0.57,
+    "height": 0.52,
+    "frame": [
+      0.7,
+      0.65
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "博洛尼亚的维塔莱",
+        "Vitale da Bologna"
+      ],
+      "1300–1400",
+      "圣母加冕",
+      "The Coronation of the Virgin",
+      "玛利亚俯首接受基督的冠冕，天使从四周向内聚拢。两人的手臂在金地前连成一道弧线，围住画面中央的王冠。",
+      "Mary bows to receive the crown from Christ as angels gather around them. Against the gold ground their arms form an arc around the crown.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066541/0000142983_OG.JPG",
+    "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      1500,
+      1315
+    ]
+  },
+  {
+    "id": 1292,
+    "n": "709",
+    "ark": "cl010066985",
+    "inv": "RF 1998 29",
+    "width": 0.47,
+    "height": 1.145,
+    "frame": [
+      0.47,
+      1.16
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "安布罗焦·洛伦泽蒂",
+        "Ambrogio Lorenzetti"
+      ],
+      "1300–1350",
+      "圣母子与髑髅地",
+      "The Virgin and Child with Calvary",
+      "圣婴紧贴母亲的面颊。在母子上方，尖顶内的三叶形小画描绘了基督受难，让童年与生命终点在同一块画板上相遇。",
+      "The child nestles against his mother’s cheek. Above them, a trefoil in the gable shows the Crucifixion, bringing infancy and the end of Christ’s life together on one panel.",
+      [
+        "金地绘画",
+        "Gold ground"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000066985/0000367239_OG.JPG",
+    "credit": "© 2002 GrandPalaisRmn (musée du Louvre) / René-Gabriel Ojéda",
+    "pixels": [
+      623,
+      1500
+    ]
+  },
+  {
+    "id": 1293,
+    "n": "709",
+    "ark": "cl010067020",
+    "inv": "RF 2006 2",
+    "width": 0.208,
+    "height": 0.535,
+    "frame": [
+      0.338,
+      0.665
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗朗切斯科·迪·万努乔",
+        "Francesco di Vannuccio"
+      ],
+      "1300–1400",
+      "髑髅地的圣方济各与另一位圣徒",
+      "Calvary with Saint Francis and a Second Saint",
+      "圣母和约翰守在十字架旁，两位圣徒一同见证受难。其中一位是阿西西的方济各，另一位可能是圣维特。",
+      "Mary and John stand at the foot of the cross, joined by two saints. One is Francis of Assisi. The other may be Saint Vitus.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067020/0000989561_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Gérard Blot",
+    "pixels": [
+      593,
+      1500
+    ]
+  },
+  {
+    "id": 1294,
+    "n": "709",
+    "ark": "cl010067054",
+    "inv": "RF 1956 11 B",
+    "width": 0.57,
+    "height": 1.95,
+    "frame": [
+      0.836,
+      2.216
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "萨塞塔",
+        "Sassetta"
+      ],
+      "1437–1444",
+      "帕多瓦的圣安东尼",
+      "Saint Anthony of Padua",
+      "安东尼身穿修士袍，双手捧着红色书本。这块高而窄的画板属于圣塞波尔克罗方济各会教堂主祭坛画的正面主层。",
+      "Anthony wears a friar’s habit and holds a red book in both hands. This tall, narrow panel belonged to the main tier on the front of the Franciscan high altarpiece at Sansepolcro.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067054/0000203542_OG.JPG",
+    "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      491,
+      1500
+    ]
+  },
+  {
+    "id": 1295,
+    "n": "709",
+    "ark": "cl010067055",
+    "inv": "RF 1956 11 C",
+    "width": 0.57,
+    "height": 1.95,
+    "frame": [
+      0.836,
+      2.216
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "萨塞塔",
+        "Sassetta"
+      ],
+      "1400–1425",
+      "福音书作者圣约翰",
+      "Saint John the Evangelist",
+      "约翰用一只手托住合起的书，粉红披风从肩头一直垂到脚边。他是圣塞波尔克罗祭坛画正面主层的圣徒之一。",
+      "John holds a closed book in one hand, a pink mantle falling from shoulder to feet. He was among the saints on the principal tier of the Sansepolcro altarpiece.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067055/0000144095_OG.JPG",
+    "credit": "© 2013 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      486,
+      1500
+    ]
+  },
+  {
+    "id": 1296,
+    "n": "709",
+    "ark": "cl010067056",
+    "inv": "RF 1271 A",
+    "width": 0.11,
+    "height": 0.265,
+    "frame": [
+      0.13,
+      0.28
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "埃尔科莱·德·罗贝尔蒂",
+        "Ercole de’ Roberti"
+      ],
+      "1450–1475",
+      "圣阿波罗尼娅",
+      "Saint Apollonia",
+      "圣女一身红衣，深色披风在身前交叠。人物几乎填满整块窄板，稍稍转过的头与斜向下垂的衣褶形成呼应。",
+      "The saint wears red beneath a dark mantle drawn across her body. She fills the slender panel, the turn of her head echoed by the oblique folds below.",
+      [
+        "木板油画",
+        "Oil on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067056/0001254256_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      647,
+      1500
+    ]
+  },
+  {
+    "id": 1297,
+    "n": "709",
+    "ark": "cl010067323",
+    "inv": "RF 2002 3",
+    "width": 0.203,
+    "height": 0.387,
+    "frame": [
+      0.333,
+      0.517
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "弗拉·安杰利科",
+        "Fra Angelico"
+      ],
+      "1400–1450",
+      "敬拜的天使",
+      "Angel in Adoration",
+      "天使合掌低头，羽翼从淡紫色衣袍后伸出。这块残片可能位于圣体柜右侧，天使原本朝向祭坛中央。",
+      "The angel bows with hands joined, wings rising behind a pale violet robe. The fragment may have stood to the right of a tabernacle, facing the centre of the altar.",
+      [
+        "木板金地蛋彩",
+        "Tempera on gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067323/0001254257_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      843,
+      1500
+    ]
+  },
+  {
+    "id": 1298,
+    "n": "709",
+    "ark": "cl010067571",
+    "inv": "DL 1973 24",
+    "width": 0.29,
+    "height": 0.22,
+    "frame": [
+      0.42,
+      0.35
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "传为福利尼奥的巴尔托洛梅奥·迪·托马索",
+        "Attributed to Bartolomeo di Tommaso da Foligno"
+      ],
+      "1400–1500",
+      "基督复活",
+      "The Resurrection of Christ",
+      "基督手持带十字纹的旗帜，从敞开的石棺中起身。沉睡的守卫横卧在棺旁，衬出他向上升起的姿态。",
+      "Christ rises from the open tomb bearing a banner marked with a cross. The sleeping guards lie sprawled at its base, accentuating his upward movement.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067571/0001254271_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1500,
+      1091
+    ]
+  },
+  {
+    "id": 1299,
+    "n": "709",
+    "ark": "cl010067625",
+    "inv": "RF 1976 7",
+    "width": 0.3,
+    "height": 0.54,
+    "frame": [
+      0.307,
+      0.54
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "尼科洛·迪·博纳科尔索",
+        "Niccolò di Buonaccorso"
+      ],
+      "1355–1388",
+      "谦卑圣母",
+      "Madonna of Humility",
+      "玛利亚席地而坐，宽大的深色披风在地面铺成弧形。这样的圣母形象以贴近大地的坐姿表现谦卑。",
+      "Mary sits on the ground, her dark mantle spreading in a broad curve. In this type of Madonna the low seat close to the earth expresses humility.",
+      [
+        "木板蛋彩",
+        "Tempera on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067625/0000136285_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "pixels": [
+      839,
+      1500
+    ]
+  },
+  {
+    "id": 1300,
+    "n": "709",
+    "ark": "cl010075451",
+    "inv": "INV 290 B",
+    "width": 0.677,
+    "height": 0.338,
+    "frame": [
+      0.807,
+      0.46
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "洛伦佐·莫纳科",
+        "Lorenzo Monaco"
+      ],
+      "1375–1425",
+      "耶稣受难",
+      "The Crucifixion",
+      "十字架高出密集的人群，马背上的骑手与地上的哀悼者交错排列。披风的红色沿着横长的画面把几个群组串联起来。",
+      "The cross rises over a crowd of riders and mourners on foot. Passages of red drapery link one group to the next along the horizontal panel.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000075451/0001287818_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      771
+    ]
+  },
+  {
+    "id": 1301,
+    "n": "709",
+    "ark": "cl010075452",
+    "inv": "INV 290 C",
+    "width": 0.677,
+    "height": 0.338,
+    "frame": [
+      0.807,
+      0.46
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "洛伦佐·莫纳科",
+        "Lorenzo Monaco"
+      ],
+      "1375–1425",
+      "大雅各与赫尔摩根尼相遇及大雅各殉道",
+      "Saint James the Greater Meets Hermogenes and Suffers Martyrdom",
+      "一块长板并列了雅各生平的两段故事。左侧的会面以手势展开，右侧跪下的圣徒把叙事引向殉道的结局。",
+      "Two episodes from the life of James share one long panel. Gestures animate the encounter at left, while the kneeling saint at right brings the narrative to his martyrdom.",
+      [
+        "木板金地绘画",
+        "Gold ground on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000075452/0001287819_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      784
+    ]
+  },
+  {
+    "id": 1302,
+    "n": "709",
+    "ark": "cl010245239",
+    "inv": "RFML.PE.2021.40.1",
+    "width": 0.19,
+    "height": 0.64,
+    "frame": [
+      0.32,
+      0.77
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "马泰奥·乔万内蒂",
+        "Matteo Giovannetti"
+      ],
+      [
+        "约 1345",
+        "c. 1345"
+      ],
+      "亚历山大的圣凯瑟琳",
+      "Saint Catherine of Alexandria",
+      "凯瑟琳头戴王冠，红色长袍从肩头垂落。她略微侧身，衣褶和手臂的斜线使狭窄的画面产生动感。",
+      "Catherine wears a crown and a long red robe falling from her shoulders. Her slight turn and the diagonals of sleeve and folds animate the narrow panel.",
+      [
+        "绘画",
+        "Painting"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000245239/0001254258_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      472,
+      1500
+    ]
+  },
+  {
+    "id": 1303,
+    "n": "709",
+    "ark": "cl010245241",
+    "inv": "RFML.PE.2021.40.2",
+    "width": 0.2,
+    "height": 0.65,
+    "frame": [
+      0.33,
+      0.78
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "马泰奥·乔万内蒂",
+        "Matteo Giovannetti"
+      ],
+      [
+        "约 1345",
+        "c. 1345"
+      ],
+      "修院长圣安东尼",
+      "Saint Anthony Abbot",
+      "圣安东尼拄着长杖，灰白的头发和胡须衬在黑色斗篷前。脚边的小猪是辨认这位隐修圣人的标志之一。",
+      "Anthony leans on a long staff, his grey hair and beard set against a black cloak. The little pig at his feet is one of the hermit saint’s attributes.",
+      [
+        "绘画",
+        "Painting"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000245241/0001254259_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      472,
+      1500
+    ]
+  },
+  {
+    "id": 1304,
+    "n": "709",
+    "ark": "cl010443783",
+    "inv": "RFML.PE.2019.9.1",
+    "width": 0.415,
+    "height": 0.45,
+    "frame": [
+      0.545,
+      0.58
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "多梅尼科·基兰达约",
+        "Domenico Ghirlandaio"
+      ],
+      [
+        "约 1490",
+        "c. 1490"
+      ],
+      "基督向圣母显现",
+      "Christ Appearing to the Virgin",
+      "复活的基督手持旗帜出现在高处，玛利亚跪在下方仰望。两人伸出的手臂隔着一小片金色空间彼此呼应。",
+      "The risen Christ appears above with a banner as the kneeling Virgin looks up. Their reaching arms answer each other across a small expanse of gold.",
+      [
+        "金地绘画",
+        "Gold ground"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000443783/0000916373_OG.JPG",
+    "credit": "© 2019 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1422,
+      1500
+    ]
+  },
+  {
+    "id": 1305,
+    "n": "709",
+    "ark": "cl010492024",
+    "inv": "RFML.PE.2021.32.1",
+    "width": 0.502,
+    "height": 1.0170000000000001,
+    "frame": [
+      0.768,
+      1.283
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "锡耶纳的尼科拉·迪·乌利塞",
+        "Nicola di Ulisse da Siena"
+      ],
+      [
+        "约 1450",
+        "c. 1450"
+      ],
+      "耶稣受难",
+      "The Crucifixion",
+      "十字架下的人物分立两侧，一人跪在正中。画家借助画板上方的拱形，把视线从脚边的哀悼者引向高处的基督。",
+      "Figures stand to either side of the cross, with one mourner kneeling in the centre. The arch carries the eye from the mourners below towards Christ above.",
+      [
+        "木板画",
+        "Painting on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000492024/0001117615_OG.JPG",
+    "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      793,
+      1500
+    ]
+  },
+  {
+    "id": 1306,
+    "n": "709",
+    "ark": "cl010492025",
+    "inv": "RFML.PE.2021.39.1",
+    "width": 0.127,
+    "height": 0.163,
+    "frame": [
+      0.257,
+      0.293
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "严规派画师",
+        "Master of the Osservanza"
+      ],
+      [
+        "约 1430–1440",
+        "c. 1430–1440"
+      ],
+      "圣约瑟之梦",
+      "The Dream of Saint Joseph",
+      "约瑟坐在屋檐下沉睡，天使从斜上方飞来。低垂的头与天使伸出的手之间留着一段空隙，让梦中传来的消息显得格外轻柔。",
+      "Joseph sleeps seated under a roof as an angel flies down. The space between the bowed head and the outstretched hand lends a hush to the message in the dream.",
+      [
+        "木板画",
+        "Painting on panel"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000492025/0001254260_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1195,
+      1500
+    ]
+  },
+  {
+    "id": 1307,
+    "n": "709",
+    "ark": "cl010497186",
+    "inv": "RFML.PE.2022.20.1",
+    "width": 0.334,
+    "height": 0.164,
+    "frame": [
+      0.464,
+      0.294
+    ],
+    "lic": "Musée du Louvre",
+    "facts": [
+      [
+        "洛伦佐·迪·克雷迪",
+        "Lorenzo di Credi"
+      ],
+      [
+        "约 1475–1486",
+        "c. 1475–1486"
+      ],
+      "施洗者圣约翰走向旷野",
+      "Saint John the Baptist Setting Out for the Wilderness",
+      "年轻的约翰拄杖前行，回身望向身后。前景的树木与远处的城镇之间展开一条小路，这块横幅原属于祭坛画的底座画。",
+      "The young John looks back as he sets out with his staff. A path opens between foreground trees and a distant town. The panel formed part of an altarpiece predella.",
+      [
+        "绘画",
+        "Painting"
+      ]
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000497186/0001202910_OG.JPG",
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      1500,
+      730
+    ]
+  }
+]

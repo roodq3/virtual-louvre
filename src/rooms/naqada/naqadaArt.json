@@ -1,0 +1,510 @@
+[
+  {
+    "id": 2672,
+    "n": "633",
+    "ark": "cl010007467",
+    "inv": "E 11517",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3600–3200 年",
+      "3600–3200 BCE"
+    ],
+    "medium": [
+      "燧石、河马牙",
+      "Flint and hippopotamus ivory"
+    ],
+    "title": [
+      "杰贝勒·阿拉克刀",
+      "Gebel el-Arak knife"
+    ],
+    "description": [
+      "刀刃由燧石制成，河马牙刀柄上密布浮雕。一面描绘冲突与舟船，另一面刻着一名留须男子站在两头直立的狮子之间。",
+      "A flint blade meets a handle of hippopotamus ivory carved on both faces. One side shows fighting and boats. On the other a bearded man stands between two rearing lions."
+    ],
+    "pixels": [
+      831,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007467/0000058659_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 25.5,
+        "width": 4.5
+      }
+    ],
+    "width": 0.045,
+    "height": 0.255
+  },
+  {
+    "id": 2673,
+    "n": "633",
+    "ark": "cl010007343",
+    "inv": "E 11052",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3200–3100 年",
+      "3200–3100 BCE"
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "title": [
+      "四犬调色板",
+      "Four Canids Palette"
+    ],
+    "description": [
+      "四只犬沿调色板边缘排列，围住中央的动物浮雕和圆形凹槽。翻到另一面，可以看到两只长颈鹿分立在棕榈树两旁。",
+      "Four canids line the edges around a relief of animals and a circular recess. On the other face two giraffes stand on opposite sides of a palm tree."
+    ],
+    "pixels": [
+      977,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007343/0000058656_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 32.0,
+        "width": 17.7,
+        "thickness": 1.8
+      }
+    ],
+    "width": 0.177,
+    "height": 0.32,
+    "thickness": 0.018000000000000002
+  },
+  {
+    "id": 2674,
+    "n": "633",
+    "ark": "cl010006825",
+    "inv": "E 11255",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3200–3100 年",
+      "3200–3100 BCE"
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "title": [
+      "公牛调色板",
+      "Bull Palette"
+    ],
+    "description": [
+      "公牛低着头踏倒一名男子。浮雕里还有伸出手臂的旗标，共同牵住一根绳索。杂砂岩板上残存的画面将力量化为可以看见的动作。",
+      "A bull lowers its head and tramples a fallen man. Elsewhere, arms extend from standards to grasp a single rope. These gestures convey power on the surviving fragment."
+    ],
+    "pixels": [
+      1487,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006825/0000064411_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "measuredCm": [
+      {
+        "height": 26.5,
+        "width": 14.5
+      }
+    ],
+    "width": 0.145,
+    "height": 0.265
+  },
+  {
+    "id": 2675,
+    "n": "633",
+    "ark": "cl010007344",
+    "inv": "E 11254",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3200–3100 年",
+      "3200–3100 BCE"
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "title": [
+      "狩猎调色板残片",
+      "Hunters Palette fragment"
+    ],
+    "description": [
+      "这块横长的残片保留着一列猎人。有人握弓，有人持矛，腰后的兽尾与手中的武器都刻在细密的浅浮雕里。",
+      "A line of hunters survives on this broad fragment. Bows, spears and animal tails hanging from the hunters’ belts are picked out in low relief."
+    ],
+    "pixels": [
+      1500,
+      838
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007344/0000058658_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 14.6,
+        "width": 40.5
+      }
+    ],
+    "width": 0.405,
+    "height": 0.146
+  },
+  {
+    "id": 2676,
+    "n": "633",
+    "ark": "cl010034535",
+    "inv": "E 32283",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3600–3200 年",
+      "3600–3200 BCE"
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "title": [
+      "宽身鱼形调色板",
+      "Deep-bodied fish palette"
+    ],
+    "description": [
+      "这块调色板长二十三点五厘米。鱼身宽而扁，尾鳍开出一道明显的缺口，杂砂岩边缘经过细致打磨。",
+      "At 23.5 centimetres long, the palette has a broad, flat body. A distinct notch divides the tail, and the edges of the greywacke have been carefully smoothed."
+    ],
+    "pixels": [
+      1500,
+      977
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000034535/0000060966_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "length": 23.5,
+        "width": 16.3,
+        "thickness": 0.9
+      }
+    ],
+    "width": 0.235,
+    "height": 0.163,
+    "thickness": 0.009000000000000001,
+    "length": 0.235
+  },
+  {
+    "id": 2677,
+    "n": "633",
+    "ark": "cl010034329",
+    "inv": "E 24731",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3600–3200 年",
+      "3600–3200 BCE"
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "title": [
+      "宽尾鱼形调色板",
+      "Broad-tailed fish palette"
+    ],
+    "description": [
+      "短而宽的尾鳍从圆润的鱼身上伸出。背缘和头部的小孔落在石板最薄的轮廓附近，中央则留有平整的磨面。",
+      "A short, broad tail projects from the rounded body. Small holes lie near the back and head, leaving the centre clear for grinding pigments."
+    ],
+    "pixels": [
+      1500,
+      977
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000034329/0000060963_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 11.2,
+        "length": 17.4,
+        "thickness": 1.1
+      }
+    ],
+    "width": 0.174,
+    "height": 0.11199999999999999,
+    "thickness": 0.011000000000000001,
+    "length": 0.174
+  },
+  {
+    "id": 2678,
+    "n": "633",
+    "ark": "cl010035029",
+    "inv": "E 24724",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3600–3200 年",
+      "3600–3200 BCE"
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "title": [
+      "小尾鱼形调色板",
+      "Fish palette with a small tail"
+    ],
+    "description": [
+      "背部的小孔位于调色板上缘附近。扁圆的鱼身在尾端骤然变窄，接上一片轮廓圆钝的小尾鳍。",
+      "A small hole pierces the upper edge. The oval body narrows abruptly towards the rounded tail fin."
+    ],
+    "pixels": [
+      1500,
+      1125
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000035029/0000331360_OG.JPG",
+    "credit": "© 2014 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "measuredCm": [
+      {
+        "height": 8.8,
+        "length": 16.2,
+        "thickness": 0.7
+      }
+    ],
+    "width": 0.162,
+    "height": 0.08800000000000001,
+    "thickness": 0.006999999999999999,
+    "length": 0.162
+  },
+  {
+    "id": 2679,
+    "n": "633",
+    "ark": "cl010035032",
+    "inv": "E 24729",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3600–3200 年",
+      "3600–3200 BCE"
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "title": [
+      "鸟首椭圆调色板",
+      "Oval palette with bird heads"
+    ],
+    "description": [
+      "石板主体近于椭圆形，边缘向外延伸成鸟首。中央宽阔平滑的区域可以用来研磨颜料。",
+      "An almost oval grinding surface extends into bird heads along the edge. The wide, smooth centre of the palette provided space to prepare pigments."
+    ],
+    "pixels": [
+      1500,
+      1153
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000035032/0000058653_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 16.4,
+        "width": 17.7
+      }
+    ],
+    "width": 0.177,
+    "height": 0.16399999999999998
+  },
+  {
+    "id": 2680,
+    "n": "633",
+    "ark": "cl010035030",
+    "inv": "E 24727",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3600–3200 年",
+      "3600–3200 BCE"
+    ],
+    "medium": [
+      "杂砂岩、镶嵌",
+      "Greywacke with inlay"
+    ],
+    "title": [
+      "人首调色板",
+      "Palette with a human head"
+    ],
+    "description": [
+      "石板边缘的一枚人首两旁，伸出可能代表鸟头的突起。匠人以镶嵌手法表现眼睛，板身还钻有两个孔。",
+      "Projections that may depict birds flank a human head along the edge. The eyes were inlaid, and two holes pierce the stone."
+    ],
+    "pixels": [
+      1500,
+      1072
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000035030/0000058572_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 9.75,
+        "length": 12.0
+      }
+    ],
+    "width": 0.12,
+    "height": 0.0975,
+    "length": 0.12
+  },
+  {
+    "id": 2681,
+    "n": "633",
+    "ark": "cl010373744",
+    "inv": "90000838",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3600–3200 年",
+      "3600–3200 BCE"
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "title": [
+      "鸭形调色板",
+      "Duck-shaped palette"
+    ],
+    "description": [
+      "鸭颈向上弯曲，喙朝下垂，翅膀的羽毛以细线刻出。脚下的短横线为整只鸟的轮廓添了一道平稳的底边。",
+      "A curved neck ends in a downward-pointing bill. Fine incisions mark the wing feathers, while a short horizontal line beneath the feet gives the duck a level base."
+    ],
+    "pixels": [
+      1500,
+      977
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000373744/0001271983_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 8.3,
+        "length": 14.0,
+        "thickness": 0.8
+      }
+    ],
+    "width": 0.14,
+    "height": 0.083,
+    "thickness": 0.008,
+    "length": 0.14
+  },
+  {
+    "id": 2682,
+    "n": "633",
+    "ark": "cl010034782",
+    "inv": "E 27457",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3800–3600 年",
+      "3800–3600 BCE"
+    ],
+    "medium": [
+      "河马牙、镶嵌",
+      "Hippopotamus ivory with inlay"
+    ],
+    "title": [
+      "河马牙雕男子立像",
+      "Standing man in hippo ivory"
+    ],
+    "description": [
+      "留须男子的身形十分修长，双臂贴近身体。小像现高二十四厘米，前臂和双腿末端有残缺。",
+      "The bearded man has a long slender body with his arms held close to his sides. The surviving figure stands 24 centimetres tall, with losses to the forearms and lower legs."
+    ],
+    "pixels": [
+      976,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000034782/0000073512_OG.JPG",
+    "credit": "© 1997 Musée du Louvre, Dist. GrandPalaisRmn / Christian Larrieu",
+    "measuredCm": [
+      {
+        "height": 24.0,
+        "width": 4.3
+      }
+    ],
+    "width": 0.043,
+    "height": 0.24
+  },
+  {
+    "id": 2683,
+    "n": "633",
+    "ark": "cl010034330",
+    "inv": "E 24732",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及，涅伽达文化",
+      "Ancient Egypt, Naqada culture"
+    ],
+    "date": [
+      "公元前 3600–3200 年",
+      "3600–3200 BCE"
+    ],
+    "medium": [
+      "彩绘陶",
+      "Painted terracotta"
+    ],
+    "title": [
+      "三层锯齿纹陶瓶",
+      "Vessel with three bands of triangles"
+    ],
+    "description": [
+      "三道深色锯齿带围绕罐腹，上下叠置。画者利用浅色陶面作为间隔，深浅三角形在相接处交替出现。",
+      "Three superimposed bands of dark triangles encircle the vessel. Unpainted clay creates a second pattern of pale triangles between the painted rows."
+    ],
+    "pixels": [
+      1018,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000034330/0000058716_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 29.3,
+        "diameter": 18.1
+      }
+    ],
+    "width": 0.18100000000000002,
+    "height": 0.293,
+    "diameter": 0.18100000000000002
+  }
+]

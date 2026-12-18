@@ -1,0 +1,384 @@
+[
+  {
+    "id": 2636,
+    "n": "630",
+    "ark": "cl010113594",
+    "inv": "OA 5234",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "乔治·雅各布",
+      "Georges Jacob"
+    ],
+    "date": [
+      "约 1781 年",
+      "c. 1781"
+    ],
+    "medium": [
+      "贴金木雕、蓝纹大理石",
+      "Giltwood and blue turquin marble"
+    ],
+    "title": [
+      "贴金木雕大理石台桌",
+      "Giltwood table with a marble top"
+    ],
+    "description": [
+      "冷灰蓝色的蓝纹大理石压在金色木雕上。桌腿上端的孩童仿佛在用肩膀顶起台面，细长的支腿在下方由横撑相连。",
+      "Cool blue turquin marble caps the carved giltwood frame. Children seem to brace the top on their shoulders, and stretchers link the slender legs near the floor."
+    ],
+    "pixels": [
+      1500,
+      1125
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113594/0000248337_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "measuredCm": [
+      {
+        "height": 86.6,
+        "width": 140.0,
+        "depth": 62.7
+      }
+    ],
+    "height": 0.866,
+    "width": 1.4,
+    "depth": 0.627
+  },
+  {
+    "id": 2637,
+    "n": "630",
+    "ark": "cl010113470",
+    "inv": "OA 7955",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "罗贝尔·罗班",
+      "Robert Robin"
+    ],
+    "date": [
+      "1780 年",
+      "1780"
+    ],
+    "medium": [
+      "大理石、鎏金铜",
+      "Marble and gilt bronze"
+    ],
+    "title": [
+      "有翼斯芬克斯座钟",
+      "Clock with winged sphinxes"
+    ],
+    "description": [
+      "一对白色大理石斯芬克斯伏在蓝灰色石座上，双翼向上托起圆形表盘。细窄的鎏金铜边将白色盘面与两侧的雕像隔开。",
+      "Two sphinxes in white marble recline on a blue-grey base, their wings rising to cradle the dial. A slender gilt-bronze rim separates the circular face from the figures."
+    ],
+    "pixels": [
+      1500,
+      1125
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113470/0000248457_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "measuredCm": [
+      {
+        "height": 31.0,
+        "width": 43.0,
+        "depth": 11.0
+      }
+    ],
+    "height": 0.31,
+    "width": 0.43,
+    "depth": 0.11
+  },
+  {
+    "id": 2638,
+    "n": "630",
+    "ark": "cl010098569",
+    "inv": "OA 5162",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "让-亨利·里泽内",
+      "Jean-Henri Riesener"
+    ],
+    "date": [
+      "约 1780–1785 年",
+      "c. 1780–1785"
+    ],
+    "medium": [
+      "镶嵌木、鎏金铜",
+      "Marquetry and gilt bronze"
+    ],
+    "title": [
+      "菱格镶嵌写字桌",
+      "Writing table with diamond marquetry"
+    ],
+    "description": [
+      "桌面上，紫心木、黄檀和染色木片拼成菱形方格，边缘围着镂空铜栏。两侧各有带拉环的抽屉，桌下还藏着一块铺天鹅绒的拉板。",
+      "Purpleheart, tulipwood and stained veneers form a diamond pattern inside a pierced gallery. Ring pulls open the side drawers, and a velvet-covered slide extends the writing surface."
+    ],
+    "pixels": [
+      1500,
+      1186
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000098569/0000241463_OG.JPG",
+    "credit": "© 2007 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "measuredCm": [
+      {
+        "height": 74.5,
+        "width": 84.0,
+        "depth": 49.0
+      }
+    ],
+    "height": 0.745,
+    "width": 0.84,
+    "depth": 0.49
+  },
+  {
+    "id": 2639,
+    "n": "630",
+    "ark": "cl010101226",
+    "inv": "OA 11309",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "佚名",
+      "Unknown artist"
+    ],
+    "date": [
+      "约 1775 年",
+      "c. 1775"
+    ],
+    "medium": [
+      "白色大理石、鎏金铜",
+      "White marble and gilt bronze"
+    ],
+    "title": [
+      "孩童取暖浮雕壁炉",
+      "Chimneypiece with children warming themselves"
+    ],
+    "description": [
+      "白色大理石横梁中央，孩子们围着火堆取暖，暗示着冬季。鎏金铜饰从两边伸展开来，交织的带纹中嵌着一朵朵圆花。",
+      "Children warm themselves around a fire in the relief at the centre of the white marble lintel. This image of winter is framed by gilt-bronze bands interlaced around rosettes."
+    ],
+    "pixels": [
+      1000,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000101226/0001113479_OG.JPG",
+    "credit": "© 2019 Musée du Louvre, Dist. GrandPalaisRmn / Eric Sander",
+    "measuredCm": [
+      {
+        "height": 104.1,
+        "width": 140.0,
+        "depth": 37.0
+      }
+    ],
+    "height": 1.041,
+    "width": 1.4,
+    "depth": 0.37
+  },
+  {
+    "id": 2640,
+    "n": "630",
+    "ark": "cl010101264",
+    "inv": "OA 6620",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "皮埃尔-菲利普·托米尔",
+      "Pierre-Philippe Thomire"
+    ],
+    "date": [
+      "约 1785 年",
+      "c. 1785"
+    ],
+    "medium": [
+      "斑岩、鎏金铜、大理石",
+      "Porphyry, gilt bronze and marble"
+    ],
+    "title": [
+      "吹笛女像盖瓶",
+      "Covered vase with flute players"
+    ],
+    "description": [
+      "深红色斑岩上分布着细小的浅色斑点。两位鎏金铜吹笛女子沿瓶肩向外弯出，身体的曲线恰好构成了两侧的把手。",
+      "Pale flecks break up the deep red of the porphyry. Two gilt-bronze flute players curve out from the shoulders of the covered vase to form its handles."
+    ],
+    "pixels": [
+      1126,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000101264/0000245901_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Martine Beck-Coppola",
+    "measuredCm": [
+      {
+        "height": 53.0,
+        "width": 19.0,
+        "depth": 14.0
+      }
+    ],
+    "height": 0.53,
+    "width": 0.19,
+    "depth": 0.14
+  },
+  {
+    "id": 2641,
+    "n": "630",
+    "ark": "cl010115591",
+    "inv": "OA 10219",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "路易·德拉努瓦、约瑟夫-尼古拉·吉夏尔、让-巴蒂斯特·卡尼",
+      "Louis Delanois, Joseph-Nicolas Guichard, Jean-Baptiste Cagny"
+    ],
+    "date": [
+      "约 1770–1771 年",
+      "c. 1770–1771"
+    ],
+    "medium": [
+      "贴金木雕、织物",
+      "Giltwood and textile"
+    ],
+    "title": [
+      "花环升降炉屏",
+      "Adjustable fire screen with garlands"
+    ],
+    "description": [
+      "屏面能沿框架上下滑动，调节遮挡炉火的高度。顶端的花束和两面的橄榄叶、常春藤与莨苕叶浮雕，沿着弧形轮廓展开。",
+      "The screen slides vertically in its frame to shield the sitter from the fire. Bouquets crown the arched top, while olive, ivy and acanthus leaves follow the mouldings on both faces."
+    ],
+    "pixels": [
+      1200,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000115591/0001123881_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "measuredCm": [
+      {
+        "height": 107.0,
+        "width": 79.0,
+        "depth": 47.0
+      }
+    ],
+    "height": 1.07,
+    "width": 0.79,
+    "depth": 0.47
+  },
+  {
+    "id": 2642,
+    "n": "630",
+    "ark": "cl010110975",
+    "inv": "OA 10514",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "佚名",
+      "Unknown artist"
+    ],
+    "date": [
+      "18 世纪",
+      "18th century"
+    ],
+    "medium": [
+      "鎏金铜、水晶",
+      "Gilt bronze and rock crystal"
+    ],
+    "title": [
+      "十五枝水晶吊灯",
+      "Fifteen-light chandelier"
+    ],
+    "description": [
+      "五条金属链和五串水晶从灯顶垂下。下方五枝单臂灯烛以鹰首收尾，与另外五枝双臂灯烛交错，合计托起十五支蜡烛。",
+      "Five metal chains alternate with five strings of crystal. Below them, five single branches ending in eagles’ heads alternate with five double branches to carry fifteen candles."
+    ],
+    "pixels": [
+      1000,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000110975/0000571534_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Antoine Mongodin",
+    "measuredCm": [
+      {
+        "height": 122.0,
+        "diameter": 85.0
+      }
+    ],
+    "height": 1.22,
+    "diameter": 0.85,
+    "width": 0.85
+  },
+  {
+    "id": 2643,
+    "n": "630",
+    "ark": "cl010116194",
+    "inv": "SSN 350",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "儒勒-于格·卢梭",
+      "Jules-Hugues Rousseau"
+    ],
+    "date": [
+      "年代不详",
+      "Undated"
+    ],
+    "medium": [
+      "彩绘木板",
+      "Painted wood"
+    ],
+    "title": [
+      "帐幔下的人物彩绘门板",
+      "Painted door panel with figures beneath a canopy"
+    ],
+    "description": [
+      "蓝色圆章中的人物用深浅不同的灰白色描成，身后垂着帐幔。金色圆框外，花枝卷成对称的曲线，一直延伸到门板的四角。",
+      "Pale figures rest beneath drapery in a blue medallion. Outside the gilt circle, flowering stems wind into symmetrical scrolls that reach towards the corners of the panel."
+    ],
+    "pixels": [
+      1127,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000116194/0000248858_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "measuredCm": [
+      {
+        "width": 66.0,
+        "height": 87.0
+      }
+    ],
+    "width": 0.66,
+    "height": 0.87
+  },
+  {
+    "id": 2644,
+    "n": "630",
+    "ark": "cl010116134",
+    "inv": "SSN 353",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "儒勒-于格·卢梭",
+      "Jules-Hugues Rousseau"
+    ],
+    "date": [
+      "年代不详",
+      "Undated"
+    ],
+    "medium": [
+      "彩绘木板",
+      "Painted wood"
+    ],
+    "title": [
+      "鸟笼纹彩绘门板",
+      "Painted door panel with a birdcage"
+    ],
+    "description": [
+      "金色的鸟笼立在高脚支架上，笼顶的花枝向两边弯成拱形。两侧成对的鸟儿穿插在纤细的蔓草之间。",
+      "A golden birdcage rises on a tall stand. Flowering branches arch over its roof, and birds hover among the fine scrolls on either side."
+    ],
+    "pixels": [
+      662,
+      768
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000116134/0000561773_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "measuredCm": [
+      {
+        "height": 77.0,
+        "width": 66.0
+      }
+    ],
+    "height": 0.77,
+    "width": 0.66
+  }
+]

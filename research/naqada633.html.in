@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>633 · 涅伽达文化 | Naqada</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#25251f;background:#f3f0e9;font:15px/1.6 system-ui,sans-serif}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{border:0;background:none}button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #ad683b;outline-offset:2px}
+header,main,.tools,.row,.caption{display:flex;align-items:center;gap:16px}header{padding:14px 3vw;border-bottom:1px solid #cec7b9}header b{font:26px Georgia;letter-spacing:3px}header small{letter-spacing:1px;color:#66634e}header button{margin-left:auto;border:1px solid #b1aa98;padding:5px 15px}
+main{align-items:start;gap:2.8vw;padding:22px 3vw}article{width:61%;min-width:0}aside{flex:1;min-width:0;position:sticky;top:12px}h1,h2{font-family:Georgia,"Songti SC",serif;font-weight:500;margin:0 0 12px;line-height:1.25}h1{font-size:clamp(25px,2.2vw,40px)}h2{font-size:clamp(20px,1.9vw,30px)}
+#window{width:100%;aspect-ratio:1.91;position:relative;background:#383632;overflow:hidden}#plan{position:absolute;line-height:0}#plan img{width:100%}.pin{position:absolute;transform:translate(-50%,-50%);border-radius:100%;width:14px;height:14px;background:#fffbf1;box-shadow:0 1px 6px #19160899,0 0 0 1px #28201199}.pin:hover,.pin[aria-pressed=true]{background:#914c2c;z-index:1;box-shadow:0 0 0 3px #fff7dc,0 0 0 6px #4a231476}
+.caption{justify-content:space-between;margin:7px 0 15px;align-items:baseline}small,.credit,.caption{font-size:12px;color:#635d51;overflow-wrap:anywhere}a{color:#6b4b2f;text-underline-offset:4px}#zoom{white-space:nowrap;font-size:13px;padding:0;text-decoration:underline;text-underline-offset:3px}
+.tools{gap:8px;margin:0 0 13px;flex-wrap:wrap}input,select{min-width:0;padding:7px 10px;background:#fcfaf6;border:1px solid #bcb3a1}input{flex:1}#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:13px}
+.tile{display:block;min-width:0;text-align:left;padding:4px 4px 9px;font-size:13px;line-height:1.5}.tile[aria-pressed=true]{background:#e6dcc8;outline:1px solid #927956}.tile:hover{background:#ebe3d5}.tile img{width:100%;height:100px;display:block;background:#e0dcd3;object-fit:contain}.tile small{display:block;margin:4px 0 1px}.row{justify-content:space-between;gap:8px;margin:0 0 12px}.row button{min-width:34px;font-size:20px;border:1px solid #b1aa98}#meta{color:#795331;letter-spacing:1px;font-size:13px}#large{display:block;width:100%;padding:0;cursor:zoom-in;background:#dfddd7}#large img{width:100%;height:clamp(230px,38vh,540px);object-fit:contain;display:block}#description{line-height:1.85}#source{display:inline-block;margin-top:5px}.credit{margin:6px 0 16px}
+dialog{border:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;background:#171716;color:white}dialog img{display:block;max-width:100%;max-height:100%;margin:auto;cursor:zoom-in}dialog img:focus{outline:0}dialog img.full{max-width:none;max-height:none;cursor:zoom-out}dialog button{position:fixed;top:16px;right:20px;background:#161616df;border:1px solid #aaa;padding:6px 15px;color:white;z-index:2}
+@media(max-width:780px){main{display:grid}article{width:100%;display:contents}aside{position:static;grid-row:4}#large img{height:34vh}#list{grid-template-columns:repeat(3,minmax(0,1fr))}header small{display:none}.caption{margin:-4px 0 4px}.tools{margin-top:8px}}
+</style>
+<header><b>LOUVRE</b><small id="wing"></small><button id="lang"></button></header>
+<main>
+<article>
+<h1></h1>
+<div id="window"><div id="plan"><img id="room" alt=""></div></div>
+<div class="caption"><span id="credit"></span><button id="zoom"></button></div>
+<div class="tools"><select id="cabinet"></select><input id="query" type="search"><span id="count"></span></div>
+<div id="list"></div>
+</article>
+<aside>
+<div class="row"><span id="meta"></span><button id="prev">←</button><button id="next">→</button></div>
+<h2></h2>
+<button id="large"><img alt=""></button>
+<div id="photoCredit" class="credit"></div>
+<p id="description"></p>
+<a id="source" target="_blank" rel="noopener noreferrer"></a>
+</aside>
+</main>
+<dialog><button id="close"></button><img alt=""></dialog>
+<script>
+const data=__PLATES__
+const $=s=>document.querySelector(s),all=data.items
+let en=0,selected=all.find(w=>w.case===1),shown=all
+const t=(zh,english)=>en?english:zh
+const text=(key,msg)=>$(key).textContent=msg
+const normalize=v=>v.toLowerCase().replace(/[\s·-]+/g,'')
+const which=n=>n?t('展柜 '+n,'Case '+n):t('厅内其他藏品','Other works')
+$('#room').src=data.room.image
+function position(){
+ const plan=$('#plan'),w=$('#window')
+ const r=selected?.pin
+ const scale=r?(selected.case===3?5:3.5):1
+ const width=w.clientWidth*scale,height=width*1428/2200
+ plan.style.width=width+'px'
+ const cx=r?r[0]/2200:.5,cy=r?r[1]/1428:.57
+ plan.style.left=Math.min(0,Math.max(w.clientWidth-width,w.clientWidth/2-cx*width))+'px'
+ plan.style.top=Math.min(0,Math.max(w.clientHeight-height,w.clientHeight/2-cy*height))+'px'
+}
+function choose(obj){
+ selected=obj
+ for(const node of document.querySelectorAll('[data-id]'))node.setAttribute('aria-pressed',String(node.dataset.id===obj?.ark))
+ $('aside').hidden=!obj
+ position()
+ if(!obj)return
+ text('#meta',obj.inv+' · '+which(obj.case))
+ text('h2',obj.title[en])
+ text('#description',obj.note[en])
+ $('#large img').src=obj.image
+ $('#large img').alt=obj.title[en]
+ $('#large').title=t('放大图版','Enlarge image')
+ text('#photoCredit',obj.credit+' · '+obj.size.join(' × '))
+ $('#source').href=obj.url
+}
+function update(){
+ const search=normalize($('#query').value),filter=$('#cabinet').value
+ shown=all.filter(w=>(filter===''||filter===String(w.case))&&normalize([w.ark,w.inv,...w.title,w.fr].join(' ')).includes(search))
+ text('#count',shown.length+' / 75')
+ $('#list').replaceChildren()
+ for(const old of document.querySelectorAll('.pin'))old.remove()
+ for(const w of shown){
+  const b=document.createElement('button'),im=document.createElement('img'),id=document.createElement('small')
+  b.className='tile';b.dataset.id=w.ark
+  im.alt='';im.src=w.image;im.loading='lazy';id.textContent=w.inv
+  b.append(im,id,w.title[en]);b.onclick=()=>{choose(w);if(innerWidth<781)$('aside').scrollIntoView({block:'nearest'})}
+  $('#list').append(b)
+  if(w.pin){
+   const p=document.createElement('button')
+   p.className='pin';p.dataset.id=w.ark;p.title=w.inv+' · '+w.title[en];p.setAttribute('aria-label',p.title)
+   p.style.left=w.pin[0]/22+'%';p.style.top=w.pin[1]/14.28+'%'
+   p.onclick=()=>choose(w);$('#plan').append(p)
+  }
+ }
+ choose(shown.includes(selected)?selected:shown[0])
+}
+function render(){
+ document.documentElement.lang=en?'en':'zh-Hans'
+ text('#lang',t('English','简体中文'))
+ text('#wing',t('叙利馆 · 1 层','SULLY · LEVEL 1'))
+ text('h1',t('633　涅伽达文化','633　The Naqada period'))
+ text('#credit',data.room.credit)
+ text('#source',t('卢浮宫馆藏档案 ↗','Louvre collection record ↗'))
+ text('#zoom',t('看完整厅照','Full room photograph'))
+ text('#close',t('关闭 ×','Close ×'))
+ $('#prev').setAttribute('aria-label',t('上一件','Previous work'));$('#next').setAttribute('aria-label',t('下一件','Next work'))
+ $('#query').placeholder=t('搜索藏号或名称','Search number or title')
+ $('#query').setAttribute('aria-label',$('#query').placeholder)
+ const menu=$('#cabinet'),v=menu.value
+ menu.setAttribute('aria-label',t('按展柜筛选','Filter by case'))
+ menu.replaceChildren(new Option(t('所有展柜','All cases'),''))
+ for(const n of [1,2,3,4,5,6,7,0])menu.add(new Option(which(n),n))
+ menu.value=v;update()
+}
+function advance(d){
+ if(shown.length)choose(shown[(shown.indexOf(selected)+d+shown.length)%shown.length])
+}
+const dlg=$('dialog'),photo=$('dialog img')
+function enlarge(src,title){
+ photo.src=src;photo.alt=title;photo.classList.remove('full')
+ dlg.showModal();dlg.scrollTop=dlg.scrollLeft=0
+}
+photo.onclick=e=>{
+ const b=photo.getBoundingClientRect(),u=(e.clientX-b.left)/b.width,v=(e.clientY-b.top)/b.height
+ photo.classList.toggle('full')
+ dlg.scrollTo({left:photo.clientWidth*u-innerWidth/2,top:photo.clientHeight*v-innerHeight/2})
+}
+$('#zoom').onclick=()=>enlarge(data.room.image,$('h1').textContent)
+$('#large').onclick=()=>enlarge(selected.image,selected.title[en])
+$('#close').onclick=()=>dlg.close()
+$('#prev').onclick=()=>advance(-1);$('#next').onclick=()=>advance(1)
+$('#lang').onclick=()=>{en=1-en;render()}
+$('#query').oninput=update;$('#cabinet').onchange=update
+addEventListener('resize',position)
+addEventListener('keydown',e=>{
+ if(dlg.open||/^(INPUT|SELECT)$/.test(e.target.tagName))return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight')advance(e.key==='ArrowLeft'?-1:1)
+})
+render()
+</script>
+</html>

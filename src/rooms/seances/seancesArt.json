@@ -1,0 +1,724 @@
+[
+  {
+    "id": 2035,
+    "n": "663",
+    "ark": "cl010203380",
+    "inv": "INV 20903",
+    "lic": "© ADAGP Paris, 2024 · Musée du Louvre",
+    "artist": [
+      "塞·托姆布雷",
+      "Cy Twombly"
+    ],
+    "date": [
+      "2010 年",
+      "2010"
+    ],
+    "title": [
+      "天顶",
+      "The Ceiling"
+    ],
+    "description": [
+      "塞·托姆布雷在 2010 年为卢浮宫创作了这片蓝色天空。画面中央几乎没有形象，浓淡不一的圆形聚集在四周，像行星、盾牌，也像散落的硬币。白色长方框内写着七位古希腊雕塑家的名字。",
+      "Cy Twombly made this blue sky for the Louvre in 2010. The centre is almost empty. Along the edges, discs of varying intensity suggest planets, shields or scattered coins. White panels carry the names of seven sculptors of ancient Greece."
+    ],
+    "medium": [
+      "裱贴画布",
+      "Marouflaged canvas"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000203380/0000614469_OG.JPG",
+    "credit": "« The Ceiling » (Le Plafond), Twombly, Edwin Parker Jr. © ADAGP Paris, 2024 © 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier",
+    "pixels": [
+      640,
+      197
+    ],
+    "measuredCm": [
+      {}
+    ]
+  },
+  {
+    "id": 2036,
+    "n": "663",
+    "ark": "cl010277325",
+    "inv": "MNE 768",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 550 至 540 年",
+      "550–540 BC"
+    ],
+    "title": [
+      "带翼狮",
+      "Winged lion"
+    ],
+    "description": [
+      "约公元前 550 至 540 年，武尔奇的雕刻者用当地的火山凝灰岩刻成这头带翼狮。它昂首张口，长舌垂在下颌之外。从侧面看，翅膀的弧线越过背脊，成排的刻线勾出羽毛。",
+      "Carved at Vulci around 550–540 BC, this winged lion is made of nenfro, a volcanic tuff. Its tongue hangs from its open jaws. From the side, the wing curves above the back and rows of incised lines describe the feathers."
+    ],
+    "medium": [
+      "火山凝灰岩",
+      "Nenfro tuff"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277325/0000628619_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1107,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 109.0,
+        "width": 74.0,
+        "depth": 28.0
+      }
+    ],
+    "height": 1.09,
+    "width": 0.74,
+    "depth": 0.28
+  },
+  {
+    "id": 2037,
+    "n": "663",
+    "ark": "cl010277262",
+    "inv": "MND 2084",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 550 至 540 年",
+      "550–540 BC"
+    ],
+    "title": [
+      "咆哮的狮子",
+      "Roaring lion"
+    ],
+    "description": [
+      "这件武尔奇石雕保存了狮子的头颈。上唇向后翻卷，张开的大口中伸出舌头。虽然下颌已有残损，眉骨、鼻梁和口鼻周围起伏的体块仍传达出咆哮的力量。",
+      "This stone fragment from Vulci preserves the head and neck of a lion. Its upper lip curls back and its tongue projects from the open mouth. Even with part of the lower jaw missing, the rounded forms of brow, nose and muzzle convey the force of a roar."
+    ],
+    "medium": [
+      "火山凝灰岩",
+      "Nenfro tuff"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000277262/0000443066_OG.JPG",
+    "credit": "© Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+    "pixels": [
+      407,
+      583
+    ],
+    "measuredCm": [
+      {
+        "height": 55.0,
+        "width": 59.0,
+        "depth": 30.0
+      }
+    ],
+    "height": 0.55,
+    "width": 0.59,
+    "depth": 0.3
+  },
+  {
+    "id": 2038,
+    "n": "663",
+    "ark": "cl010277200",
+    "inv": "MND 2054",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 550 至 530 年",
+      "550–530 BC"
+    ],
+    "title": [
+      "坐姿斯芬克斯",
+      "Seated sphinx"
+    ],
+    "description": [
+      "这种神兽有人的面容、狮子的身体和鸟的翅膀。雕刻者把长发分成一束束平行的发绺，身侧的羽翼则向上翻卷。这件武尔奇雕像约作于公元前 550 至 530 年。",
+      "A sphinx combines a human face with the body of a lion and the wings of a bird. The sculptor divided the long hair into parallel locks and swept the wing upwards. This figure was carved at Vulci around 550–530 BC."
+    ],
+    "medium": [
+      "火山凝灰岩",
+      "Nenfro tuff"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277200/0001074103_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "pixels": [
+      1500,
+      1228
+    ],
+    "measuredCm": [
+      {
+        "height": 70.0,
+        "width": 81.0,
+        "depth": 21.0
+      }
+    ],
+    "height": 0.7,
+    "width": 0.81,
+    "depth": 0.21
+  },
+  {
+    "id": 2039,
+    "n": "663",
+    "ark": "cl010278567",
+    "inv": "MNE 804",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 600 至 500 年",
+      "600–500 BC"
+    ],
+    "title": [
+      "卷发石雕头像",
+      "Stone head with curls"
+    ],
+    "description": [
+      "一排短卷发沿着前额展开，耳旁的长发扭成绳索般的发束。宽大的眼睛正视前方。这件公元前六世纪的凝灰岩头像可能曾属于一尊斯芬克斯像。",
+      "Short curls frame the forehead and the long locks beside the ears twist like cords. Wide eyes look straight ahead. Carved in volcanic tuff in the sixth century BC, the head may once have belonged to a sphinx."
+    ],
+    "medium": [
+      "火山凝灰岩",
+      "Nenfro tuff"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000278567/0001091478_OG.JPG",
+    "credit": "© GrandPalaisRmn (musée du Louvre) / Tony Querrec",
+    "pixels": [
+      1500,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 19.5,
+        "width": 20.5,
+        "depth": 20.0
+      }
+    ],
+    "height": 0.195,
+    "width": 0.205,
+    "depth": 0.2
+  },
+  {
+    "id": 2040,
+    "n": "663",
+    "ark": "cl010298046",
+    "inv": "Cp 5194.1",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 520 至 510 年",
+      "520–510 BC"
+    ],
+    "title": [
+      "夫妻石棺 · 陶床",
+      "Sarcophagus of the Spouses · Funerary bed"
+    ],
+    "description": [
+      "这件约公元前 520 至 510 年的红陶葬具出自卡埃雷。下部做成宴饮时斜倚的卧榻，四角有镂空床足。床上铺着褥垫与覆毯，床沿原有棕榈叶和莲花组成的饰带，仍可见彩绘痕迹。",
+      "Made at Caere around 520–510 BC, the lower part of this terracotta monument takes the form of a banquet couch. Four openwork legs support a mattress and coverlet. Traces of colour survive from the painted decoration, which included a frieze of palmettes and lotus flowers."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000298046/0000740817_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Philippe Fuzeau",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 114.0,
+        "width": 194.0,
+        "depth": 74.0
+      }
+    ],
+    "height": 1.14,
+    "width": 1.94,
+    "depth": 0.74
+  },
+  {
+    "id": 2041,
+    "n": "663",
+    "ark": "cl010298047",
+    "inv": "Cp 5194.2",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 520 至 510 年",
+      "520–510 BC"
+    ],
+    "title": [
+      "夫妻石棺 · 双人像",
+      "Sarcophagus of the Spouses · Reclining couple"
+    ],
+    "description": [
+      "一对男女并肩斜倚，男子的手臂从女子身后伸过，双手的姿势仿佛还在与同席的人交谈。他们身下的靠垫做成皮囊的形状。两人的上身高高立起，腿部却渐渐压低，与陶床的水平线融为一体。",
+      "Two figures recline side by side. The man reaches behind his companion, and their outstretched hands suggest a conversation with fellow guests. Their cushions take the form of wineskins. The upright torsos give way to legs modelled in low relief, following the horizontal line of the couch."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000298047/0000627421_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Philippe Fuzeau",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 114.0,
+        "width": 190.0,
+        "depth": 68.0
+      }
+    ],
+    "height": 1.14,
+    "width": 1.9,
+    "depth": 0.68
+  },
+  {
+    "id": 2042,
+    "n": "663",
+    "ark": "cl010298415",
+    "inv": "MN 1161",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 600 至 575 年",
+      "600–575 BC"
+    ],
+    "title": [
+      "人形骨灰瓮 · 双臂瓮身",
+      "Canopic urn · Body with arms"
+    ],
+    "description": [
+      "公元前六世纪初，丘西的陶工将一对手臂接在红陶瓮的肩部。器腹收向底足，使整个容器具有躯干的轮廓。盖上女性头像形的瓮盖，器身和头像便构成一个完整的人形。",
+      "Early in the sixth century BC, a potter at Chiusi attached two arms to the shoulders of this red clay urn. The body tapers towards the foot like a torso. A lid in the shape of a woman’s head completes the human figure."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000298415/0000740363_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Anne Chauvet",
+    "pixels": [
+      1091,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 34.4,
+        "width": 31.5,
+        "depth": 28.0
+      }
+    ],
+    "height": 0.344,
+    "width": 0.315,
+    "depth": 0.28
+  },
+  {
+    "id": 2043,
+    "n": "663",
+    "ark": "cl010298416",
+    "inv": "MN 1161",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 600 至 575 年",
+      "600–575 BC"
+    ],
+    "title": [
+      "人形骨灰瓮 · 女性头像盖",
+      "Canopic urn · Lid in the shape of a woman’s head"
+    ],
+    "description": [
+      "这件陶盖塑成女性头像。整齐的发绺从头顶垂向前额，较长的头发沿脸侧落下。颈部在下方收窄，接入带有双臂的瓮身。",
+      "The potter modelled this lid as a woman’s head. Regular locks descend over the forehead, with longer strands framing the face. The neck narrows below to fit the opening of an urn with two arms."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000298416/0000740377_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Anne Chauvet",
+    "pixels": [
+      1091,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 19.3,
+        "depth": 27.0
+      }
+    ],
+    "height": 0.193,
+    "depth": 0.27
+  },
+  {
+    "id": 2044,
+    "n": "663",
+    "ark": "cl010267800",
+    "inv": "Cp 3089",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 600 至 575 年",
+      "600–575 BC"
+    ],
+    "title": [
+      "女性头像瓮盖",
+      "Urn lid in the shape of a woman’s head"
+    ],
+    "description": [
+      "这件红褐色陶盖来自丘西。头顶一束束竖直排列的短发围住前额，眼、鼻和嘴从近圆柱形的头部浮现出来。下方的一圈短颈可以嵌入瓮口。",
+      "The potter at Chiusi marked out short vertical locks across the top of this reddish-brown head. The eyes, nose and mouth emerge from an almost cylindrical form. A short neck below fits the mouth of an urn."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000267800/0001091417_OG.JPG",
+    "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1244,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 20.3,
+        "width": 15.0,
+        "depth": 16.8
+      }
+    ],
+    "height": 0.203,
+    "width": 0.15,
+    "depth": 0.168
+  },
+  {
+    "id": 2045,
+    "n": "663",
+    "ark": "cl010267801",
+    "inv": "MN 1162",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 625 至 575 年",
+      "625–575 BC"
+    ],
+    "title": [
+      "男性头像瓮盖",
+      "Urn lid in the shape of a man’s head"
+    ],
+    "description": [
+      "丘西的陶工用红陶塑出男性面容。眉弓下的双眼向外凸起，长直的鼻梁从前额向下延伸。头部与颈部连成一体，既构成头像，也是封住瓮口的盖子。",
+      "A potter at Chiusi modelled this male head in red clay. The eyes project below the brows and the long nose continues the line of the forehead. Head and neck form a single piece that also closed the opening of an urn."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000267801/0000436960_OG.JPG",
+    "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      578,
+      768
+    ],
+    "measuredCm": [
+      {
+        "height": 26.5,
+        "width": 18.0,
+        "depth": 23.0
+      }
+    ],
+    "height": 0.265,
+    "width": 0.18,
+    "depth": 0.23
+  },
+  {
+    "id": 2046,
+    "n": "663",
+    "ark": "cl010267802",
+    "inv": "MN 1163",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 625 至 600 年",
+      "625–600 BC"
+    ],
+    "title": [
+      "仰面女性头像瓮盖",
+      "Urn lid with an upturned face"
+    ],
+    "description": [
+      "这件陶盖约作于公元前 625 至 600 年。女性面孔仰起，鼻尖和嘴唇从浑圆的陶面上突出，两耳分列左右。面部很低，头像几乎与圆盖融为一体。",
+      "Made around 625–600 BC, the lid presents an upturned female face. The nose and lips project from the rounded clay surface, with the ears at either side. The low profile merges the head with the circular lid."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000267802/0000436962_OG.JPG",
+    "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      768,
+      643
+    ],
+    "measuredCm": [
+      {
+        "height": 14.0,
+        "width": 17.0,
+        "depth": 17.0
+      }
+    ],
+    "height": 0.14,
+    "width": 0.17,
+    "depth": 0.17
+  },
+  {
+    "id": 2047,
+    "n": "663",
+    "ark": "cl010277272",
+    "inv": "Cp 6346",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 500 至 475 年",
+      "500–475 BC"
+    ],
+    "title": [
+      "舞蹈图石棺浮雕",
+      "Sarcophagus relief with dancers"
+    ],
+    "description": [
+      "这块长约 1.8 米的石板来自丘西，约作于公元前 500 至 475 年。浅浮雕中的舞者以不同的步态和手势展开动作。凸起的边框把整段舞蹈收在一道狭长的画面内。",
+      "This slab from Chiusi is nearly 1.8 metres long and dates to about 500–475 BC. In shallow relief, the dancers vary their steps and gestures from one figure to the next. Raised mouldings contain the dance within a long, narrow field."
+    ],
+    "medium": [
+      "石灰岩",
+      "Pietra fetida limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277272/0001074109_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "pixels": [
+      1500,
+      316
+    ],
+    "measuredCm": [
+      {
+        "height": 35.5,
+        "width": 179.5,
+        "depth": 10.0
+      }
+    ],
+    "height": 0.355,
+    "width": 1.795,
+    "depth": 0.1
+  },
+  {
+    "id": 2048,
+    "n": "663",
+    "ark": "cl010298034",
+    "inv": "Cp 5169",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 500 年",
+      "500 BC"
+    ],
+    "title": [
+      "房屋形骨灰瓮 · 瓮身",
+      "House-shaped urn · Body"
+    ],
+    "description": [
+      "卡埃雷的陶工用砖红色陶土做出一座小屋的四壁。房屋下沿有一列突起，长墙和短墙围成盛放骨灰的方形空间，屋顶则可以单独取下。",
+      "A potter at Caere shaped the four walls of a small house from brick-red clay. A row of projections runs along the lower edge. The walls enclose a rectangular space for the ashes beneath a removable roof."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000298034/0000740775_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Philippe Fuzeau",
+    "pixels": [
+      1500,
+      1118
+    ],
+    "measuredCm": [
+      {
+        "height": 19.0,
+        "length": 34.0,
+        "width": 20.0
+      }
+    ],
+    "height": 0.19,
+    "length": 0.34,
+    "width": 0.2
+  },
+  {
+    "id": 2049,
+    "n": "663",
+    "ark": "cl010298035",
+    "inv": "Cp 5170",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 525 至 475 年",
+      "525–475 BC"
+    ],
+    "title": [
+      "房屋形骨灰瓮 · 屋顶盖",
+      "House-shaped urn · Roof lid"
+    ],
+    "description": [
+      "这件瓮盖仿照房屋的双坡屋顶制作。两侧屋面在中线相交，端部形成三角形山墙。山墙上一列细小的齿状饰件，把建筑细节带到了掌中可见的尺度。",
+      "Two roof slopes meet at a ridge, forming a triangular gable at each end of this urn lid. A row of small dentils along the gable translates an architectural detail into miniature."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000298035/0000740781_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Philippe Fuzeau",
+    "pixels": [
+      1500,
+      1118
+    ],
+    "measuredCm": [
+      {
+        "height": 12.0,
+        "length": 38.5,
+        "width": 27.5
+      }
+    ],
+    "height": 0.12,
+    "length": 0.385,
+    "width": 0.275
+  },
+  {
+    "id": 2050,
+    "n": "663",
+    "ark": "cl010252667",
+    "inv": "Cp 5186",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 500 至 490 年",
+      "500–490 BC"
+    ],
+    "title": [
+      "卧榻形骨灰瓮 · 瓮身",
+      "Couch-shaped urn · Body"
+    ],
+    "description": [
+      "这件红陶瓮以卧榻为造型，约作于公元前 500 至 490 年。正反两面都有动物搏斗的浮雕带，床足之间悬着弧形花饰。床面承托着塑有女性卧像的瓮盖。",
+      "Made around 500–490 BC, this red clay urn takes the form of a couch. Reliefs of fighting animals run across the front and back, with a festoon between the legs. The top supports a lid bearing a recumbent woman."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000252667/0001273734_OG.JPG",
+    "credit": "© 2024 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 37.5,
+        "length": 58.0,
+        "depth": 24.0
+      }
+    ],
+    "height": 0.375,
+    "length": 0.58,
+    "depth": 0.24
+  },
+  {
+    "id": 2051,
+    "n": "663",
+    "ark": "cl010298039",
+    "inv": "Cp 5187",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "伊特鲁里亚",
+      "Etruria"
+    ],
+    "date": [
+      "公元前 500 至 490 年",
+      "500–490 BC"
+    ],
+    "title": [
+      "卧榻形骨灰瓮 · 女性卧像盖",
+      "Couch-shaped urn · Lid with a recumbent woman"
+    ],
+    "description": [
+      "陶工把逝去的女子塑成平卧的姿态。长发贴在面颊两旁，头上戴着冠带和帽子，颈间有硬质项圈。裹身的覆布从肩头一直垂向脚端。",
+      "The woman lies at rest, her long hair falling beside her face. She wears a diadem and cap, with a rigid collar around her neck. A shroud extends from the shoulders towards the feet."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000298039/0001273727_OG.JPG",
+    "credit": "© 2024 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 18.5,
+        "length": 51.5,
+        "depth": 21.0
+      }
+    ],
+    "height": 0.185,
+    "length": 0.515,
+    "depth": 0.21
+  }
+]

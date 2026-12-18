@@ -1,0 +1,207 @@
+[
+  {
+    "id": 2052,
+    "n": "600",
+    "ark": "cl010117422",
+    "inv": "SN 729",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "法国",
+      "France"
+    ],
+    "date": [
+      "1646 至 1650 年",
+      "1646–1650"
+    ],
+    "medium": [
+      "锻铁、铸铁与锤揲装饰",
+      "Forged, cast and repoussé iron"
+    ],
+    "title": [
+      "迈松城堡双扇铁门",
+      "Double gate from the Château de Maisons"
+    ],
+    "description": [
+      "门扇中的细铁条在圆环两侧弯成对称的涡卷，上方的横饰里又铺开一片枝叶。匠人把锻打、铸造和锤揲结合在一起，让这座高达四米半的铁门仍能透过光线。它于 1646 至 1650 年间为迈松城堡的前厅制作，1791 至 1792 年间拆下。锁匠皮埃尔·迪米耶购得铁门后，于 1797 年把它交给中央艺术博物馆。1819 年，铁门重新安装在卢浮宫钟楼亭的礼拜堂入口。",
+      "Slender bars curl around a circular motif on each leaf. A band of foliage fills the panel above. Forging, casting and repoussé allowed the smiths to make a gate four and a half metres high that still lets light through. Made between 1646 and 1650 for the vestibule of the Château de Maisons, it was dismantled in 1791–92. The locksmith Pierre Dumier acquired the gate and delivered it to the Musée central des arts in 1797. It was reassembled at the entrance to the chapel in the Louvre’s Pavillon de l’Horloge in 1819."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000117422/0000239430_OG.JPG",
+    "credit": "© 2001 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi",
+    "pixels": [
+      1050,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 450,
+        "width": 253
+      }
+    ],
+    "height": 4.5,
+    "width": 2.53
+  },
+  {
+    "id": 2053,
+    "n": "232197",
+    "ark": "cl010304551",
+    "inv": "MR 1118",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "希腊、伊特鲁里亚和罗马文物部",
+      "Greek, Etruscan and Roman Antiquities"
+    ],
+    "date": [
+      "年代未详",
+      "Date unknown"
+    ],
+    "medium": [
+      "粉红花岗岩",
+      "Pink granite"
+    ],
+    "title": [
+      "粉红花岗岩柱",
+      "Pink granite column"
+    ],
+    "description": [
+      "柱身表面散布着粉红、灰白和深色的矿物颗粒。光沿圆柱划出一道窄窄的亮带，越到两侧，颗粒的颜色越显浓重。柱头两端卷曲的涡形装饰，使视线从细长的柱身转向横向展开的顶部。",
+      "Pink, pale grey and dark mineral grains fleck the granite. A narrow band of light follows the curve of the shaft, and the colours deepen towards its edges. The paired scrolls of the capital lead the eye outwards at the top of the slender column."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000304551/0000917913_OG.JPG",
+    "credit": "© 2019 Musée du Louvre / Département des Antiquités grecques, étrusques et romaines",
+    "pixels": [
+      686,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 207,
+        "diameter": 26
+      }
+    ],
+    "height": 2.07,
+    "diameter": 0.26
+  },
+  {
+    "id": 2054,
+    "n": "232197",
+    "ark": "cl010304553",
+    "inv": "MR 1119",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "希腊、伊特鲁里亚和罗马文物部",
+      "Greek, Etruscan and Roman Antiquities"
+    ],
+    "date": [
+      "年代未详",
+      "Date unknown"
+    ],
+    "medium": [
+      "粉红花岗岩",
+      "Pink granite"
+    ],
+    "title": [
+      "粉红花岗岩柱",
+      "Pink granite column"
+    ],
+    "description": [
+      "这根粉红花岗岩柱高 207 厘米，直径 26 厘米。圆润的柱础由一层层凸起的线脚组成，上方光滑的柱身几乎没有间断。石料本身斑驳的晶粒构成了柱身的纹饰。",
+      "The pink granite column measures 207 centimetres in height and 26 centimetres in diameter. Rounded mouldings rise in stages above the base. The smooth shaft above them is almost unbroken, its pattern supplied by the mottled crystals of the stone itself."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000304553/0000917915_OG.JPG",
+    "credit": "© 2019 Musée du Louvre / Département des Antiquités grecques, étrusques et romaines",
+    "pixels": [
+      686,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 207,
+        "diameter": 26
+      }
+    ],
+    "height": 2.07,
+    "diameter": 0.26
+  },
+  {
+    "id": 2055,
+    "n": "232197",
+    "ark": "cl010304555",
+    "inv": "MR 1120",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "希腊、伊特鲁里亚和罗马文物部",
+      "Greek, Etruscan and Roman Antiquities"
+    ],
+    "date": [
+      "年代未详",
+      "Date unknown"
+    ],
+    "medium": [
+      "粉红花岗岩",
+      "Pink granite"
+    ],
+    "title": [
+      "粉红花岗岩柱",
+      "Pink granite column"
+    ],
+    "description": [
+      "光照在这根石柱上，粉红色底子中细小的深色斑点便显露出来。石柱的轮廓由下而上几次改变，从方形底座过渡到圆形线脚，再沿细长的柱身上升，最后在柱头两端收成一对涡卷。",
+      "Light catches the dark flecks in the pink stone. The silhouette changes several times from bottom to top. A square plinth gives way to circular mouldings, then to the tall shaft and finally to the two scrolls that project from either side of the capital."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000304555/0000917916_OG.JPG",
+    "credit": "© 2019 Musée du Louvre / Département des Antiquités grecques, étrusques et romaines",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 207,
+        "diameter": 26
+      }
+    ],
+    "height": 2.07,
+    "diameter": 0.26
+  },
+  {
+    "id": 2056,
+    "n": "232197",
+    "ark": "cl010302911",
+    "inv": "MR 1121",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "希腊、伊特鲁里亚和罗马文物部",
+      "Greek, Etruscan and Roman Antiquities"
+    ],
+    "date": [
+      "年代未详",
+      "Date unknown"
+    ],
+    "medium": [
+      "粉红花岗岩",
+      "Pink granite"
+    ],
+    "title": [
+      "粉红花岗岩柱",
+      "Pink granite column"
+    ],
+    "description": [
+      "从斜下方看，柱头上的涡卷像一道向内盘旋的石带。涡卷下方，浅色的圆形线脚环绕着柱身。花岗岩中粗细不一的晶粒在光下呈现出粉红、褐色和灰白相间的斑点。",
+      "Seen obliquely from below, the scrolls on the capital resemble ribbons of stone winding inwards. A pale circular moulding encircles the shaft below them. Crystals of different sizes give the granite its speckled surface of pink, brown and grey-white."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000302911/0000917917_OG.JPG",
+    "credit": "© 2019 Musée du Louvre / Département des Antiquités grecques, étrusques et romaines",
+    "pixels": [
+      586,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 207,
+        "diameter": 26
+      }
+    ],
+    "height": 2.07,
+    "diameter": 0.26
+  }
+]

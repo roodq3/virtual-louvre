@@ -1,0 +1,299 @@
+[
+  {
+    "id": 2007,
+    "n": "648",
+    "ark": "cl010060571",
+    "inv": "INV 5301",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "弗朗索瓦－约瑟夫·海姆",
+      "François-Joseph Heim"
+    ],
+    "date": [
+      "1827 年",
+      "1827"
+    ],
+    "title": [
+      "朱庇特将烈火交给维苏威",
+      "Jupiter Gives Fire to Vesuvius"
+    ],
+    "description": [
+      "朱庇特将烈火交给化身为人的维苏威。画中，众神仍悬在云端。在周围的弧形天花上，画家把目光转向火山脚下的人们。弗朗索瓦－约瑟夫·海姆在 1827 年完成这组作品，其中两幅分别描绘老普林尼之死和小普林尼执笔写信的情景。",
+      "Jupiter hands fire to Vesuvius, pictured in human form. Above, the gods float among clouds. On the curved surfaces below, the focus shifts to the lives of people at the foot of the volcano. François-Joseph Heim painted this ensemble in 1827. Two of its panels show the death of Pliny the Elder and Pliny the Younger writing his letters."
+    ],
+    "medium": [
+      "布面油画",
+      "Oil on canvas"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000060571/0000317981_OG.JPG",
+    "credit": "© 1998 Musée du Louvre, Dist. GrandPalaisRmn / Etienne Revault",
+    "pixels": [
+      768,
+      632
+    ],
+    "measuredCm": [
+      {
+        "height": 650.0,
+        "width": 1130.0
+      }
+    ],
+    "height": 6.5,
+    "width": 11.3
+  },
+  {
+    "id": 2008,
+    "n": "648",
+    "ark": "cl010065704",
+    "inv": "INV 8474",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "尼古拉·戈斯与奥古斯特·樊雄",
+      "Nicolas Gosse and Auguste Vinchon"
+    ],
+    "date": [
+      "1827 年",
+      "1827"
+    ],
+    "title": [
+      "古代日常生活十一景",
+      "Eleven Scenes of Everyday Life in Antiquity"
+    ],
+    "description": [
+      "灰调画中，农人站在牛的身后，牛低头向前。人物身边窄窄的暗影，使平面上的图像看起来像刻在石头上的浅浮雕。尼古拉·戈斯和奥古斯特·樊雄还把庞贝和赫库兰尼姆出土的家具画在天花转角处。",
+      "A farmer stands behind his oxen as they lower their heads. Fine shadows cast by the figures create the illusion of a shallow carving in stone. Nicolas Gosse and Auguste Vinchon also painted furniture unearthed at Pompeii and Herculaneum in the corners of the curved ceiling."
+    ],
+    "medium": [
+      "布面油画",
+      "Oil on canvas"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065704/0000352738_OG.JPG",
+    "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1500,
+      609
+    ],
+    "measuredCm": [
+      {
+        "height": 65.0,
+        "width": 55.0
+      }
+    ],
+    "height": 0.65,
+    "width": 0.55
+  },
+  {
+    "id": 2009,
+    "n": "648",
+    "ark": "cl010263020",
+    "inv": "CA 623",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古希腊与罗马时期",
+      "Greek and Roman antiquities"
+    ],
+    "date": [
+      "公元前 700 年",
+      "700 BC"
+    ],
+    "title": [
+      "钟形裙彩绘女俑",
+      "Painted Female Figure with a Bell-shaped Skirt"
+    ],
+    "description": [
+      "一队女子手拉手绕着钟形裙摆起舞。约公元前 700 年，彼奥提亚的陶工在陶轮上拉出裙身和细长的颈部，再用手塑成头部和四肢。两条穿着短靴的腿分别连接在裙下，可以活动。女俑出土于希腊底比斯。",
+      "A chain of dancing women circles the bell-shaped skirt. Around 700 BC a Boeotian potter threw the skirt and long neck on a wheel and modelled the head and limbs by hand. The two booted legs hang from separate joints beneath the skirt. The figure was found at Thebes in Greece."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000263020/0000625160_OG.JPG",
+    "credit": "© 1998 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      828,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 30.5,
+        "width": 15.0,
+        "depth": 7.2
+      }
+    ],
+    "height": 0.305,
+    "width": 0.15,
+    "depth": 0.07200000000000001
+  },
+  {
+    "id": 2010,
+    "n": "648",
+    "ark": "cl010258978",
+    "inv": "CA 352",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古希腊与罗马时期",
+      "Greek and Roman antiquities"
+    ],
+    "date": [
+      "公元前 575 至 550 年",
+      "575–550 BC"
+    ],
+    "title": [
+      "双牛犁田陶塑",
+      "Ploughman with a Pair of Oxen"
+    ],
+    "description": [
+      "两头牛共负一副轭，拉着犁，农人站在后方。陶工把整个场面安排在一块宽 22 厘米的底板上，另贴小片陶泥做牛眼。牛身上还能看到红、黑两色的痕迹。这组陶塑约制于公元前 575 至 550 年，出土于希腊底比斯。",
+      "A pair of oxen share a yoke, drawing a plough with a farmer behind it. The potter arranged the scene on a base just 22 cm wide and added small pieces of clay for the animals’ eyes. Red and black paint survives on the oxen. The group was made around 575–550 BC and found at Thebes in Greece."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000258978/0000824901_OG.JPG",
+    "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      758,
+      568
+    ],
+    "measuredCm": [
+      {
+        "height": 12.0,
+        "width": 22.0,
+        "depth": 15.5
+      }
+    ],
+    "height": 0.12,
+    "width": 0.22,
+    "depth": 0.155
+  },
+  {
+    "id": 2011,
+    "n": "648",
+    "ark": "cl010258992",
+    "inv": "CA 804",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古希腊与罗马时期",
+      "Greek and Roman antiquities"
+    ],
+    "date": [
+      "公元前 500 年",
+      "500 BC"
+    ],
+    "title": [
+      "揉面的女子与乐师",
+      "Women Kneading Dough with a Musician"
+    ],
+    "description": [
+      "四位女子并肩站在长桌前，俯身揉面。桌子一端还有一位乐师，她手中可能是一支古希腊双管乐器。工匠把模制的头部接到手塑的身体上。白色陶衣和黑色颜料的痕迹仍留在这组底比斯出土的陶塑上。",
+      "Four women stand shoulder to shoulder at a long table, bending over their dough. At one end a musician may be playing the double pipes known as the aulos. The maker fitted moulded heads to hand-modelled bodies. Traces of white slip and black paint survive on this group from Thebes."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000258992/0000825114_OG.JPG",
+    "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      758,
+      612
+    ],
+    "measuredCm": [
+      {
+        "height": 9.2,
+        "width": 18.0,
+        "depth": 6.5
+      }
+    ],
+    "height": 0.092,
+    "width": 0.18,
+    "depth": 0.065
+  },
+  {
+    "id": 2012,
+    "n": "648",
+    "ark": "cl010260664",
+    "inv": "CA 295",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古希腊与罗马时期",
+      "Greek and Roman antiquities"
+    ],
+    "date": [
+      "公元前 600 年",
+      "600 BC"
+    ],
+    "title": [
+      "双手抱头的哀悼女子",
+      "Mourner with Her Hands on Her Head"
+    ],
+    "description": [
+      "女子举起双臂，双手放在头顶。手臂弯成的两道弧线衬着圆筒形的黑色长裙。约公元前 600 年，塔纳格拉的工匠用陶轮做出身体，另用模具制作头部，再手塑双臂，组合成这个哀悼的姿势。",
+      "The woman raises both hands to her head. Her arms form two arcs above a cylindrical black dress. Around 600 BC a maker at Tanagra turned the body on a wheel, formed the head in a mould and modelled the arms by hand to create this gesture of mourning."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000260664/0000824898_OG.JPG",
+    "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      393,
+      650
+    ],
+    "measuredCm": [
+      {
+        "height": 18.5,
+        "width": 8.5,
+        "depth": 6.7
+      }
+    ],
+    "height": 0.185,
+    "width": 0.085,
+    "depth": 0.067
+  },
+  {
+    "id": 2013,
+    "n": "648",
+    "ark": "cl010280696",
+    "inv": "MNB 585",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古希腊与罗马时期",
+      "Greek and Roman antiquities"
+    ],
+    "date": [
+      "公元前 325 至 300 年",
+      "325–300 BC"
+    ],
+    "title": [
+      "裹披衣的塔纳格拉女子",
+      "Draped Woman from Tanagra"
+    ],
+    "description": [
+      "女子将披衣紧裹在身上，衣褶斜穿过胸前，露出下方长衣垂直的细褶。放大看，披衣上的紫色和长衣上的黄色还留下极浅的痕迹。翻到背面，可以看到陶工在俑背留下的方形排气孔。",
+      "The woman draws her mantle tightly around her. Diagonal folds across the chest give way to the fine vertical pleats of the tunic below. Faint traces of purple survive on the mantle and yellow on the tunic. A view from behind reveals a square vent made by the potter."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000280696/0000623571_OG.JPG",
+    "credit": "© 2009 Musée du Louvre, Dist. GrandPalaisRmn / Anne Chauvet",
+    "pixels": [
+      979,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 29.0,
+        "width": 14.2,
+        "depth": 8.0
+      }
+    ],
+    "height": 0.29,
+    "width": 0.142,
+    "depth": 0.08
+  }
+]

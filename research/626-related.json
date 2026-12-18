@@ -1,0 +1,304 @@
+[
+  {
+    "arkId": "cl010113548",
+    "url": "https://collections.louvre.fr/ark:/53355/cl010113548",
+    "modified ": "2026-08-11",
+    "objectNumber": [
+      {
+        "value": "OA 5497 1",
+        "type": "Numéro principal"
+      }
+    ],
+    "title": "Vase, d'une paire (avec OA 5497 2)",
+    "currentLocation": "Sully, [OArt] Salle 626 - David, Pierre et Michel David-Weill",
+    "room": "Salle 626, Aile Aile Sully, Niveau 1",
+    "description": "Vase ovoïde en porcelaine céladon de Chine, à décor d'arbustes fleuris. Au goulot orné de lambrequins à guirlandes de perles, sont fixées deux anses formées chacune d'une figure féminine égyptienne, le buste terminé par deux larges rinceaux feuillagés qui se prolongent sur le haut de la panse, le tout en bronze ciselé et doré. Culot orné de feuilles et de fleurons alternés, également découpés et ciselés en bronze. Piédouche circulaire, avec rinceaux à pampres et à torches enflammées, et avec bordure de feuilles.",
+    "relatedWork": [
+      {
+        "objectUrl": "https://collections.louvre.fr/ark:/53355/cl010114296",
+        "type": "Ensemble"
+      },
+      {
+        "objectUrl": "https://collections.louvre.fr/ark:/53355/cl010114787",
+        "type": "Ensemble"
+      }
+    ],
+    "dimension": [
+      {
+        "type": "Hauteur",
+        "value": "57",
+        "displayDimension": "57 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 1,
+        "note": ""
+      },
+      {
+        "type": "Largeur",
+        "value": "26,6",
+        "displayDimension": "26,6 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 2,
+        "note": ""
+      },
+      {
+        "type": "Diamètre",
+        "value": "14,8",
+        "displayDimension": "14,8 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 4,
+        "note": ""
+      },
+      {
+        "type": "Diamètre",
+        "value": "14,8",
+        "displayDimension": "14,8 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 12,
+        "note": ""
+      }
+    ],
+    "plateCount": 2
+  },
+  {
+    "arkId": "cl010114787",
+    "url": "https://collections.louvre.fr/ark:/53355/cl010114787",
+    "modified ": "2026-08-11",
+    "objectNumber": [
+      {
+        "value": "OA 5497 2",
+        "type": "Numéro principal"
+      }
+    ],
+    "title": "Vase, d'une paire (avec OA 5497 1)",
+    "currentLocation": "Sully, [OArt] Salle 626 - David, Pierre et Michel David-Weill",
+    "room": "Salle 626, Aile Aile Sully, Niveau 1",
+    "description": "Vase ovoïde en porcelaine céladon de Chine, à décor d'arbustes fleuris. Au goulot orné de lambrequins à guirlandes de perles, sont fixées deux anses formées chacune d'une figure féminine égyptienne, le buste terminé par deux larges rinceaux feuillagés qui se prolongent sur le haut de la panse, le tout en bronze ciselé et doré. Culot orné de feuilles et de fleurons alternés, également découpés et ciselés en bronze. Piédouche circulaire, avec rinceaux à pampres et à torches enflammées, et avec bordure de feuilles.",
+    "relatedWork": [
+      {
+        "objectUrl": "https://collections.louvre.fr/ark:/53355/cl010113548",
+        "type": "Ensemble"
+      },
+      {
+        "objectUrl": "https://collections.louvre.fr/ark:/53355/cl010114296",
+        "type": "Ensemble"
+      }
+    ],
+    "dimension": [
+      {
+        "type": "Hauteur",
+        "value": "57",
+        "displayDimension": "57 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 1,
+        "note": ""
+      },
+      {
+        "type": "Largeur",
+        "value": "26,6",
+        "displayDimension": "26,6 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 2,
+        "note": ""
+      },
+      {
+        "type": "Diamètre",
+        "value": "14,8",
+        "displayDimension": "14,8 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 4,
+        "note": ""
+      },
+      {
+        "type": "Diamètre",
+        "value": "14,8",
+        "displayDimension": "14,8 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 12,
+        "note": ""
+      }
+    ],
+    "plateCount": 0
+  },
+  {
+    "arkId": "cl010114296",
+    "url": "https://collections.louvre.fr/ark:/53355/cl010114296",
+    "modified ": "2026-08-11",
+    "objectNumber": [
+      {
+        "value": "OA 5213",
+        "type": "Numéro principal"
+      }
+    ],
+    "title": "Vase",
+    "currentLocation": "non exposé",
+    "room": "",
+    "description": "Vase ovoïde en porcelaine céladon de Chine, à décor d'arbustes fleuris. Au goulot orné de lambrequins à guirlandes de perles, sont fixées deux anses formées chacune d'une figure féminine égyptienne, le buste terminé par deux larges rinceaux feuillagés qui se prolongent sur le haut de la panse, le tout en bronze ciselé et doré. Culot orné de feuilles et de fleurons alternés, également découpés et ciselés en bronze. Piédouche circulaire, avec rinceaux à pampres et à torches enflammées, et avec bordure de feuilles.",
+    "relatedWork": [
+      {
+        "objectUrl": "https://collections.louvre.fr/ark:/53355/cl010113548",
+        "type": "Ensemble"
+      },
+      {
+        "objectUrl": "https://collections.louvre.fr/ark:/53355/cl010114787",
+        "type": "Ensemble"
+      }
+    ],
+    "dimension": [
+      {
+        "type": "Hauteur",
+        "value": "56",
+        "displayDimension": "56 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 1,
+        "note": ""
+      },
+      {
+        "type": "Largeur",
+        "value": "30",
+        "displayDimension": "30 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 2,
+        "note": ""
+      },
+      {
+        "type": "Profondeur",
+        "value": "26",
+        "displayDimension": "26 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 3,
+        "note": ""
+      },
+      {
+        "type": "Diamètre",
+        "value": "15",
+        "displayDimension": "15 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 4,
+        "note": ""
+      },
+      {
+        "type": "Diamètre",
+        "value": "15",
+        "displayDimension": "15 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 12,
+        "note": ""
+      }
+    ],
+    "plateCount": 3
+  },
+  {
+    "arkId": "cl010098604",
+    "url": "https://collections.louvre.fr/ark:/53355/cl010098604",
+    "modified ": "2026-02-13",
+    "objectNumber": [
+      {
+        "value": "OA 5270 1",
+        "type": "Numéro principal"
+      }
+    ],
+    "title": "Vase , d'une paire (OA 5270 2)",
+    "currentLocation": "Sully, [OArt] Salle 626 - David, Pierre et Michel David-Weill",
+    "room": "Salle 626, Aile Aile Sully, Niveau 1",
+    "description": "Vase ovoïde en marbre serpentin, monture en bronze ciselé et doré, pied rond à rangs de perles, anses à serpents enroulés",
+    "relatedWork": [],
+    "dimension": [
+      {
+        "type": "Hauteur",
+        "value": "59",
+        "displayDimension": "59 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 1,
+        "note": ""
+      },
+      {
+        "type": "Largeur",
+        "value": "38,5",
+        "displayDimension": "38,5 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 2,
+        "note": ""
+      }
+    ],
+    "plateCount": 6
+  },
+  {
+    "arkId": "cl010114662",
+    "url": "https://collections.louvre.fr/ark:/53355/cl010114662",
+    "modified ": "2026-08-11",
+    "objectNumber": [
+      {
+        "value": "OA 6525",
+        "type": "Numéro principal"
+      }
+    ],
+    "title": "Pendule à cadran tournant aux trois Grâces",
+    "currentLocation": "Sully, [OArt] Salle 626 - David, Pierre et Michel David-Weill",
+    "room": "Salle 626, Aile Aile Sully, Niveau 1",
+    "description": "Pendule à cadran tournant en marbre blanc, les trois Grâces debout autour d'un fût de colonne soutiennent une urne formant pendule, base ornée de quatre bas-reliefs",
+    "relatedWork": [],
+    "dimension": [
+      {
+        "type": "Hauteur",
+        "value": "80",
+        "displayDimension": "80 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 1,
+        "note": ""
+      },
+      {
+        "type": "Largeur",
+        "value": "38",
+        "displayDimension": "38 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 2,
+        "note": ""
+      },
+      {
+        "type": "Profondeur",
+        "value": "28",
+        "displayDimension": "28 cm",
+        "unit": "cm",
+        "anteriorPrecision": "",
+        "posteriorPrecision": "",
+        "tri": 3,
+        "note": ""
+      }
+    ],
+    "plateCount": 4
+  }
+]

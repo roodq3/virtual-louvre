@@ -1,0 +1,293 @@
+[
+  {
+    "id": 1753,
+    "n": "333",
+    "ark": "cl010009692",
+    "inv": "N 55",
+    "width": 0.46,
+    "height": 0.777,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "图特摩斯三世时期",
+      "Reign of Thutmose III"
+    ],
+    "title": [
+      "翁苏与妻子坐像",
+      "Seated couple, Unsu and his wife"
+    ],
+    "description": [
+      "为阿蒙神庙核算谷物的书记员翁苏与妻子挽臂并坐。石座背板上，两只乌加特眼分列申环两侧。像上还刻有奉献祭品的祷文。",
+      "Unsu, a scribe who kept grain accounts for Amun, sits arm in arm with his wife. Two wedjat eyes flank a shen ring on the back slab. The hieroglyphs include an offering formula."
+    ],
+    "medium": [
+      "砂岩",
+      "Sandstone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000009692/0000075944_OG.JPG",
+    "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 77.7,
+        "width": 46.0,
+        "depth": 42.5
+      }
+    ],
+    "depth": 0.425
+  },
+  {
+    "id": 1754,
+    "n": "333",
+    "ark": "cl010003415",
+    "inv": "E 7833",
+    "width": 0.295,
+    "height": 0.265,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "阿玛西斯时期",
+      "Reign of Amasis"
+    ],
+    "title": [
+      "租用役畜的契约",
+      "Contract for hiring a team of animals"
+    ],
+    "description": [
+      "在阿玛西斯统治时期，人们也用书面契约租用成组的役畜。正面写有租约，证人的名字记在背面。",
+      "In the reign of Amasis a written contract could cover the hire of a team of draught animals. The terms appear on the front and the witnesses’ names on the back."
+    ],
+    "medium": [
+      "纸莎草、墨",
+      "Papyrus and ink"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000003415/0000059664_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1326
+    ],
+    "measuredCm": [
+      {
+        "height": 26.5,
+        "length": 29.5
+      }
+    ]
+  },
+  {
+    "id": 1755,
+    "n": "333",
+    "ark": "cl010002686",
+    "inv": "E 7837",
+    "width": 0.29,
+    "height": 0.28,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "阿玛西斯时期",
+      "Reign of Amasis"
+    ],
+    "title": [
+      "附证人名单的田地租约",
+      "Field lease with a list of witnesses"
+    ],
+    "description": [
+      "这张纸莎草的两面各有用途。正面用世俗体写下田地租约，背面列出见证这笔交易的人。",
+      "The two sides of this papyrus serve different purposes. A field lease in Demotic occupies the front, while the back lists witnesses to the transaction."
+    ],
+    "medium": [
+      "纸莎草、墨",
+      "Papyrus and ink"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000002686/0000059662_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1406
+    ],
+    "measuredCm": [
+      {
+        "height": 28.0,
+        "length": 29.0
+      }
+    ]
+  },
+  {
+    "id": 1756,
+    "n": "333",
+    "ark": "cl010002685",
+    "inv": "E 7836",
+    "width": 0.24,
+    "height": 0.27,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "阿玛西斯时期",
+      "Reign of Amasis"
+    ],
+    "title": [
+      "田地分成租约",
+      "Sharecropping agreement"
+    ],
+    "description": [
+      "十一行世俗体文字写在纸莎草上，记录了阿玛西斯统治时的一份分成租约。佃农以收获的一部分支付地租。",
+      "Eleven lines of Demotic on papyrus record a sharecropping agreement from the reign of Amasis. The rent took the form of a share of the harvest."
+    ],
+    "medium": [
+      "纸莎草、墨",
+      "Papyrus and ink"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000002685/0000059666_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1367,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 27.0,
+        "length": 24.0
+      }
+    ]
+  },
+  {
+    "id": 1757,
+    "n": "333",
+    "ark": "cl010003134",
+    "inv": "E 3228 B",
+    "width": 0.44,
+    "height": 0.235,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "塔哈尔卡时期",
+      "Reign of Taharqa"
+    ],
+    "title": [
+      "谷物借贷契约",
+      "Grain loan agreement"
+    ],
+    "description": [
+      "两栏文字记录了塔哈尔卡在位时的一次谷物借贷。契约开头已经缺失，余文采用一种称作异常僧侣体的草书。",
+      "Two columns record a loan of grain in the reign of Taharqa. The opening is lost. The remaining text uses the cursive script known as Abnormal Hieratic."
+    ],
+    "medium": [
+      "纸莎草、墨",
+      "Papyrus and ink"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000003134/0000059661_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      854
+    ],
+    "measuredCm": [
+      {
+        "height": 23.5,
+        "length": 44.0
+      }
+    ]
+  },
+  {
+    "id": 1758,
+    "n": "333",
+    "ark": "cl010003433",
+    "inv": "E 3226",
+    "width": 4.45,
+    "height": 0.17,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "图特摩斯三世时期",
+      "Reign of Thutmose III"
+    ],
+    "title": [
+      "谷物换椰枣账簿",
+      "Accounts of grain exchanged for dates"
+    ],
+    "description": [
+      "这卷纸莎草长约四米半，正反两面都写有僧侣体文字。账目记录图特摩斯三世时期用谷物换取椰枣的交易。",
+      "Nearly four and a half metres long, this roll bears Hieratic writing on both sides. Its accounts record exchanges of grain for dates in the reign of Thutmose III."
+    ],
+    "medium": [
+      "纸莎草、墨",
+      "Papyrus and ink"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000003433/0000874047_OG.JPG",
+    "credit": "© 2018 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1500,
+      226
+    ],
+    "measuredCm": [
+      {
+        "height": 17.0,
+        "length": 445.0
+      }
+    ]
+  },
+  {
+    "id": 1759,
+    "n": "333",
+    "ark": "cl010077681",
+    "inv": "E 10958 A",
+    "width": 4.83,
+    "height": 4.32,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第五王朝",
+      "Dynasty 5"
+    ],
+    "title": [
+      "阿赫特霍特普墓祭室",
+      "Chapel of the mastaba of Akhethotep"
+    ],
+    "description": [
+      "石灰岩祭室的尽头刻着假门，供死者在生者与死者的世界之间往来。入口左侧的浮雕描绘了呈交账目的场景，墓主的形象远大于身边的人物。",
+      "A false door on the back wall of this limestone chapel provided a passage for the dead between worlds. A relief to the left of the entrance shows the presentation of accounts, with the tomb owner on a much larger scale than the surrounding figures."
+    ],
+    "medium": [
+      "彩绘石灰岩浮雕",
+      "Painted limestone relief"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000077681/0001122866_OG.JPG",
+    "credit": "© 2021 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "pixels": [
+      1500,
+      1236
+    ],
+    "measuredCm": [
+      {
+        "height": 432.0,
+        "length": 483.0,
+        "width": 380.0
+      }
+    ],
+    "depth": 3.8
+  }
+]

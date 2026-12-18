@@ -1,0 +1,260 @@
+[
+  {
+    "id": 1727,
+    "n": "344",
+    "ark": "cl010279208",
+    "inv": "MR 285",
+    "width": 0.62,
+    "height": 2.12,
+    "depth": 0.6,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "意大利",
+      "Italy"
+    ],
+    "date": [
+      "公元 1 至 2 世纪",
+      "1st–2nd century AD"
+    ],
+    "title": [
+      "戴项链的密涅瓦",
+      "Minerva with a necklace"
+    ],
+    "description": [
+      "一圈细小的珠子贴着女神的颈根。往下看，蛇纹围绕神盾衣上的戈耳工头像，腰间的两条蛇又彼此交缠。竖直的衣褶从腰带下方展开，一直落到凉鞋旁。",
+      "A strand of beads circles the goddess’s neck. Serpents edge the aegis around the Gorgon’s head, and another pair coils together at her waist. Below the belt, long folds fall straight to her sandals."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000279208/0001031403_OG.JPG",
+    "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      697,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 212.0,
+        "width": 62.0,
+        "depth": 60.0
+      }
+    ]
+  },
+  {
+    "id": 1728,
+    "n": "344",
+    "ark": "cl010276164",
+    "inv": "MR 200",
+    "width": 0.57,
+    "height": 1.48,
+    "depth": 0.28,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "意大利",
+      "Italy"
+    ],
+    "date": [
+      "公元 1 至 25 年",
+      "AD 1–25"
+    ],
+    "title": [
+      "雅典娜，取自《雅典娜与马耳叙阿斯》群像类型",
+      "Athena of the Athena and Marsyas type"
+    ],
+    "description": [
+      "雅典娜的长衣在腰间束起，上身翻折的一层遮住了腰带。细密的衣褶在一条腿前垂直落下，另一边的布料却顺着屈膝隆起。即使头和双臂已残缺，仍可由此看出身体重心的转移。",
+      "Athena’s peplos folds back over her belt. The pleats fall straight over one leg and bend around the other knee. The shift of weight is still clear even though the head and much of both arms are lost."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276164/0000620835_OG.JPG",
+    "credit": "© 2006 Musée du Louvre, Dist. GrandPalaisRmn / Daniel Lebée/Carine Deambrosis",
+    "pixels": [
+      1458,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 148.0,
+        "width": 57.0,
+        "depth": 28.0
+      }
+    ]
+  },
+  {
+    "id": 1729,
+    "n": "344",
+    "ark": "cl010276836",
+    "inv": "MNC 2332",
+    "width": 0.21,
+    "height": 0.4,
+    "depth": 0.23,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "罗马",
+      "Rome"
+    ],
+    "date": [
+      "公元 125 至 175 年",
+      "AD 125–175"
+    ],
+    "title": [
+      "戴盔的雅典娜头像",
+      "Head of Athena in a helmet"
+    ],
+    "description": [
+      "雅典娜的长发从盔沿下露出，在面颊两侧卷成发绺。头盔上的浮雕只剩下局部，仍可辨认两匹翼马的后身和狮身人面兽的一只爪。",
+      "Long curls escape from beneath Athena’s helmet and frame her cheeks. Fragments of the relief on the helmet preserve the hindquarters of two winged horses and a single paw of a sphinx."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276836/0000827961_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 40.0,
+        "width": 21.0,
+        "depth": 23.0
+      }
+    ]
+  },
+  {
+    "id": 1730,
+    "n": "344",
+    "ark": "cl010279143",
+    "inv": "MNB 2031",
+    "width": 0.52,
+    "height": 1.4,
+    "depth": 0.38,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "阿提卡",
+      "Attica"
+    ],
+    "date": [
+      "公元 2 世纪",
+      "2nd century AD"
+    ],
+    "title": [
+      "手捧圆匣的雅典娜",
+      "Athena with a cista"
+    ],
+    "description": [
+      "女神身穿长衣，胸前的神盾衣以蛇和戈耳工头像为饰。她所持的圆匣里也藏着一条蛇。雕像曾在颈部断裂，头部后来重新接回。",
+      "Athena wears a peplos and an aegis decorated with serpents and a Gorgon’s head. A further snake hides inside the round container known as a cista. A break at the neck shows where the head was reattached."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000279143/0001044858_OG.JPG",
+    "credit": "© 2021 Musée du Louvre, Dist. GrandPalaisRmn / Anne Chauvet",
+    "pixels": [
+      792,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 140.0,
+        "width": 52.0,
+        "thickness": 38.0
+      }
+    ]
+  },
+  {
+    "id": 1731,
+    "n": "344",
+    "ark": "cl010277033",
+    "inv": "MR 282",
+    "width": 1.24,
+    "height": 2.21,
+    "depth": 0.95,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "可能出自意大利",
+      "Possibly Italy"
+    ],
+    "date": [
+      "公元 1 至 2 世纪",
+      "1st–2nd century AD"
+    ],
+    "title": [
+      "密涅瓦",
+      "Minerva"
+    ],
+    "description": [
+      "密涅瓦一臂高举，另一臂向外伸展。披风从肩部斜穿身体，与长衣垂直的褶纹交错。今天所见的头部和身躯原本属于不同的雕像，后来才组合成这个形象。",
+      "Minerva raises one arm and extends the other. The diagonal sweep of her mantle cuts across the vertical folds of her tunic. The helmeted head and the body originally belonged to different statues and were joined in a later restoration."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277033/0000615914_OG.JPG",
+    "credit": "© 2016 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1127,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 221.0,
+        "width": 124.0,
+        "thickness": 95.0
+      }
+    ]
+  },
+  {
+    "id": 1732,
+    "n": "344",
+    "ark": "cl010276847",
+    "inv": "MND 990",
+    "width": 1.24,
+    "height": 2.62,
+    "depth": 0.7,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "可能出自罗马",
+      "Possibly Rome"
+    ],
+    "date": [
+      "可能为公元 1 至 2 世纪",
+      "Possibly 1st–2nd century AD"
+    ],
+    "title": [
+      "安格尔的密涅瓦",
+      "The Ingres Minerva"
+    ],
+    "description": [
+      "这尊高达 2.62 米的大理石像保留了层层相叠的服饰。贴身的袖衣外是束腰的长衣，披风从一侧垂下。头部与双臂已经失去，胸前神盾衣上的戈耳工头像仍可辨认。",
+      "Layers of clothing give this 2.62-metre marble figure its imposing silhouette. A belted peplos covers a sleeved tunic, and a mantle hangs down one side. The head and arms are lost, but the Gorgon’s face on the aegis survives."
+    ],
+    "medium": [
+      "大理石",
+      "Marble"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276847/0000621304_OG.JPG",
+    "credit": "© 2006 Musée du Louvre, Dist. GrandPalaisRmn / Daniel Lebée/Carine Deambrosis",
+    "pixels": [
+      1457,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 262.0,
+        "width": 124.0,
+        "depth": 70.0
+      }
+    ]
+  }
+]

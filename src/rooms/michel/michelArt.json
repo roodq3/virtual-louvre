@@ -1,0 +1,421 @@
+[
+  {
+    "id": 1432,
+    "ark": "cl010092855",
+    "inv": "RF 204",
+    "n": "403",
+    "artist": ["彼得罗·达·罗", "Pietro da Rho"],
+    "date": ["1490–1500", "1490–1500"],
+    "medium": ["大理石、蛇纹石与石灰石", "Marble, serpentinite and limestone"],
+    "title": ["克雷莫纳斯坦加宫门楼", "Portal of Palazzo Stanga, Cremona"],
+    "description": [
+      "这座大理石门楼原属意大利克雷莫纳的一座宫殿。雕刻沿门洞两侧向上延伸，建筑本身成为装饰的骨架。",
+      "The marble portal once formed the entrance to a palace in Cremona. Carving rises along the sides of the opening, following the architectural structure."
+    ],
+    "pixels": [1084, 1500],
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092855/0000257165_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 7.1,
+    "width": 5.48,
+    "depth": 1.09
+  },
+  {
+    "id": 1433,
+    "ark": "cl010092351",
+    "inv": "MR 3259",
+    "n": "403",
+    "artist": ["意大利北部", "Northern Italy"],
+    "date": ["1525–1550 / 1600–1615", "1525–1550 / 1600–1615"],
+    "medium": ["青铜", "Bronze"],
+    "title": ["赫拉克勒斯与九头蛇", "Hercules and the Hydra"],
+    "description": [
+      "英雄面对一只被斩去头颅后又会长出新头的怪物。这件青铜作品曾陈设在吕埃伊城堡。",
+      "The bronze shows the hero confronting a monster whose severed heads grew back. It once stood at the Château de Rueil."
+    ],
+    "pixels": [740, 1500],
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092351/0001307718_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 2.175,
+    "width": 1.41,
+    "depth": 1.12
+  },
+  {
+    "id": 1434,
+    "ark": "cl010092352",
+    "inv": "MR 3261",
+    "n": "403",
+    "artist": ["意大利", "Italy"],
+    "date": ["约 1535–1545", "c. 1535–1545"],
+    "medium": ["棕色包浆青铜", "Bronze with brown patina"],
+    "title": ["阿波罗战胜巨蛇皮同", "Apollo Victorious over Python"],
+    "description": [
+      "青铜表面的棕色包浆衬托出阿波罗的身形。传说他在德尔斐击败巨蛇，成为当地神谕的主人。",
+      "A brown patina covers the bronze. In the myth Apollo defeats Python at Delphi and takes possession of its oracle."
+    ],
+    "pixels": [1000, 1500],
+    "credit": "© 2007 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092352/0000259421_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 2.085,
+    "width": 0.72,
+    "depth": 0.88
+  },
+  {
+    "id": 1435,
+    "ark": "cl010092137",
+    "inv": "MR 2096",
+    "n": "403",
+    "artist": ["乔瓦尼·弗朗切斯科·苏西尼", "Giovanni Francesco Susini"],
+    "date": ["1600–1650", "1600–1650"],
+    "medium": ["大理石", "Marble"],
+    "title": ["酒神与小萨堤尔", "Bacchus and a Young Satyr"],
+    "description": [
+      "这件大理石群像沿用米开朗基罗的构图。小萨堤尔站在酒神身旁，使两个不同尺度的形体构成一组。",
+      "The marble follows a composition by Michelangelo. The young satyr beside Bacchus brings two figures of different scales into one group."
+    ],
+    "pixels": [1126, 1500],
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092137/0001201968_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.17,
+    "width": 0.5,
+    "depth": 0.45
+  },
+  {
+    "id": 1436,
+    "ark": "cl010093970",
+    "inv": "RF 1623",
+    "n": "403",
+    "artist": ["皮耶里诺·达·芬奇", "Pierino da Vinci"],
+    "date": ["约 1547–1548", "c. 1547–1548"],
+    "medium": ["大理石", "Marble"],
+    "title": ["年轻的河神与三个孩子", "Young River God with Three Children"],
+    "description": [
+      "年轻的河神与三个孩子组成群像。据瓦萨里记述，皮耶里诺·达·芬奇约在1547至1548年间于比萨完成此作。",
+      "Three children accompany the youthful river god. Vasari records that Pierino da Vinci made the group in Pisa around 1547–48."
+    ],
+    "pixels": [1088, 1500],
+    "credit": "© 2019 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000093970/0000939941_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.36,
+    "width": 0.55,
+    "depth": 0.41
+  },
+  {
+    "id": 1437,
+    "ark": "cl010092359",
+    "inv": "MR 3270",
+    "n": "403",
+    "artist": ["阿德里安·德·弗里斯", "Adriaen de Vries"],
+    "date": ["1593", "1593"],
+    "medium": ["青铜", "Bronze"],
+    "title": ["墨丘利带走普绪刻", "Mercury Carrying Psyche Away"],
+    "description": [
+      "飞行中的神使带着普绪刻离开人间。这件青铜群像于1593年在布拉格为皇帝鲁道夫二世铸造。",
+      "The messenger god carries Psyche away from the mortal world. This bronze group was cast in Prague in 1593 for Emperor Rudolf II."
+    ],
+    "pixels": [1125, 1500],
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092359/0001279216_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 2.15,
+    "width": 0.92,
+    "depth": 0.72
+  },
+  {
+    "id": 1438,
+    "ark": "cl010092360",
+    "inv": "MR 3271",
+    "n": "403",
+    "artist": ["詹博洛尼亚", "Giambologna"],
+    "date": ["1574–1700", "1574–1700"],
+    "medium": ["青铜", "Bronze"],
+    "title": ["墨丘利", "Mercury"],
+    "description": [
+      "詹博洛尼亚以飞驰的姿态表现往来于诸神和人间的信使。青铜的强度使身体可以轻盈地伸展开来。",
+      "Giambologna presents the messenger who travels between gods and mortals in swift motion. The strength of bronze allows the body to extend with apparent lightness."
+    ],
+    "pixels": [1001, 1500],
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092360/0000257230_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.69,
+    "width": 0.54,
+    "depth": 1.1
+  },
+  {
+    "id": 1439,
+    "ark": "cl010092547",
+    "inv": "N 15051",
+    "n": "403",
+    "artist": ["克里斯托福罗·斯塔蒂", "Cristoforo Stati"],
+    "date": ["1605", "1605"],
+    "medium": ["大理石", "Marble"],
+    "title": ["友谊", "Friendship"],
+    "description": [
+      "维尔吉尼奥·奥尔西尼把这件大理石纪念像献给一位身兼银行家与收藏家的友人。",
+      "Virginio Orsini dedicated this marble monument to a friend who was both a banker and an art collector."
+    ],
+    "pixels": [1014, 1500],
+    "credit": "© 2004 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092547/0000256263_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.935,
+    "width": 0.655,
+    "depth": 0.52
+  },
+  {
+    "id": 1440,
+    "ark": "cl010094106",
+    "inv": "RF 2012.01",
+    "n": "403",
+    "artist": ["弗朗切斯科·博南尼", "Francesco Bonanni"],
+    "date": ["1600–1700", "1600–1700"],
+    "medium": ["卡拉拉大理石", "Carrara marble"],
+    "title": ["沉睡的小爱神", "Sleeping Cupid"],
+    "description": [
+      "这尊卡拉拉大理石小爱神躺卧入睡。作品曾出现在列支敦士登亲王的维也纳画廊清单里。",
+      "The small Cupid lies asleep, carved in Carrara marble. The work appeared in an inventory of the Prince of Liechtenstein’s gallery in Vienna."
+    ],
+    "pixels": [768, 405],
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Harry Bréjat",
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000094106/0000573382_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 0.26,
+    "width": 0.68,
+    "depth": 0.4
+  },
+  {
+    "id": 1441,
+    "ark": "cl010095025",
+    "inv": "RF 3678",
+    "n": "403",
+    "artist": ["马尔坎托尼奥·普雷斯蒂纳里", "Marcantonio Prestinari"],
+    "date": ["1602", "1602"],
+    "medium": ["大理石", "Marble"],
+    "title": ["阿多尼斯", "Adonis"],
+    "description": [
+      "比罗·维斯孔蒂－博罗梅奥伯爵订制了这尊高2.6米的神话美少年雕像。石材来自坎多利亚。",
+      "Count Pirro Visconti-Borromeo commissioned this 2.6-metre figure of the beautiful youth of myth. It is carved from Candoglia marble."
+    ],
+    "pixels": [1080, 1500],
+    "credit": "© 2016 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000095025/0000606813_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 2.6,
+    "width": 0.8,
+    "depth": 0.7
+  },
+  {
+    "id": 1442,
+    "ark": "cl010095012",
+    "inv": "RF 3649",
+    "n": "403",
+    "artist": ["贾科莫·安东尼奥·蓬索内利", "Giacomo Antonio Ponsonelli"],
+    "date": ["1695–1700", "1695–1700"],
+    "medium": ["大理石与青铜", "Marble and bronze"],
+    "title": ["狄安娜与小座", "Diana on a Pedestal"],
+    "description": [
+      "这件作品将大理石与青铜组合在一起，可能在1695至1700年间为维也纳的一座花园宫殿而作。",
+      "The work combines marble and bronze. It may have been made around 1695–1700 for a garden palace in Vienna."
+    ],
+    "pixels": [1125, 1500],
+    "credit": "© 2023 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000095012/0001210926_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 0.792,
+    "width": 0.67,
+    "depth": 0.31
+  },
+  {
+    "id": 1443,
+    "ark": "cl010094893",
+    "inv": "RF 3088",
+    "n": "403",
+    "artist": ["安东尼奥·科拉迪尼", "Antonio Corradini"],
+    "date": ["1700–1800", "1700–1800"],
+    "medium": ["大理石", "Marble"],
+    "title": ["蒙纱女子，或为信德", "Veiled Woman, Possibly Faith"],
+    "description": [
+      "科拉迪尼把坚硬的大理石雕成轻纱覆面的效果。背面没有精雕，人物可能原本靠墙而立。",
+      "Corradini makes hard marble suggest a veil over a face. The uncarved back suggests that the figure was intended to stand against a wall."
+    ],
+    "pixels": [1125, 1500],
+    "credit": "© 2018 Musée du Louvre, Dist. GrandPalaisRmn / Anne Chauvet",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000094893/0000807038_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.38,
+    "width": 0.48,
+    "depth": 0.36
+  },
+  {
+    "id": 1444,
+    "ark": "cl010092091",
+    "inv": "MR 2676",
+    "n": "403",
+    "artist": ["阿戈斯蒂诺·佩纳", "Agostino Penna"],
+    "date": ["1700–1800", "1700–1800"],
+    "medium": ["大理石", "Marble"],
+    "title": ["角斗士", "Gladiators"],
+    "description": [
+      "这件高59厘米的大理石作品以古罗马竞技场为题，与同组的拳击手、摔跤手呼应。",
+      "The Roman arena supplies the subject of this 59-centimetre marble, a companion to the boxers and wrestlers."
+    ],
+    "pixels": [1000, 1500],
+    "credit": "© 1997 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092091/0000267658_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 0.59,
+    "width": 0.36,
+    "depth": 0.07
+  },
+  {
+    "id": 1445,
+    "ark": "cl010092090",
+    "inv": "MR 2675",
+    "n": "403",
+    "artist": ["阿戈斯蒂诺·佩纳", "Agostino Penna"],
+    "date": ["1700–1800", "1700–1800"],
+    "medium": ["大理石", "Marble"],
+    "title": ["拳击手", "Boxers"],
+    "description": [
+      "拳击是古代赛会的项目之一。这件大理石作品与表现摔跤手和角斗士的雕刻高度相仿。",
+      "Boxing was a contest at ancient games. This marble is close in scale to companion carvings of wrestlers and gladiators."
+    ],
+    "pixels": [1000, 1500],
+    "credit": "© 1997 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092090/0000267653_OG.JPG",
+    "lic": "Musée du Louvre",
+    "width": 0.6,
+    "diameter": 0.6,
+    "depth": 0.1
+  },
+  {
+    "id": 1446,
+    "ark": "cl010092089",
+    "inv": "MR 2674",
+    "n": "403",
+    "artist": ["阿戈斯蒂诺·佩纳", "Agostino Penna"],
+    "date": ["1796", "1796"],
+    "medium": ["大理石", "Marble"],
+    "title": ["摔跤手", "Wrestlers"],
+    "description": [
+      "在这组表现竞技的大理石雕刻中，两名摔跤手以彼此的身体为支点展开较量。",
+      "In this marble from a series of sporting subjects, the wrestlers use each other’s bodies as leverage."
+    ],
+    "pixels": [1000, 1500],
+    "credit": "© 1997 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092089/0000267655_OG.JPG",
+    "lic": "Musée du Louvre",
+    "width": 0.6,
+    "depth": 0.12
+  },
+  {
+    "id": 1447,
+    "ark": "cl010092088",
+    "inv": "MR 2673",
+    "n": "403",
+    "artist": ["阿戈斯蒂诺·佩纳", "Agostino Penna"],
+    "date": ["1796", "1796"],
+    "medium": ["大理石", "Marble"],
+    "title": ["滚木球者", "Ball Players"],
+    "description": [
+      "这件大理石作品将投球游戏与一组古典竞技题材联系起来。同组作品还表现摔跤与拳击。",
+      "A game of bowls joins a series of marble sporting subjects that also includes wrestling and boxing."
+    ],
+    "pixels": [1000, 1500],
+    "credit": "© 1997 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092088/0000267624_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 0.59,
+    "width": 0.37,
+    "depth": 0.06
+  },
+  {
+    "id": 1448,
+    "ark": "cl010095480",
+    "inv": "RF 4565",
+    "n": "403",
+    "artist": ["皮埃尔·艾蒂安·莫诺", "Pierre-Étienne Monnot"],
+    "date": ["约 1693", "c. 1693"],
+    "medium": ["陶土", "Terracotta"],
+    "title": ["被解除武装的小爱神", "The Cupids Disarmed"],
+    "description": [
+      "小爱神通常以弓箭激发爱情。这件陶塑却把他们失去这些标志性物件的情景变成一场游戏。",
+      "Cupids traditionally use bows and arrows to kindle love. This terracotta turns the loss of their familiar attributes into a playful scene."
+    ],
+    "pixels": [1500, 1000],
+    "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000095480/0000253881_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 0.595,
+    "width": 0.67,
+    "depth": 0.06
+  },
+  {
+    "id": 1449,
+    "ark": "cl010095481",
+    "inv": "RF 4566",
+    "n": "403",
+    "artist": ["皮埃尔·艾蒂安·莫诺", "Pierre-Étienne Monnot"],
+    "date": ["约 1693", "c. 1693"],
+    "medium": ["陶土", "Terracotta"],
+    "title": ["小爱神挽留阿多尼斯", "Adonis Restrained by Cupids"],
+    "description": [
+      "小爱神试图留住准备外出的阿多尼斯。熟悉神话的人会想到他在狩猎中丧生的结局。",
+      "The Cupids try to hold Adonis back. Their gesture foreshadows the young man’s death while hunting."
+    ],
+    "pixels": [1500, 1000],
+    "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000095481/0000253883_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 0.56,
+    "width": 0.68,
+    "depth": 0.08
+  },
+  {
+    "id": 1450,
+    "ark": "cl010095479",
+    "inv": "RF 4564",
+    "n": "403",
+    "artist": ["皮埃尔·艾蒂安·莫诺", "Pierre-Étienne Monnot"],
+    "date": ["约 1693", "c. 1693"],
+    "medium": ["陶土", "Terracotta"],
+    "title": ["休憩的维纳斯与伏尔甘", "Venus and Vulcan at Rest"],
+    "description": [
+      "莫诺用陶土表现爱神和火神相伴休憩。两位神祇的故事也出现在他同组的神话题材习作中。",
+      "Monnot models the goddess of love and the god of fire resting together. The terracotta belongs to a group of studies drawn from mythology."
+    ],
+    "pixels": [1500, 1000],
+    "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000095479/0000253878_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 0.572,
+    "width": 0.665,
+    "depth": 0.07
+  },
+  {
+    "id": 1451,
+    "ark": "cl010091113",
+    "inv": "ENT 2005.07",
+    "n": "403",
+    "artist": ["热那亚，意大利", "Genoa, Italy"],
+    "date": ["约 1700", "c. 1700"],
+    "medium": ["大理石", "Marble"],
+    "title": ["时间揭示真理", "Time Unveiling Truth"],
+    "description": [
+      "这件在热那亚创作的大理石作品把时间和真理化作人物，用揭开遮蔽的动作表现真相显露。",
+      "Made in Genoa, this marble gives human form to Time and Truth. The act of unveiling turns the discovery of truth into a visible gesture."
+    ],
+    "pixels": [944, 1500],
+    "credit": "© 2008 GrandPalaisRmn (musée du Louvre) / Thierry Le Mage",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000091113/0000328369_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 2.25,
+    "width": 1.22,
+    "depth": 1.0
+  }
+]

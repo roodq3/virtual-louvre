@@ -1,0 +1,241 @@
+{
+  "arkId": "cl010114787",
+  "url": "https://collections.louvre.fr/ark:/53355/cl010114787",
+  "modified ": "2026-08-11",
+  "title": "Vase, d'une paire (avec OA 5497 1)",
+  "titleComplement": "",
+  "denominationTitle": [
+    {
+      "type": "Titre",
+      "value": "Vase, d'une paire (avec OA 5497 1)"
+    }
+  ],
+  "displayDateCreated": "Epoque / période : époque Qianlong = Kien . Iung =  Kienlong = KianLong (1736-1795) (Chine->dynastie Qing (1644-1911))\r\n\r\nDate de création/fabrication : vers 1780 (monture) et vers 1736 - 1795 (vase)",
+  "currentLocation": "Sully, [OArt] Salle 626 - David, Pierre et Michel David-Weill",
+  "room": "Salle 626, Aile Aile Sully, Niveau 1",
+  "isMuseesNationauxRecuperation": false,
+  "dateCreated": [
+    {
+      "startYear": 1780,
+      "endYear": "",
+      "imprecision": "vers",
+      "text": "Fin du XVIIIe siècle",
+      "type": "Date de création/fabrication",
+      "doubt": ""
+    },
+    {
+      "startYear": 1736,
+      "endYear": 1795,
+      "imprecision": "vers",
+      "text": "2e tiers du XVIIIe siècle",
+      "type": "Date de création/fabrication",
+      "doubt": ""
+    }
+  ],
+  "creator": [
+    {
+      "label": "Gouthière, Pierre",
+      "attributionLevel": "Attribution actuelle",
+      "linkType": "",
+      "dates": [
+        {
+          "date": "1732",
+          "place": "Bar-sur-Aube",
+          "type": "date de naissance"
+        },
+        {
+          "date": "1813",
+          "place": "Paris",
+          "type": "date de mort"
+        }
+      ],
+      "creatorRole": "Sculpteur",
+      "authenticationType": "",
+      "doubt": "",
+      "attributedBy": "",
+      "attributedYear": "",
+      "wikidata": "Q2093498"
+    }
+  ],
+  "objectNumber": [
+    {
+      "value": "OA 5497 2",
+      "type": "Numéro principal"
+    }
+  ],
+  "collection": "Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes",
+  "printsDrawingsEntity": "",
+  "printsDrawingsCollection": "",
+  "objectType": "objets montés",
+  "originalObject": "",
+  "printState": "",
+  "description": "Vase ovoïde en porcelaine céladon de Chine, à décor d'arbustes fleuris. Au goulot orné de lambrequins à guirlandes de perles, sont fixées deux anses formées chacune d'une figure féminine égyptienne, le buste terminé par deux larges rinceaux feuillagés qui se prolongent sur le haut de la panse, le tout en bronze ciselé et doré. Culot orné de feuilles et de fleurons alternés, également découpés et ciselés en bronze. Piédouche circulaire, avec rinceaux à pampres et à torches enflammées, et avec bordure de feuilles.",
+  "inscriptions": "Inscription : \r ; TH couronné\r ; TU aevc fleur de lis 1091\r ; 5271/21907",
+  "namesAndTitles": "",
+  "onomastics": "",
+  "dimension": [
+    {
+      "type": "Hauteur",
+      "value": "57",
+      "displayDimension": "57 cm",
+      "unit": "cm",
+      "anteriorPrecision": "",
+      "posteriorPrecision": "",
+      "tri": 1,
+      "note": ""
+    },
+    {
+      "type": "Largeur",
+      "value": "26,6",
+      "displayDimension": "26,6 cm",
+      "unit": "cm",
+      "anteriorPrecision": "",
+      "posteriorPrecision": "",
+      "tri": 2,
+      "note": ""
+    },
+    {
+      "type": "Diamètre",
+      "value": "14,8",
+      "displayDimension": "14,8 cm",
+      "unit": "cm",
+      "anteriorPrecision": "",
+      "posteriorPrecision": "",
+      "tri": 4,
+      "note": ""
+    },
+    {
+      "type": "Diamètre",
+      "value": "14,8",
+      "displayDimension": "14,8 cm",
+      "unit": "cm",
+      "anteriorPrecision": "",
+      "posteriorPrecision": "",
+      "tri": 12,
+      "note": ""
+    }
+  ],
+  "shape": "",
+  "materialsAndTechniques": "Matériau : bronze (doré)\r\nMatériau : porcelaine\r\nTechnique : techniques métal (bronze d'ameublement)",
+  "placeOfCreation": "Chine (Asie->Asie orientale = Extrême Orient) ; Paris (France->Ile-de-France = Ile de France)",
+  "dateOfDiscovery": "",
+  "placeOfDiscovery": "",
+  "provenance": "",
+  "historicalContext": [],
+  "objectHistory": "Collections de Mesdames Adélaïde (1732-1800) et Victoire (1733-1799) au château de Bellevue ; envoyé au palais des Tuileries au XIXe siècle ; déposé au musée du Louvre par décision de la commission de la liste civile et du domaine privé, le 12/09/1870",
+  "jabachInventory": "",
+  "napoleonInventory": "",
+  "previousOwner": [
+    {
+      "value": "Mme Adélaïde Eugènie Louise de France",
+      "note": "",
+      "role": ""
+    },
+    {
+      "value": "Princesse Victoire-Louise-Marie-Thérèse de France",
+      "note": "",
+      "role": ""
+    },
+    {
+      "value": "Mobilier national (ancien Garde Meuble)",
+      "note": "",
+      "role": ""
+    }
+  ],
+  "acquisitionDetails": [
+    {
+      "mode": "versement",
+      "doubt": "",
+      "dates": [
+        {
+          "type": "date d'arrivée au Musée",
+          "value": "1870",
+          "startYear": 1870,
+          "endYear": 1870
+        },
+        {
+          "type": "date de comité/commission",
+          "value": "12/09/1870",
+          "startYear": 1870,
+          "endYear": 1870
+        }
+      ]
+    }
+  ],
+  "ownedBy": "Etat",
+  "heldBy": "Musée du Louvre, Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes",
+  "longTermLoanTo": "",
+  "index": {
+    "Mode d'acquisition": [
+      {
+        "value": "versement"
+      }
+    ],
+    "period": [
+      {
+        "value": "époque Qianlong = Kien . Iung =  Kienlong = KianLong (1736-1795)"
+      }
+    ],
+    "place": [
+      {
+        "value": "Chine"
+      },
+      {
+        "value": "Paris"
+      }
+    ],
+    "objectType": [
+      {
+        "value": "objets montés"
+      }
+    ]
+  },
+  "bibliography": [
+    {
+      "bibliographyRef": "Caron, Mathieu, Du Palais au Musée. Le Garde-Meuble et l'invention du mobilier historique au XIXe siècle, Dijon, Mobilier National / Editions Faton, 2021",
+      "bibliographyDate": "2021",
+      "bibliographyDetail": "p. 276, et historique note 425 p. 330",
+      "comparison": false
+    },
+    {
+      "bibliographyRef": "Durand, Jannic ; Bimbenet-Privat, Michèle ; Frédéric Dassas ; Bascou, Marc ; Brouzet, David ; Demetrescu, Calin ; Loire, Stéphane ; Martinez, Jean-Luc ; Sahut, Marie-Catherine ; Dantan, Marie-Elsa ; Duclos, Cyril ; Fournery, Nicolas ; Laroche, Sophie ; Ribou, Marie-Hélène de ; Séret, Guillaume, Décors, mobilier et objets d'art du musée du Louvre, [Musée du Louvre, département des Objets d'art, Paris], Paris, Louvre éditions, 2014",
+      "bibliographyDate": "2014",
+      "bibliographyDetail": "p. 462, ill. p. 463, cat. 197",
+      "comparison": false
+    },
+    {
+      "bibliographyRef": "Alcouffe, Daniel ; Dion, Anne ; Mabille, Gérard, Les bronzes d'ameublement du Louvre, Dijon, Faton, 2004",
+      "bibliographyDate": "2004",
+      "bibliographyDetail": "n°115",
+      "comparison": false
+    },
+    {
+      "bibliographyRef": "Kjellberg, Pierre, Objets montés du Moyen Âge à nos jours, Paris, Les Éditions de l'Amateur, 2000",
+      "bibliographyDate": "2000",
+      "bibliographyDetail": "p. 107",
+      "comparison": false
+    }
+  ],
+  "exhibition": [
+    {
+      "value": "Fastes de la cour de France au XVIIIe siècle, Kobé (Japon), City Museum, 26/04/2008 - 06/07/2008, étape d'une exposition itinérante "
+    },
+    {
+      "value": "French may \"Paris 1730-1930\" : a taste of China, Hong Kong - Région administrative spéciale (Externe, Chine), Hong Kong Museum of Art, 11/04/2008 - 15/06/2008 "
+    },
+    {
+      "value": "Fastes de la cour de France au XVIIIe siècle, Tokyo (Japon), Metropolitan Museum of Art, 25/01/2008 - 06/04/2008, étape d'une exposition itinérante "
+    }
+  ],
+  "relatedWork": [
+    {
+      "objectUrl": "https://collections.louvre.fr/ark:/53355/cl010113548",
+      "type": "Ensemble"
+    },
+    {
+      "objectUrl": "https://collections.louvre.fr/ark:/53355/cl010114296",
+      "type": "Ensemble"
+    }
+  ],
+  "image": []
+}

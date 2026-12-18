@@ -1,0 +1,56 @@
+{
+  "cl010117422": [
+    {
+      "file": "cl010117422-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000117422/0000195452_OG.JPG",
+      "credit": "© 1990 GrandPalaisRmn (musée du Louvre) / Photographe inconnu",
+      "pixels": [
+        587,
+        935
+      ]
+    },
+    {
+      "file": "cl010117422-2",
+      "label": [
+        "馆藏图 3",
+        "Museum image 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000117422/0000195453_OG.JPG",
+      "credit": "© 1990 GrandPalaisRmn (musée du Louvre) / Photographe inconnu",
+      "pixels": [
+        587,
+        935
+      ]
+    },
+    {
+      "file": "cl010117422-3",
+      "label": [
+        "馆藏图 4",
+        "Museum image 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000117422/0000236429_OG.JPG",
+      "credit": "© Musée du Louvre",
+      "pixels": [
+        1044,
+        1500
+      ]
+    },
+    {
+      "file": "cl010117422-4",
+      "label": [
+        "馆藏图 5",
+        "Museum image 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000117422/0000236582_OG.JPG",
+      "credit": "© Musée du Louvre",
+      "pixels": [
+        1217,
+        1500
+      ]
+    }
+  ]
+}

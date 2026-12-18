@@ -1,0 +1,136 @@
+{
+  "cl010061350": [
+    {
+      "file": "cl010061350-1",
+      "label": [
+        "南侧弧顶",
+        "South cove"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061350/0000859172_OG.JPG",
+      "credit": "© 1966 GrandPalaisRmn (musée du Louvre) / RMN Agence photo",
+      "pixels": [
+        1500,
+        653
+      ]
+    },
+    {
+      "file": "cl010061350-2",
+      "label": [
+        "西侧弧顶",
+        "West cove"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061350/0000859173_OG.JPG",
+      "credit": "© 1966 GrandPalaisRmn (musée du Louvre) / RMN Agence photo",
+      "pixels": [
+        1500,
+        665
+      ]
+    },
+    {
+      "file": "cl010061350-3",
+      "label": [
+        "北侧弧顶",
+        "North cove"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000061350/0000859174_OG.JPG",
+      "credit": "© GrandPalaisRmn (musée du Louvre) / RMN Agence photo",
+      "pixels": [
+        1311,
+        547
+      ]
+    }
+  ],
+  "cl010065721": [
+    {
+      "file": "cl010065721-1",
+      "label": [
+        "灰调画 2",
+        "Grisaille 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065721/0000352751_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1156
+      ]
+    },
+    {
+      "file": "cl010065721-2",
+      "label": [
+        "灰调画 3",
+        "Grisaille 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065721/0000352753_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        607
+      ]
+    },
+    {
+      "file": "cl010065721-3",
+      "label": [
+        "灰调画 4",
+        "Grisaille 4"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000065721/0000352754_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        635,
+        287
+      ]
+    },
+    {
+      "file": "cl010065721-4",
+      "label": [
+        "灰调画 5",
+        "Grisaille 5"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065721/0000352755_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        599
+      ]
+    },
+    {
+      "file": "cl010065721-5",
+      "label": [
+        "灰调画 6",
+        "Grisaille 6"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065721/0000352756_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1017
+      ]
+    },
+    {
+      "file": "cl010065721-6",
+      "label": [
+        "灰调画 7",
+        "Grisaille 7"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065721/0000352757_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        1109
+      ]
+    },
+    {
+      "file": "cl010065721-7",
+      "label": [
+        "灰调画 8",
+        "Grisaille 8"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000065721/0000352759_OG.JPG",
+      "credit": "© 1996 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+      "pixels": [
+        1500,
+        722
+      ]
+    }
+  ]
+}

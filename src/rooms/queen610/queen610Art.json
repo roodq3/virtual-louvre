@@ -1,0 +1,1208 @@
+[
+  {
+    "id": 2244,
+    "n": "610",
+    "ark": "cl010100927",
+    "inv": "OA 10456",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "马蒂厄·克里亚尔",
+      "Mathieu Criaerd"
+    ],
+    "date": [
+      "约 1745 至 1750 年",
+      "c. 1745–1750"
+    ],
+    "medium": [
+      "中国漆、木、鎏金青铜、大理石",
+      "Chinese lacquer, wood, gilt bronze and marble"
+    ],
+    "title": [
+      "狩猎图中国漆面斗柜",
+      "Commode with a Chinese lacquer hunting scene"
+    ],
+    "description": [
+      "两层宽抽屉之间省去了横档，让骑马和步行的猎人穿过整幅弧形柜面。彩色中国漆板上的场景因此能从上到下连成一画。",
+      "No horizontal rail divides the two broad drawers. Across the curved front, riders and hunters on foot share a single landscape on a panel of polychrome Chinese lacquer."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000100927/0000247808_OG.JPG",
+    "credit": "© 2008 Musée du Louvre / Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes",
+    "pixels": [
+      1500,
+      1126
+    ],
+    "measuredCm": [
+      {
+        "height": 87.7,
+        "width": 148.8,
+        "depth": 64.5
+      }
+    ],
+    "height": 0.877,
+    "width": 1.4880000000000002,
+    "depth": 0.645
+  },
+  {
+    "id": 2245,
+    "n": "610",
+    "ark": "cl010111810",
+    "inv": "OA 7605",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "门讷西瓷厂、尼古拉－弗朗索瓦·戈龙",
+      "Mennecy manufactory, Nicolas-François Gauron"
+    ],
+    "date": [
+      "约 1750 年",
+      "c. 1750"
+    ],
+    "medium": [
+      "瓷、鎏金青铜",
+      "Porcelain and gilt bronze"
+    ],
+    "title": [
+      "双河神花卉座钟",
+      "Mantel clock with two river gods"
+    ],
+    "description": [
+      "金色树干托住圆柱形表壳，铜叶间缀着略施彩色的白瓷花。两尊白瓷河神斜倚在底座上，从侧面还能望见表壳内的机芯。",
+      "A golden trunk supports a cylindrical clock case. White porcelain blossoms touched with colour appear among bronze leaves. Two white river gods recline below, and the movement is visible through the case."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000111810/0000248595_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 68.0,
+        "width": 57.0,
+        "depth": 32.5
+      }
+    ],
+    "height": 0.68,
+    "width": 0.57,
+    "depth": 0.325
+  },
+  {
+    "id": 2246,
+    "n": "610",
+    "ark": "cl010113641",
+    "inv": "OA 8062",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "佚名",
+      "Unknown artist"
+    ],
+    "date": [
+      "约 1740 至 1745 年",
+      "c. 1740–1745"
+    ],
+    "medium": [
+      "瓷、鎏金青铜",
+      "Porcelain and gilt bronze"
+    ],
+    "title": [
+      "彩花环山水人物纹瓶",
+      "Vase with landscapes and floral wreaths"
+    ],
+    "description": [
+      "低圈足之上，细密的白瓷小花形成起伏的表面。两面椭圆形开光里绘着人物山水，彩色花环在画面与白色花地之间划出边界。",
+      "A low foot carries a surface encrusted with tiny white porcelain flowers. On each face, a wreath of coloured blossoms separates an oval painted landscape with figures from the surrounding white ground."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113641/0000252347_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 22.4,
+        "width": 18.0,
+        "depth": 14.0,
+        "diameter": 14.0
+      }
+    ],
+    "height": 0.22399999999999998,
+    "width": 0.18,
+    "depth": 0.14,
+    "diameter": 0.14
+  },
+  {
+    "id": 2247,
+    "n": "610",
+    "ark": "cl010104622",
+    "inv": "OA 8063",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "佚名",
+      "Unknown artist"
+    ],
+    "date": [
+      "约 1750 年",
+      "c. 1750"
+    ],
+    "medium": [
+      "瓷、鎏金青铜",
+      "Porcelain and gilt bronze"
+    ],
+    "title": [
+      "繁花地人物纹双耳瓶",
+      "Twin-handled vase with figure scenes"
+    ],
+    "description": [
+      "一朵朵细小的白花布满瓶身，在两面各留出一块椭圆画面。画中人物置身彩色山水，外围另绕一圈凸起的彩瓷花环。",
+      "Tiny white blossoms cover the vase except for an oval on each face. Painted figures inhabit colourful landscapes, each enclosed by a wreath of coloured flowers modelled in relief."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104622/0000252348_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 22.4,
+        "width": 18.0,
+        "depth": 14.0,
+        "diameter": 14.0
+      }
+    ],
+    "height": 0.22399999999999998,
+    "width": 0.18,
+    "depth": 0.14,
+    "diameter": 0.14
+  },
+  {
+    "id": 2248,
+    "n": "610",
+    "ark": "cl010101141",
+    "inv": "OA 11147",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂",
+      "Meissen manufactory"
+    ],
+    "date": [
+      "约 1735 年",
+      "c. 1735"
+    ],
+    "medium": [
+      "硬质瓷",
+      "Hard-paste porcelain"
+    ],
+    "title": [
+      "萨克森与波兰纹章五枝烛台",
+      "Five-light candelabrum with the arms of Saxony and Poland"
+    ],
+    "description": [
+      "女子抱着一只丰饶角，五枝烛臂从角口生出。四枝绕过身前，另一枝从臂下转向背后，在头顶展开一簇托着烛盘的叶片。",
+      "Five candle branches emerge from a cornucopia held by a woman. Four pass across her body. The fifth curves behind her and opens into a spray of leaves that supports a drip pan above her head."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000101141/0000252401_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 61.2,
+        "width": 36.5,
+        "depth": 27.5
+      }
+    ],
+    "height": 0.612,
+    "width": 0.365,
+    "depth": 0.275
+  },
+  {
+    "id": 2249,
+    "n": "610",
+    "ark": "cl010101142",
+    "inv": "OA 11148",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂",
+      "Meissen manufactory"
+    ],
+    "date": [
+      "约 1735 年",
+      "c. 1735"
+    ],
+    "medium": [
+      "硬质瓷",
+      "Hard-paste porcelain"
+    ],
+    "title": [
+      "丰饶角与女像五枝烛台",
+      "Five-light candelabrum with a cornucopia"
+    ],
+    "description": [
+      "枝叶之间露出女子的手臂和衣褶。她托住丰饶角，烛杯沿两侧升起。这对瓷烛台把萨克森和波兰的纹章融进了人物装饰。",
+      "The woman’s arms and the folds of her tunic appear between sprays of leaves. She supports a horn of plenty from which the lights rise. This pair of porcelain candelabra incorporates the arms of Saxony and Poland."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000101142/0000252402_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 61.2,
+        "width": 36.5,
+        "depth": 27.5
+      }
+    ],
+    "height": 0.612,
+    "width": 0.365,
+    "depth": 0.275
+  },
+  {
+    "id": 2250,
+    "n": "610",
+    "ark": "cl010114097",
+    "inv": "OA 12240 1",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "夏尔·弗朗索瓦·拉达特",
+      "Charles François Ladatte"
+    ],
+    "date": [
+      "约 1740 至 1750 年",
+      "c. 1740–1750"
+    ],
+    "medium": [
+      "鎏金青铜",
+      "Gilt bronze"
+    ],
+    "title": [
+      "海神尼普顿双臂壁灯",
+      "Two-light wall sconce with Neptune"
+    ],
+    "description": [
+      "年长的尼普顿蓄须戴冠，衣褶从上身向下收拢。两手举着高度不同的卷叶形灯臂，身体下方的装饰逐渐收成尖端。",
+      "The crowned and bearded Neptune holds two leafy branches at different heights. Drapery wraps around his torso and merges into the ornament that tapers to a point below."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000114097/0000245933_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Martine Beck-Coppola",
+    "pixels": [
+      1126,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 60.0,
+        "width": 45.0,
+        "depth": 21.0
+      }
+    ],
+    "height": 0.6,
+    "width": 0.45,
+    "depth": 0.21
+  },
+  {
+    "id": 2251,
+    "n": "610",
+    "ark": "cl010114098",
+    "inv": "OA 12240 2",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "夏尔·弗朗索瓦·拉达特",
+      "Charles François Ladatte"
+    ],
+    "date": [
+      "约 1740 至 1750 年",
+      "c. 1740–1750"
+    ],
+    "medium": [
+      "鎏金青铜",
+      "Gilt bronze"
+    ],
+    "title": [
+      "特里同双臂壁灯",
+      "Two-light wall sconce with Triton"
+    ],
+    "description": [
+      "年轻的海神特里同鼓起双颊，左右手分别托住一支卷叶灯臂。他与年长的尼普顿配成一对，面容和高低相反的灯枝使两件壁灯各有姿态。",
+      "The young sea god Triton puffs out his cheeks. Each hand holds a branch of curling leaves. His expression and the reversed heights of the branches distinguish him from his older companion, Neptune."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000114098/0000251725_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Martine Beck-Coppola",
+    "pixels": [
+      1500,
+      1126
+    ],
+    "measuredCm": [
+      {
+        "height": 60.0,
+        "width": 45.0,
+        "depth": 21.0
+      }
+    ],
+    "height": 0.6,
+    "width": 0.45,
+    "depth": 0.21
+  },
+  {
+    "id": 2252,
+    "n": "610",
+    "ark": "cl010113639",
+    "inv": "OA 8056",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂",
+      "Meissen manufactory"
+    ],
+    "date": [
+      "18 世纪",
+      "18th century"
+    ],
+    "medium": [
+      "硬质瓷",
+      "Hard-paste porcelain"
+    ],
+    "title": [
+      "四季之春",
+      "The Four Seasons, Spring"
+    ],
+    "description": [
+      "女子捧着一束花，浅蓝色披巾搭在左臂上。白衣和披巾都点缀着细小金花，手中鲜花的形状仿佛散落到了衣料上。",
+      "A woman carries a bouquet with a pale blue scarf draped over her left arm. Tiny gilt flowers ornament both the scarf and her white tunic, repeating the blossoms she holds."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113639/0001313634_OG.JPG",
+    "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Gabriel de Carvalho",
+    "pixels": [
+      1200,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 26.5,
+        "width": 16.5,
+        "depth": 9.0
+      }
+    ],
+    "height": 0.265,
+    "width": 0.165,
+    "depth": 0.09
+  },
+  {
+    "id": 2253,
+    "n": "610",
+    "ark": "cl010110091",
+    "inv": "OA 8059",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "约翰·约阿希姆·肯德勒、迈森瓷厂",
+      "Johann Joachim Kändler, Meissen manufactory"
+    ],
+    "date": [
+      "18 世纪",
+      "18th century"
+    ],
+    "medium": [
+      "硬质瓷",
+      "Hard-paste porcelain"
+    ],
+    "title": [
+      "四季之冬",
+      "The Four Seasons, Winter"
+    ],
+    "description": [
+      "白须老人把衬着毛皮的紫色大衣一直拉到头顶。垂落的衣褶几乎将他裹住，脚边一只香炉呼应了冬日取暖的主题。",
+      "An old man with a long grey beard draws his fur-lined purple cloak over his head. Heavy folds envelop him, and a small incense burner at his feet suggests the warmth sought in winter."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000110091/0001313662_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Gabriel de Carvalho",
+    "pixels": [
+      1200,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 27.0,
+        "width": 18.0,
+        "depth": 10.0
+      }
+    ],
+    "height": 0.27,
+    "width": 0.18,
+    "depth": 0.1
+  },
+  {
+    "id": 2254,
+    "n": "610",
+    "ark": "cl010112447",
+    "inv": "OA 8058",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂",
+      "Meissen manufactory"
+    ],
+    "date": [
+      "18 世纪",
+      "18th century"
+    ],
+    "medium": [
+      "硬质瓷",
+      "Hard-paste porcelain"
+    ],
+    "title": [
+      "四季之秋",
+      "The Four Seasons, Autumn"
+    ],
+    "description": [
+      "一串红葡萄编成发冠，男子正从左手举起的白葡萄串上取食。尖尖的耳朵让人想到林野中的牧神，鲜熟的果实也点出收获时节。",
+      "Red grapes crown the figure as he eats white grapes from a bunch in his left hand. His pointed ears recall a faun. The two kinds of ripe fruit evoke the grape harvest."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000112447/0001313658_OG.JPG",
+    "credit": "© 2024 GrandPalaisRmn (musée du Louvre) / Gabriel de Carvalho",
+    "pixels": [
+      1200,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 28.0,
+        "width": 10.5,
+        "depth": 11.1
+      }
+    ],
+    "height": 0.28,
+    "width": 0.105,
+    "depth": 0.111
+  },
+  {
+    "id": 2255,
+    "n": "610",
+    "ark": "cl010114544",
+    "inv": "OA 8057",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂",
+      "Meissen manufactory"
+    ],
+    "date": [
+      "18 世纪",
+      "18th century"
+    ],
+    "medium": [
+      "硬质瓷",
+      "Hard-paste porcelain"
+    ],
+    "title": [
+      "四季之夏",
+      "The Four Seasons, Summer"
+    ],
+    "description": [
+      "女子右手抱着麦穗和矢车菊，肩上粉红色披风缀着金色花束。田野中的花和庄稼，与衣裙上细小的装饰一起表现盛夏时节。",
+      "The woman gathers wheat and cornflowers in her right hand. Gilt bouquets ornament her pink mantle. Crops and wildflowers, echoed by the pattern on her clothing, evoke the height of summer."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000114544/0001313639_OG.JPG",
+    "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Gabriel de Carvalho",
+    "pixels": [
+      1200,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 27.0,
+        "width": 14.0,
+        "depth": 9.0
+      }
+    ],
+    "height": 0.27,
+    "width": 0.14,
+    "depth": 0.09
+  },
+  {
+    "id": 2256,
+    "n": "610",
+    "ark": "cl010116131",
+    "inv": "OA 8170",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "贝尔纳·范里森堡二世",
+      "Bernard II van Risen Burgh"
+    ],
+    "date": [
+      "约 1764 年",
+      "c. 1764"
+    ],
+    "medium": [
+      "木、软质瓷、鎏金青铜",
+      "Wood, soft-paste porcelain and gilt bronze"
+    ],
+    "title": [
+      "蓝地金格纹瓷面小桌",
+      "Small table with a blue and gold porcelain top"
+    ],
+    "description": [
+      "桌面中央的椭圆开光内，蓝地金格中嵌着四瓣花。相同的纹样延伸到上漆的木制桌身。桌沿下藏有抽屉，桌腿之间还设一层搁板。",
+      "A gold lattice encloses four-petalled flowers on blue inside an oval on the porcelain top. The design reappears on the varnished wood. A drawer slides into the apron, and a shelf joins the legs below."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000116131/0000248505_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 66.5,
+        "width": 38.5,
+        "depth": 30.5
+      }
+    ],
+    "height": 0.665,
+    "width": 0.385,
+    "depth": 0.305
+  },
+  {
+    "id": 2257,
+    "n": "610",
+    "ark": "cl010113583",
+    "inv": "OA 7626",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "贝尔纳·范里森堡二世",
+      "Bernard II van Risen Burgh"
+    ],
+    "date": [
+      "约 1760 至 1765 年",
+      "c. 1760–1765"
+    ],
+    "medium": [
+      "木、鎏金青铜、大理石",
+      "Wood, gilt bronze and marble"
+    ],
+    "title": [
+      "白色大理石面小桌",
+      "Small table with a white marble top"
+    ],
+    "description": [
+      "纤细的弯腿托着带线脚的白色大理石台面。这张马丁漆小桌原来嵌有塞夫勒瓷板，原板现藏于盖蒂博物馆。",
+      "Slender curved legs support a slab of moulded white marble. The table, finished in vernis Martin, originally carried a Sèvres porcelain plaque now in the Getty Museum."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113583/0001324171_OG.JPG",
+    "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 67.3,
+        "width": 36.5,
+        "depth": 29.5
+      }
+    ],
+    "height": 0.6729999999999999,
+    "width": 0.365,
+    "depth": 0.295
+  },
+  {
+    "id": 2258,
+    "n": "610",
+    "ark": "cl010104599",
+    "inv": "OA 9533",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "马蒂厄·克里亚尔、纪尧姆·贝内芒",
+      "Mathieu Criaerd, Guillaume Benneman"
+    ],
+    "date": [
+      "1743 年",
+      "1743"
+    ],
+    "medium": [
+      "木、镀银青铜、大理石",
+      "Wood, silvered bronze and marble"
+    ],
+    "title": [
+      "蓝白花鸟纹转角柜",
+      "Blue and white corner cupboard"
+    ],
+    "description": [
+      "蓝色卷饰围起野雁、狗、蝴蝶和花木。原来的白底已泛出暖黄。弧形柜门上方覆一块蓝灰色的图尔坎大理石。",
+      "Blue scrolls frame wild geese, a dog, a butterfly and flowering plants. The white ground has mellowed to cream. A slab of blue-grey Turquin marble caps the curved door."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104599/0000248478_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 93.0,
+        "width": 65.0,
+        "depth": 47.0
+      }
+    ],
+    "height": 0.93,
+    "width": 0.65,
+    "depth": 0.47
+  },
+  {
+    "id": 2259,
+    "n": "610",
+    "ark": "cl010104929",
+    "inv": "OA 10874",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "叙尔皮斯·布里扎尔",
+      "Sulpice Brizard"
+    ],
+    "date": [
+      "约 1765 年",
+      "c. 1765"
+    ],
+    "medium": [
+      "彩绘木",
+      "Painted wood"
+    ],
+    "title": [
+      "浅蓝色藤面椅",
+      "Pale blue caned chair"
+    ],
+    "description": [
+      "椅背边框微微起伏，向下接着弓形椅腿。山毛榉木刷成浅蓝，窄线脚勾出轮廓，藤编表面透出细密的光点。",
+      "A gently waved frame outlines the back above curved legs. Narrow mouldings define the pale blue painted beech, while light filters through the fine open weave of the cane."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104929/0000248019_OG.JPG",
+    "credit": "© 2010 Musée du Louvre / Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes",
+    "pixels": [
+      1178,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 94.5,
+        "width": 44.0,
+        "depth": 45.0
+      }
+    ],
+    "height": 0.945,
+    "width": 0.44,
+    "depth": 0.45
+  },
+  {
+    "id": 2260,
+    "n": "610",
+    "ark": "cl010104579",
+    "inv": "OA 11193",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "贝尔纳·范里森堡二世",
+      "Bernard II van Risen Burgh"
+    ],
+    "date": [
+      "1737 年",
+      "1737"
+    ],
+    "medium": [
+      "日本漆、木、鎏金青铜、大理石",
+      "Japanese lacquer, wood, gilt bronze and marble"
+    ],
+    "title": [
+      "日本漆板山水纹斗柜",
+      "Commode with Japanese lacquer landscapes"
+    ],
+    "description": [
+      "工匠把三块日本漆板嵌在两屉斗柜上，山水居中，瓶花分列两侧。漆成黑色的果木薄板补齐了厚度，另绘的花枝把三个画面衔接起来。",
+      "The maker reused three Japanese lacquer panels, a landscape on the front and a flower vase on each side. Blackened fruitwood veneer made up the difference in thickness. Painted sprays link the panels."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104579/0000247821_OG.JPG",
+    "credit": "© 2008 Musée du Louvre / Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes",
+    "pixels": [
+      1500,
+      1126
+    ],
+    "measuredCm": [
+      {
+        "height": 84.3,
+        "width": 127.5,
+        "depth": 61.0
+      }
+    ],
+    "height": 0.843,
+    "width": 1.275,
+    "depth": 0.61
+  },
+  {
+    "id": 2261,
+    "n": "610",
+    "ark": "cl010114000",
+    "inv": "OA 9398",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "让－约瑟夫·德·圣日耳曼、让－巴蒂斯特·巴永",
+      "Jean-Joseph de Saint-Germain, Jean-Baptiste Baillon"
+    ],
+    "date": [
+      "约 1745 至 1750 年",
+      "c. 1745–1750"
+    ],
+    "medium": [
+      "鎏金青铜、珐琅",
+      "Gilt bronze and enamel"
+    ],
+    "title": [
+      "狄安娜与小爱神挂钟",
+      "Wall clock with Diana and cupids"
+    ],
+    "description": [
+      "白色珐琅表盘上留有让-巴蒂斯特·巴永的名字。两位小爱神在花朵和卷饰间飞翔，狄安娜坐在表盘上方的岩石上。",
+      "The white enamel dial bears the name of Jean-Baptiste Baillon. Two cupids fly among flowers and scrolls, while Diana sits on the rocks above the dial."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000114000/0000234482_OG.JPG",
+    "credit": "© 2007 Musée du Louvre, Dist. GrandPalaisRmn / Martine Beck-Coppola",
+    "pixels": [
+      1262,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 93.0,
+        "width": 50.0
+      }
+    ],
+    "height": 0.93,
+    "width": 0.5
+  },
+  {
+    "id": 2262,
+    "n": "610",
+    "ark": "cl010099267",
+    "inv": "OA 6504 1",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "佚名",
+      "Unknown artist"
+    ],
+    "date": [
+      "约 1740 年",
+      "c. 1740"
+    ],
+    "medium": [
+      "鎏金青铜",
+      "Gilt bronze"
+    ],
+    "title": [
+      "卷叶三臂壁灯",
+      "Three-light wall sconce with curling leaves"
+    ],
+    "description": [
+      "一条弯曲的枝干向上伸去，另外两枝向两侧分开。叶尖翻卷，枝条交叠，鎏金铜的亮面沿着高低错落的曲线移动。",
+      "One curved stem rises above two spreading side arms. Leaf tips curl back and stems cross, carrying highlights along the undulating surface of the gilt bronze."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000099267/0000248734_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 48.0,
+        "width": 36.0,
+        "depth": 20.0
+      }
+    ],
+    "height": 0.48,
+    "width": 0.36,
+    "depth": 0.2
+  },
+  {
+    "id": 2263,
+    "n": "610",
+    "ark": "cl010114800",
+    "inv": "OA 6504 2",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "佚名",
+      "Unknown artist"
+    ],
+    "date": [
+      "约 1740 年",
+      "c. 1740"
+    ],
+    "medium": [
+      "鎏金青铜",
+      "Gilt bronze"
+    ],
+    "title": [
+      "三枝卷草纹壁灯",
+      "Three-light wall sconce with foliate scrolls"
+    ],
+    "description": [
+      "三只烛杯沿分叉的铜枝向上伸展。中间一枝较高，左右两枝高低错开。与配对的另一件壁灯并看，弯曲的枝条仿佛向相反方向生长。",
+      "Three candle cups grow from branching bronze stems. The centre rises highest, with the side arms at unequal levels. Seen beside its companion, the curved branches appear to grow in opposite directions."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000114800/0000953881_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      395,
+      594
+    ],
+    "measuredCm": [
+      {
+        "height": 48.0,
+        "width": 36.0,
+        "depth": 20.0
+      }
+    ],
+    "height": 0.48,
+    "width": 0.36,
+    "depth": 0.2
+  },
+  {
+    "id": 2264,
+    "n": "610",
+    "ark": "cl010113636",
+    "inv": "OA 6496",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂",
+      "Meissen manufactory"
+    ],
+    "date": [
+      "18 世纪",
+      "18th century"
+    ],
+    "medium": [
+      "瓷、鎏金青铜",
+      "Porcelain and gilt bronze"
+    ],
+    "title": [
+      "执扇女子",
+      "The woman with a fan"
+    ],
+    "description": [
+      "身穿蓝色晨衣的男子用右手向女伴送出飞吻。女子左手执扇，黄衣、深色花裙和蓝围裙上的细花将目光引向两人之间的手势。",
+      "A man in a blue dressing gown blows a kiss to his companion. She holds a fan in her left hand. Tiny flowers cover her yellow bodice, dark skirt and blue apron, framing the exchange of gestures."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113636/0001324153_OG.JPG",
+    "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "pixels": [
+      1500,
+      1122
+    ],
+    "measuredCm": [
+      {
+        "height": 17.4,
+        "width": 24.0,
+        "depth": 7.0
+      }
+    ],
+    "height": 0.174,
+    "width": 0.24,
+    "depth": 0.07
+  },
+  {
+    "id": 2265,
+    "n": "610",
+    "ark": "cl010099264",
+    "inv": "OA 6500",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂",
+      "Meissen manufactory"
+    ],
+    "date": [
+      "18 世纪",
+      "18th century"
+    ],
+    "medium": [
+      "硬质瓷",
+      "Hard-paste porcelain"
+    ],
+    "title": [
+      "小羽管键琴旁的两人",
+      "At the spinet"
+    ],
+    "description": [
+      "两个人靠在小羽管键琴旁，衣袖几乎相接。琴身暗红的直线衬出两人白色衣褶的柔软，低垂的头把视线引向琴键。",
+      "Two figures lean over a small spinet, their sleeves almost touching. The straight dark red case sets off the soft folds of white clothing. Both heads incline towards the keys."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000099264/0000248674_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 16.8,
+        "width": 25.0,
+        "depth": 19.5
+      }
+    ],
+    "height": 0.168,
+    "width": 0.25,
+    "depth": 0.195
+  },
+  {
+    "id": 2266,
+    "n": "610",
+    "ark": "cl010113640",
+    "inv": "OA 8060",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂",
+      "Meissen manufactory"
+    ],
+    "date": [
+      "18 世纪",
+      "18th century"
+    ],
+    "medium": [
+      "瓷、鎏金青铜",
+      "Porcelain and gilt bronze"
+    ],
+    "title": [
+      "黄衣骑手",
+      "Rider in a yellow coat"
+    ],
+    "description": [
+      "白马抬起前蹄，骑手的黑色三角帽和高筒靴上下呼应。黄色外套翻出浅蓝色驳领，背心和马鞍也用同一种蓝色。",
+      "A white horse raises a foreleg beneath a rider whose black tricorne echoes his tall boots. Pale blue lapels turn back from a yellow coat, picking up the colours of the waistcoat and saddle."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113640/0000247193_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 28.8,
+        "width": 25.0,
+        "depth": 11.5
+      }
+    ],
+    "height": 0.28800000000000003,
+    "width": 0.25,
+    "depth": 0.115
+  },
+  {
+    "id": 2267,
+    "n": "610",
+    "ark": "cl010099828",
+    "inv": "OA 8061",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "约翰·约阿希姆·肯德勒、迈森瓷厂",
+      "Johann Joachim Kändler, Meissen manufactory"
+    ],
+    "date": [
+      "约 1765 年",
+      "c. 1765"
+    ],
+    "medium": [
+      "瓷、鎏金青铜",
+      "Porcelain and gilt bronze"
+    ],
+    "title": [
+      "采樱桃",
+      "Gathering cherries"
+    ],
+    "description": [
+      "戴黑帽的孩子爬上樱桃树，把果子抛进女子张开的围裙。树下穿淡紫色外套的男子坐在一旁，三个人的姿态连成一段从树梢到地面的动作。",
+      "A child in a black hat has climbed the cherry tree and tosses fruit into a woman’s outspread apron. A man in mauve sits below. Their poses trace the path of the cherries from the branches to the ground."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000099828/0000248583_OG.JPG",
+    "credit": "© 2013 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 28.0,
+        "width": 14.0,
+        "depth": 11.5
+      }
+    ],
+    "height": 0.28,
+    "width": 0.14,
+    "depth": 0.115
+  },
+  {
+    "id": 2268,
+    "n": "610",
+    "ark": "cl010100969",
+    "inv": "OA 10551",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "法国",
+      "France"
+    ],
+    "date": [
+      "年代未详",
+      "Date unknown"
+    ],
+    "medium": [
+      "红漆、鎏金青铜",
+      "Red lacquer and gilt bronze"
+    ],
+    "title": [
+      "红漆双墨水瓶书写具",
+      "Red lacquer writing set"
+    ],
+    "description": [
+      "撑伞的铜质小像站在两只墨水瓶之间。红漆托盘上描着金色瓶花，边缘的卷饰和四只小脚都用鎏金铜铸成。",
+      "A small bronze figure shelters beneath a parasol between two inkwells. A vase of flowers appears in gold on the red lacquer tray. Gilt-bronze scrolls edge the tray and continue down to its four feet."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000100969/0000569677_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Antoine Mongodin",
+    "pixels": [
+      1500,
+      1000
+    ],
+    "measuredCm": [
+      {
+        "height": 28.5,
+        "width": 42.5,
+        "depth": 34.0
+      }
+    ],
+    "height": 0.285,
+    "width": 0.425,
+    "depth": 0.34
+  },
+  {
+    "id": 2269,
+    "n": "610",
+    "ark": "cl010099263",
+    "inv": "OA 6497",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "约翰·约阿希姆·肯德勒、迈森瓷厂",
+      "Johann Joachim Kändler, Meissen manufactory"
+    ],
+    "date": [
+      "1748 年",
+      "1748"
+    ],
+    "medium": [
+      "瓷、鎏金青铜",
+      "Porcelain and gilt bronze"
+    ],
+    "title": [
+      "萨克森瓷像小烛台",
+      "Small candelabrum with a Saxon porcelain figure"
+    ],
+    "description": [
+      "一对小烛台中的人物分别身着黄衣和蓝衣。工匠把彩绘萨克森瓷像和鎏金铜枝装配在一起，让烛杯从人物两旁舒展开来。",
+      "Figures dressed in yellow and blue stand amid golden tendrils in this pair of candelabra. The maker fitted the painted Saxon porcelain figures into gilt-bronze mounts, with candle cups spreading to either side."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000099263/0000869231_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 20.4,
+        "width": 18.0,
+        "depth": 11.8
+      }
+    ],
+    "height": 0.204,
+    "width": 0.18,
+    "depth": 0.11800000000000001
+  },
+  {
+    "id": 2270,
+    "n": "610",
+    "ark": "cl010113637",
+    "inv": "OA 6498",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "约翰·约阿希姆·肯德勒、迈森瓷厂",
+      "Johann Joachim Kändler, Meissen manufactory"
+    ],
+    "date": [
+      "约 1748 年",
+      "c. 1748"
+    ],
+    "medium": [
+      "瓷、鎏金青铜",
+      "Porcelain and gilt bronze"
+    ],
+    "title": [
+      "鎏金铜枝瓷像烛台",
+      "Porcelain candelabrum with gilt-bronze branches"
+    ],
+    "description": [
+      "这对小烛台用金色枝叶衬托鲜艳的瓷像，曾属于收藏家伊萨克·德·卡蒙多伯爵，1911 年由他遗赠给博物馆。",
+      "Gilded foliage sets off the brightly painted porcelain figures in this pair of small candelabra. Count Isaac de Camondo collected them and left them to the museum in 1911."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113637/0000252340_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 20.4,
+        "width": 18.0,
+        "depth": 11.8
+      }
+    ],
+    "height": 0.204,
+    "width": 0.18,
+    "depth": 0.11800000000000001
+  },
+  {
+    "id": 2271,
+    "n": "610",
+    "ark": "cl010113122",
+    "inv": "OA 6501",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "迈森瓷厂，依据戈特洛布·基希纳的模型",
+      "Meissen manufactory, after a model by Gottlob Kirchner"
+    ],
+    "date": [
+      "约 1733 年",
+      "c. 1733"
+    ],
+    "medium": [
+      "硬质瓷",
+      "Hard-paste porcelain"
+    ],
+    "title": [
+      "博洛尼亚犬",
+      "Bolognese dog"
+    ],
+    "description": [
+      "小狗偏过头，微张的嘴里露出舌尖。前胸的长毛垂落到双爪之间，头顶的毛却向两侧翘起。黑白相间的毛丛下，露出一条粉红与金色的项圈。",
+      "The little dog turns its head, the tip of its tongue just visible between parted jaws. Long locks fall between its forepaws, while the hair on its head fans out to either side. A pink and gold collar peeps through the black and white coat."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113122/0000246012_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 44.5,
+        "width": 37,
+        "depth": 34
+      }
+    ],
+    "height": 0.445,
+    "width": 0.37,
+    "depth": 0.34
+  }
+]

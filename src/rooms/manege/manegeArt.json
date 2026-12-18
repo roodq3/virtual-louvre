@@ -1,0 +1,193 @@
+[
+  {
+    "id": 1423,
+    "ark": "cl010277352",
+    "inv": "MR 373",
+    "n": "405",
+    "artist": ["罗马", "Rome"],
+    "date": ["公元 2 世纪", "2nd century AD"],
+    "medium": ["大理石", "Marble"],
+    "title": ["阿佛洛狄忒与举盔的爱神", "Aphrodite and Eros Lifting a Helmet"],
+    "description": [
+      "小爱神举起带有花饰的头盔。女神身边还可见胸甲与胫甲，构成群像的支撑。",
+      "Eros lifts a helmet decorated with a floral ornament. A cuirass and greave beside the goddess help support the group."
+    ],
+    "pixels": [1092, 1500],
+    "credit": "© 1989 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277352/0000744499_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.91,
+    "width": 0.95,
+    "depth": 0.81
+  },
+  {
+    "id": 1424,
+    "ark": "cl010277343",
+    "inv": "MR 379",
+    "n": "405",
+    "artist": ["意大利", "Italy"],
+    "date": ["约公元 2 至 3 世纪", "Possibly 2nd–3rd century AD"],
+    "medium": ["大理石", "Marble"],
+    "title": ["拢衣的阿佛洛狄忒", "Aphrodite Gathering Her Mantle"],
+    "description": [
+      "波浪形的长发在头顶盘起。女神将披衣拢在腿前，手势和布料共同构成含蓄的姿态。",
+      "Wavy hair rises into a high knot. Aphrodite gathers her mantle over her legs, the gesture and folds suggesting modesty."
+    ],
+    "pixels": [1125, 1500],
+    "credit": "© GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277343/0001042810_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.843,
+    "width": 0.575,
+    "depth": 0.445
+  },
+  {
+    "id": 1425,
+    "ark": "cl010091870",
+    "inv": "MR 1588",
+    "n": "405",
+    "artist": ["安托万·纪尧姆·格朗雅凯", "Antoine Guillaume Grandjacquet"],
+    "date": ["1781 年", "1781"],
+    "medium": ["玄武岩", "Basalt"],
+    "title": ["埃及风格男子像", "Male Figure in the Egyptian Style"],
+    "description": [
+      "男子头戴条纹头巾，双臂垂在身侧。博尔盖塞亲王为罗马别墅的埃及厅订制了这尊玄武岩像。雕塑家借鉴了卡比托利欧博物馆的埃及雕像和哈德良别墅的男性人像柱。",
+      "The man wears a striped headdress and holds both arms close to his sides. Prince Borghese commissioned this basalt figure for the Egyptian room of his Roman villa. Its sculptor drew on an Egyptian statue in the Capitoline Museum and figures from Hadrian’s Villa."
+    ],
+    "pixels": [960, 1500],
+    "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000091870/0001147202_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.7,
+    "width": 0.47,
+    "depth": 0.34
+  },
+  {
+    "id": 1426,
+    "ark": "cl010091869",
+    "inv": "MR 1586",
+    "n": "405",
+    "artist": ["安托万·纪尧姆·格朗雅凯", "Antoine Guillaume Grandjacquet"],
+    "date": ["1781 年", "1781"],
+    "medium": ["玄武岩与雪花石膏", "Basalt and alabaster"],
+    "title": ["伊西斯", "Isis"],
+    "description": [
+      "黑色玄武岩长裙紧贴女神的身体，浅色雪花石膏衬出面容和双臂。博尔盖塞亲王为罗马别墅埃及厅两边的壁龛订制了这尊伊西斯像和与之相配的男子像。",
+      "A close-fitting robe of dark basalt sets off the pale alabaster of the goddess’s face and arms. Prince Borghese commissioned Isis and a companion male figure for two niches flanking the Egyptian room of his villa in Rome."
+    ],
+    "pixels": [847, 1500],
+    "credit": "© 2022 GrandPalaisRmn (musée du Louvre) / Michel Urtado",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000091869/0001147210_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.71,
+    "width": 0.5,
+    "depth": 0.36
+  },
+  {
+    "id": 1427,
+    "ark": "cl010278874",
+    "inv": "MR 140",
+    "n": "405",
+    "artist": ["罗马", "Rome"],
+    "date": ["约公元 2 世纪", "Possibly 2nd century AD"],
+    "medium": ["希腊大理石", "Greek marble"],
+    "title": ["博尔盖塞精灵", "The Borghese Genius"],
+    "description": [
+      "有翼的小爱神倚着覆有衣物的树干。长发卷成波浪，在前额上方打成发结。",
+      "The winged Eros leans on a tree trunk hung with cloth. Long wavy locks form a knot above his forehead."
+    ],
+    "pixels": [1125, 1500],
+    "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000278874/0000831111_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 1.715,
+    "width": 0.975,
+    "depth": 0.785
+  },
+  {
+    "id": 1428,
+    "ark": "cl010277980",
+    "inv": "MR 993",
+    "n": "405",
+    "artist": ["或出自埃及", "Possibly Egypt"],
+    "date": ["约公元 2 世纪", "Possibly 2nd century AD"],
+    "medium": ["斑岩", "Porphyry"],
+    "title": ["双环浴盆", "Bath with Two Rings"],
+    "description": [
+      "盆身正面有两枚环状装饰。多块碎片重新接合后，器物完整的轮廓得以重现。",
+      "Two rings decorate the front of the bath. Rejoining its broken sections has recovered the complete outline of the vessel."
+    ],
+    "pixels": [1500, 1045],
+    "credit": "© 1970 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000277980/0000625218_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 0.92,
+    "width": 2.31,
+    "depth": 1.125
+  },
+  {
+    "id": 1429,
+    "ark": "cl010276175",
+    "inv": "MR 67",
+    "n": "405",
+    "artist": ["或出自意大利或埃及", "Possibly Italy or Egypt"],
+    "date": ["约公元 2 世纪", "Possibly 2nd century AD"],
+    "medium": ["斑岩与大理石", "Porphyry and marble"],
+    "title": ["祈祷的女子", "Woman in Prayer"],
+    "description": [
+      "女神的发髻低束在脑后。这个头像装在一尊祈祷女子的躯体上，长衣外又裹着一层披风。",
+      "A goddess’s head with hair gathered low at the back is joined to the body of a woman in prayer, wrapped in a mantle over a tunic."
+    ],
+    "pixels": [806, 1500],
+    "credit": "© 1971 Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000276175/0000625213_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 2.045,
+    "width": 0.92,
+    "depth": 0.695
+  },
+  {
+    "id": 1430,
+    "ark": "cl010253728",
+    "inv": "MR 1092",
+    "n": "405",
+    "artist": ["意大利", "Italy"],
+    "date": ["罗马帝国时期", "Roman Imperial period"],
+    "medium": ["斑岩", "Porphyry"],
+    "title": ["斑岩柱，柱头与柱身", "Porphyry Column with Capital"],
+    "description": [
+      "这根高2.725米的斑岩柱从柱础到柱头保存完整。柱头与上段柱身由同一块石料雕成。",
+      "The porphyry column survives from base to capital and stands 2.725 metres high. The capital and upper shaft were cut from one block."
+    ],
+    "pixels": [474, 1500],
+    "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000253728/0000914102_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 2.67,
+    "width": 0.55,
+    "diameter": 0.31,
+    "depth": 0.41
+  },
+  {
+    "id": 1431,
+    "ark": "cl010275493",
+    "inv": "MR 1093",
+    "n": "405",
+    "artist": ["意大利", "Italy"],
+    "date": ["罗马帝国时期", "Roman Imperial period"],
+    "medium": ["斑岩", "Porphyry"],
+    "title": ["斑岩柱，配对立柱", "Companion Porphyry Column"],
+    "description": [
+      "这根斑岩柱与另一根立柱高度相同。整块石料将柱头的雕饰与下方平滑的柱身连在一起。",
+      "This column matches its companion in height. A single piece of porphyry joins the carved capital to the smooth shaft below."
+    ],
+    "pixels": [509, 1500],
+    "credit": "© 2019 Musée du Louvre / Département des Antiquités grecques, étrusques et romaines",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000275493/0000931212_OG.JPG",
+    "lic": "Musée du Louvre",
+    "height": 2.67,
+    "width": 0.55,
+    "diameter": 0.31,
+    "depth": 0.41
+  }
+]

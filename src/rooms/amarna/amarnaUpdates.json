@@ -1,0 +1,16 @@
+{
+  "changed": {
+    "cl010012850": {
+      "location": "Sully, [AE] Salle 638 - Le Nouvel Empire - Au temps d'Akhénaton et de Néfertiti, Vitrine 2",
+      "date": "2026-08-11",
+      "inv": "E 14322 + E 14323",
+      "inventory": [
+        "E 14322 + E 14323",
+        "E 14322",
+        "E 14323"
+      ]
+    }
+  },
+  "more": {},
+  "parts": {}
+}

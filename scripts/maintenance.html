@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>卢浮宫 · 展品位置复核</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: #23313e;
+      background: #f3f1eb;
+      font:
+        15px/1.6 system-ui,
+        'Microsoft Yahei',
+        sans-serif;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #192633;
+      color: #fff;
+      padding: 15px 3%;
+    }
+    header div {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    strong {
+      font-size: 20px;
+    }
+    header span {
+      letter-spacing: 0.1em;
+      color: #d8b782;
+      font: 16px Georgia;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(310px, 27%) auto;
+      height: calc(100dvh - 68px);
+    }
+    aside,
+    article {
+      min-height: 0;
+      overflow: auto;
+    }
+    aside {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #dfdcd2;
+      background: white;
+    }
+    .filters {
+      padding: 22px 16px 12px;
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 8px;
+    }
+    input,
+    select,
+    button,
+    textarea {
+      border: 1px solid #dedbd5;
+      border-radius: 6px;
+      padding: 8px 10px;
+      background: #fff;
+      font: inherit;
+      min-width: 0;
+      color: inherit;
+    }
+    button,
+    select {
+      cursor: pointer;
+    }
+    input,
+    .filters small {
+      grid-column: 1/-1;
+    }
+    header button {
+      color: #f1dfbd;
+      background: transparent;
+      border-color: #8d8879;
+      font-size: 13px;
+    }
+    nav {
+      overflow: auto;
+      flex: 1;
+    }
+    nav button {
+      width: 100%;
+      border-radius: 0;
+      border: none;
+      border-top: 1px solid #ebeae6;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-align: left;
+      padding: 12px 16px;
+    }
+    nav img {
+      width: 44px;
+      height: 51px;
+      object-fit: contain;
+      background: #f0eee7;
+    }
+    nav span {
+      min-width: 0;
+    }
+    nav b,
+    small {
+      display: block;
+      font-weight: 400;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    small {
+      font-size: 13px;
+      color: #73695b;
+    }
+    nav button.active {
+      background: #f6e7cb;
+      box-shadow: inset 4px 0 #b38241;
+    }
+    nav button:hover {
+      background: #f9f3e7;
+    }
+    article {
+      padding: 28px 5% 65px;
+    }
+    h1 {
+      font:
+        600 28px/1.36 Georgia,
+        serif;
+      margin: 8px 0;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 19px 0 6px;
+    }
+    a {
+      color: #755021;
+      text-underline-offset: 4px;
+    }
+    .views {
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+      margin: 20px 0 8px;
+    }
+    .views .active {
+      background: #23313e;
+      color: #fff;
+    }
+    #scene {
+      background: #18212b;
+      text-align: center;
+      padding: 12px;
+      border-radius: 7px;
+    }
+    #scene div {
+      position: relative;
+      display: inline-block;
+      vertical-align: middle;
+      max-width: 100%;
+    }
+    #scene img {
+      display: block;
+      max-height: 40vh;
+      max-width: 100%;
+    }
+    #scene i {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      border: 2px solid white;
+      box-shadow: 0 0 0 2px #31201099;
+      background: #f3b23dba;
+    }
+    figcaption {
+      font-size: 12px;
+      color: #595653;
+      margin: 6px auto;
+    }
+    dl {
+      display: grid;
+      grid-template-columns: 146px 1fr;
+      overflow-wrap: anywhere;
+      margin: 12px 0;
+    }
+    dt,
+    dd {
+      margin: 0;
+      padding: 8px;
+      border-top: 1px solid #dcd9d1;
+    }
+    dt {
+      color: #66573b;
+    }
+    textarea {
+      display: block;
+      width: 100%;
+      height: 100px;
+      resize: vertical;
+    }
+    label {
+      font-weight: 600;
+    }
+    #notice {
+      font-size: 13px;
+      color: #735322;
+    }
+    #message {
+      color: #f7ddab;
+      font-size: 12px;
+    }
+    @media (max-width: 850px) {
+      main {
+        grid-template-columns: 1fr;
+        height: auto;
+      }
+      aside {
+        height: 340px;
+      }
+      article {
+        padding: 18px;
+      }
+      header,
+      header div {
+        flex-wrap: wrap;
+      }
+      dl {
+        grid-template-columns: 114px 1fr;
+      }
+    }
+  </style>
+  <header>
+    <div><span>LOUVRE</span><strong>展品位置复核</strong></div>
+    <div>
+      <output id="message"></output><button id="save">导出备注</button><button id="load">导入备注</button
+      ><input hidden id="input" type="file" accept=".json" />
+    </div>
+  </header>
+  <main>
+    <aside>
+      <div class="filters">
+        <input
+          type="search"
+          id="q"
+          placeholder="作品、馆藏号、作者、厅号或 ARK"
+          aria-label="搜索作品"
+        /><select id="room" aria-label="展厅">
+          <option value="">全部展厅</option></select
+        ><select id="status" aria-label="状态">
+          <option value="">全部作品</option>
+          <option value="installed">已布置</option>
+          <option value="absent">仅有图录</option>
+          <option value="changed">展厅记录有变</option>
+          <option value="noted">已有备注</option></select
+        ><small id="total"></small>
+      </div>
+      <nav aria-label="作品列表"></nav>
+    </aside>
+    <article></article>
+  </main>
+  <script type="application/octet-stream" id="entries">
+    /*__RECORDS__*/
+  </script>
+  <!--__PHOTOS__-->
+  <script type="module">
+    const entries = document.getElementById('entries')
+    const bytes = Uint8Array.from(atob(entries.textContent), (c) => c.charCodeAt(0))
+    const { records } = JSON.parse(await moduleSource(bytes))
+    entries.remove()
+    const media = new Map(), cache = new Map()
+    for (const tag of document.querySelectorAll('script[data-media]')) {
+      media.set(tag.dataset.media,tag)
+      tag.remove()
+    }
+    function photo(key) {
+      if (cache.has(key)) return cache.get(key)
+      const tag = media.get(key)
+      if (!tag) return ''
+      const encoded = tag.textContent
+      const bytes = unquote(encoded, Number(tag.dataset.length))
+      const webp = bytes[0] === 82 && bytes[1] === 73 && bytes[2] === 70 && bytes[3] === 70 &&
+        bytes[8] === 87 && bytes[9] === 69 && bytes[10] === 66 && bytes[11] === 80
+      const avif = String.fromCharCode(...bytes.subarray(4, 12)) === 'ftypavif'
+      const type = avif ? 'image/avif' : webp ? 'image/webp' : 'image/jpeg'
+      const url = URL.createObjectURL(new Blob([bytes], {type}))
+      cache.set(key,url)
+      media.delete(key)
+      return url
+    }
+    const previews = new IntersectionObserver((entries) => {
+      for (const entry of entries) if (entry.isIntersecting && entry.target.isConnected) {
+        entry.target.src = photo(entry.target.dataset.preview)
+        previews.unobserve(entry.target)
+      }
+    },{root:document.querySelector('nav'), rootMargin:'260px 0px'})
+    const $ = (k) => document.querySelector(k)
+    const e = (s) =>
+      String(s ?? '')
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;')
+    const url = (s, t) =>
+      s ? '<a href="' + e(s) + '" target="_blank" rel="noopener noreferrer">' + e(t) + ' ↗</a>' : ''
+    const line = (k, v) => (v ? '<dt>' + k + '</dt><dd>' + e(v) + '</dd>' : '')
+    const fold = (s) =>
+      s
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f\s]/g, '')
+    const key = 'louvre-review-notes-v1'
+    const notes = Object.create(null)
+    let current
+    function mergeNotes(obj) {
+      for (const r of records)
+        if (typeof obj?.[r.ark] === 'string' && obj[r.ark].trim() && !notes[r.ark]) notes[r.ark] = obj[r.ark]
+    }
+    try {
+      mergeNotes(JSON.parse(localStorage.getItem(key)))
+    } catch {}
+    function store() {
+      try {
+        localStorage.setItem(key, JSON.stringify(notes))
+        $('#message').textContent = '已保存至此浏览器'
+      } catch {
+        $('#message').textContent = '请导出备注以保留修改'
+      }
+    }
+    for (const n of [...new Set(records.map((r) => r.zone))].sort((a, b) => Number(a) - Number(b)))
+      $('#room').add(new Option(n + (/^\d/.test(n) ? ' 厅' : ''), n))
+    function select(r) {
+      current = r
+      document
+        .querySelectorAll('nav button')
+        .forEach((b) => b.classList.toggle('active', b.dataset.ark === r?.ark))
+      const article = $('article')
+      article.scrollTop = 0
+      if (!r) {
+        article.textContent = '没有符合筛选条件的作品。'
+        return
+      }
+      const views = [...r.scenes, { file: r.preview, title: r.reverse ? '作品正面' : '作品图', credit: r.credit, source: r.source }]
+      if(r.reverse) views.push(r.reverse)
+      article.innerHTML =
+        '<div>' +
+        e(r.label) +
+        ' · ' +
+        e(r.kind) +
+        '</div><h1>' +
+        e(r.title[0]) +
+        '</h1>' +
+        e(r.title[1]) +
+        ' · ' +
+        e(r.inv) +
+        ' · ' +
+        url('https://collections.louvre.fr/en/ark:/53355/' + r.ark, r.ark) +
+        '<div class="views">' +
+        views.map((v, i) => '<button data-i="' + i + '">' + e(v.title) + '</button>').join('') +
+        '</div><div id="scene"></div><figcaption></figcaption>' +
+        '<h2>陈列依据与误差</h2>' +
+        e(r.note || '未设置空间坐标。') +
+        ' ' +
+        url(r.link, '位置依据') +
+        '<dl>' +
+        line('馆方记录日期', r.info.date) +
+        line('馆方位置原文', r.info.location) +
+        line('具体位置', r.description) +
+        line('画幅或实物尺寸（米）', r.dimensions) +
+        line('历史位置', r.former) +
+        line('旧档案日期', r.previousDate) +
+        line('旧档案尺寸', r.oldDims) +
+        line('坐标系', r.installed ? r.origin : '') +
+        line('中心 X / Y / Z（米）', r.coordinates) +
+        line('朝向（弧度）', r.angle) +
+        line('观赏点与视角', r.pose) +
+        line('编号与数据文件', r.id + ' · ' + r.file) +
+        '</dl>' +
+        '<label for="comment">修复备注</label><textarea id="comment" placeholder="补充证据链接、测量日期或需要修正的位置"></textarea><p id="notice">备注仅在此复核页使用，不会写入游览程序。更换设备前请导出。导入仅补充空白备注。</p>'
+      $('#comment').value = notes[r.ark] || ''
+      $('#comment').oninput = (event) => {
+        const value = event.target.value
+        if (value.trim()) notes[r.ark] = value
+        else delete notes[r.ark]
+        store()
+      }
+      const buttons = [...article.querySelectorAll('.views button')]
+      function view(i) {
+        const v = views[i]
+        buttons.forEach((b, n) => b.classList.toggle('active', n === i))
+        $('#scene').innerHTML =
+          '<div><img alt="' +
+          e(v.title) +
+          '" src="' +
+          photo(v.file) +
+          '">' +
+          (v.pin ? '<i style="left:' + v.pin[0] + '%;top:' + v.pin[1] + '%" title="照片中的作品"></i>' : '') +
+          '</div>'
+        $('figcaption').innerHTML = e(v.credit) + ' · ' + url(v.source, '图片出处')
+      }
+      buttons.forEach((b, i) => (b.onclick = () => view(i)))
+      view(0)
+    }
+    function list() {
+      const s = fold($('#q').value),
+        group = $('#room').value,
+        status = $('#status').value
+      const found = records.filter(
+        (r) =>
+          (!group || r.zone === group) &&
+          fold([r.label, r.id, ...r.title, ...r.artist, r.inv, r.ark].join(' ')).includes(s) &&
+          (!status ||
+            { installed: r.installed, absent: !r.installed, changed: r.changed, noted: notes[r.ark] }[
+              status
+            ]),
+      )
+      $('#total').textContent = found.length + ' / ' + records.length + ' 件'
+      previews.disconnect()
+      $('nav').innerHTML = found
+        .map(
+          (r) =>
+            '<button data-ark="' +
+            r.ark +
+            '"><img alt="" data-preview="' +
+            e(r.preview) +
+            '"><span><b>' +
+            e(r.title[0]) +
+            '</b><small>' +
+            e(r.zone) +
+            (/^\d/.test(r.zone) ? ' 厅 · ' : ' · ') +
+            e(r.inv) +
+            '</small></span></button>',
+        )
+        .join('')
+      for (const img of document.querySelectorAll('nav img')) previews.observe(img)
+      select(found.includes(current) ? current : found[0])
+    }
+    $('nav').onclick = (event) => {
+      const b = event.target.closest('button')
+      if (b) select(records.find((r) => r.ark === b.dataset.ark))
+    }
+    $('#q').oninput = $('#room').onchange = $('#status').onchange = list
+    $('#save').onclick = () => {
+      const a = document.createElement('a')
+      const data = Object.entries(notes).map(([ark, note]) => ({
+        ark,
+        title: records.find((r) => r.ark === ark).title[0],
+        note,
+      }))
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
+      a.download = 'Louvre-notes.json'
+      a.click()
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000)
+    }
+    $('#load').onclick = () => $('#input').click()
+    $('#input').onchange = async (event) => {
+      const file = event.target.files[0]
+      if (!file) return
+      try {
+        const data = JSON.parse(await file.text())
+        if (!Array.isArray(data) || !data.every((x) => /^cl\d{9}$/.test(x.ark) && typeof x.note === 'string'))
+          throw Error()
+        mergeNotes(Object.fromEntries(data.map((x) => [x.ark, x.note])))
+        store()
+        list()
+      } catch {
+        $('#message').textContent = '请选择复核页导出的 JSON 文件'
+      }
+      event.target.value = ''
+    }
+    list()
+  </script>
+</html>

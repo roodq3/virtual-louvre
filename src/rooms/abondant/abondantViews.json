@@ -1,0 +1,101 @@
+{
+  "cl010101181": [
+    {
+      "file": "cl010101181-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000101181/0001124261_OG.JPG",
+      "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        1184,
+        1500
+      ]
+    },
+    {
+      "file": "cl010101181-2",
+      "label": [
+        "馆藏图 3",
+        "Museum image 3"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000101181/0001124262_OG.JPG",
+      "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+      "pixels": [
+        1266,
+        1500
+      ]
+    }
+  ],
+  "cl010103944": [
+    {
+      "file": "cl010103944-1",
+      "label": [
+        "标签",
+        "Label"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000103944/0000348124_OG.JPG",
+      "credit": "© Musée du Louvre / Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes",
+      "pixels": [
+        1500,
+        996
+      ]
+    }
+  ],
+  "cl010104614": [
+    {
+      "file": "cl010104614-1",
+      "label": [
+        "标签",
+        "Label"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104614/0000319697_OG.JPG",
+      "credit": "© Musée du Louvre / Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes",
+      "pixels": [
+        1500,
+        1000
+      ]
+    }
+  ],
+  "cl010113513": [
+    {
+      "file": "cl010113513-1",
+      "label": [
+        "壁炉墙",
+        "Fireplace wall"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113513/0001113430_OG.JPG",
+      "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Eric Sander",
+      "pixels": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "file": "cl010113513-2",
+      "label": [
+        "镜墙",
+        "Mirror wall"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113513/0001113431_OG.JPG",
+      "credit": "© 2020 Musée du Louvre, Dist. GrandPalaisRmn / Eric Sander",
+      "pixels": [
+        1500,
+        1000
+      ]
+    },
+    {
+      "file": "cl010113513-3",
+      "label": [
+        "壁炉与座椅",
+        "Fireplace and seating"
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000113513/0000247647_OG.JPG",
+      "credit": "© 1994 GrandPalaisRmn (musée du Louvre) / Daniel Arnaudet",
+      "pixels": [
+        1217,
+        1500
+      ]
+    }
+  ]
+}

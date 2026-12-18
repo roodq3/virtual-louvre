@@ -1,0 +1,32 @@
+<section id="evidence">
+<div>
+<h2>从圆盘辨认挂钟与气压计</h2>
+<p>在壁炉全景中，放大镜框右边的仪表。一根长针穿过盘心。2014 年 7 月的照片也拍到了这根针。再切换到吊灯照片，在右墙镜与墙角之间，可以辨出盘面下方的两个上弦孔。</p>
+<p>馆藏题名将 OA 5493 记为挂钟、OA 5494 记为气压计。两条记录的首图与题名交叉。旧合照下方的手写编号、气压计附图和实景中的盘面能相互印证。下方依原档案顺序列图，点击可查原片。</p>
+</div>
+<div>
+<h2>认出同一张针线桌</h2>
+<p>在 2016 年的壁炉全景中，前方小桌的端面有花饰，桌面三侧有镂空围栏。后面还有一张方桌。切换到铭文近照，可以看到锁孔两旁的小天使，也可以读到王后和 1781 年的字样。</p>
+<p>检索 <b>OA 5233</b> 可以在三个视角之间切换。再看 <b>OA 5226</b>，对照 2014 年写字台上方的透明罩与 2019 年露出的卷盖。</p>
+</div>
+</section>
+<style>
+#dialPhotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,202px),1fr));gap:22px;margin:0 0 30px}
+#dialPhotos a{display:block;color:var(--wine);text-decoration:none}
+#dialPhotos img{display:block;width:100%;height:330px;object-fit:contain;background:#ede8dd;margin:0 0 8px}
+#dialPhotos small{display:block;margin-top:5px}
+</style>
+<div id="dialPhotos" aria-label="仪表的馆方图版"></div>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  for(const item of data.dials){
+    const box=tag($('dialPhotos'),'div','')
+    const a=link(box,'',item.链接)
+    const im=tag(a,'img','')
+    im.alt=item.标题
+    im.src=item.image
+    tag(a,'b',item.标题+' ↗')
+    tag(box,'small',item.署名)
+  }
+})
+</script>

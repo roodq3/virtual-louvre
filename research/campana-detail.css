@@ -1,0 +1,21 @@
+.gallery { position: relative; overflow: hidden; }
+#room { overflow: hidden; width: 100%; min-width: 0; }
+#photo { position: absolute; max-width: none; height: auto; }
+#scale {
+  position: absolute; top: 10px; right: 10px; z-index: 1;
+  font-size: 13px; background: #1c241cee; color: #fff8e8;
+  padding: 8px 13px; border: 1px solid #fff7e88c;
+}
+#scale:hover { background: #874624; }
+.focus-area {
+  position: absolute; border: 2px solid #fff2c4;
+  background: #fff7c211; box-shadow: 0 0 0 2400px #10180e55;
+}
+.focus-area:hover { background: #fff7c233; }
+.pin[data-ark] { transform: translate(-50%, calc(-100% - 10px)); }
+.pin[data-ark]::after { height: 9px; }
+.pin[hidden], .focus-area[hidden] { display: none; }
+@media (max-width: 480px) {
+  #scale { top: 6px; right: 6px; padding: 5px 8px; }
+  .pin[data-ark] { width: 20px; height: 20px; font-size: 12px; }
+}

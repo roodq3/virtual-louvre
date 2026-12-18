@@ -1,0 +1,1257 @@
+[
+  {
+    "id": 1774,
+    "n": "334",
+    "ark": "cl010006165",
+    "inv": "E 22768",
+    "height": 0.139,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "后期至托勒密时期（推定）",
+      "Late to Ptolemaic Period (attributed)"
+    ],
+    "title": [
+      "戴内梅斯头巾的国王头像",
+      "King wearing the nemes headdress"
+    ],
+    "description": [
+      "国王的侧脸从石灰岩面微微凸起。头巾垂直的边线掠过耳后，石面还留着雕刻用的定位线。石板背面还刻着一双腿。",
+      "The king’s profile rises just above the limestone. The straight edge of his headdress falls behind the ear, and guide lines remain on the stone. The sculptor used the back for another study, a pair of legs."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006165/0000060649_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1182,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 13.9,
+        "width": 11.0
+      }
+    ],
+    "width": 0.11
+  },
+  {
+    "id": 1775,
+    "n": "334",
+    "ark": "cl010006167",
+    "inv": "E 22770",
+    "height": 0.17,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "后期至托勒密时期（推定）",
+      "Late to Ptolemaic Period (attributed)"
+    ],
+    "title": [
+      "侧面人头像习作",
+      "Study of a head in profile"
+    ],
+    "description": [
+      "雕刻者在石面以下刻出侧脸，细细勾出耳廓、眼角与双唇。沿着额头和鼻梁的凹槽，阴影连成了一条清晰的轮廓线。",
+      "A narrow shadow runs from the forehead down the bridge of the nose. The sculptor cut the profile into the limestone, picking out the curves of the ear, the corner of the eye and the lips in sunk relief."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006167/0000060651_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 17.0,
+        "width": 10.0
+      }
+    ],
+    "width": 0.1
+  },
+  {
+    "id": 1776,
+    "n": "334",
+    "ark": "cl010011724",
+    "inv": "E 10825 G",
+    "height": 0.11,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "后期至托勒密时期（推定）",
+      "Late to Ptolemaic Period (attributed)"
+    ],
+    "title": [
+      "戴蓝冠的国王头像残片",
+      "Fragment of a king in the blue crown"
+    ],
+    "description": [
+      "王冠的弧线连接额头与后脑，耳部仍清晰可见。下半张脸已经缺失，王冠边缘的浅浮雕仍很清晰。",
+      "The blue crown curves over the king’s forehead towards the back of his head. A break cuts across the lower face, leaving the finely carved ear and the edge of the crown above the temple."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000011724/0001279610_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      977
+    ],
+    "measuredCm": [
+      {
+        "height": 11.0,
+        "length": 12.5,
+        "thickness": 2.5
+      }
+    ],
+    "width": 0.125,
+    "depth": 0.025
+  },
+  {
+    "id": 1777,
+    "n": "334",
+    "ark": "cl010006878",
+    "inv": "E 14228",
+    "height": 0.13699999999999998,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "后期至托勒密时期（推定）",
+      "Late to Ptolemaic Period (attributed)"
+    ],
+    "title": [
+      "公牛浮雕习作",
+      "Sculptor’s study of a bull"
+    ],
+    "description": [
+      "公牛的背脊从高耸的肩部平缓地滑向尾根，腹部与四肢之间露出凿低的石面。石板底面还刻着另一头牛。",
+      "The bull’s back slopes gently from its high shoulders towards the tail. Stone cut away below the belly brings the legs into relief. A second bull is engraved on the underside of the block."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006878/0000060648_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1208
+    ],
+    "measuredCm": [
+      {
+        "height": 13.7,
+        "width": 16.3,
+        "thickness": 2.5
+      }
+    ],
+    "width": 0.163,
+    "depth": 0.025
+  },
+  {
+    "id": 1778,
+    "n": "334",
+    "ark": "cl010009852",
+    "inv": "E 11133 2",
+    "height": 0.145,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "后期至托勒密时期（推定）",
+      "Late to Ptolemaic Period (attributed)"
+    ],
+    "title": [
+      "佩项圈的男子躯干习作",
+      "Study of a man wearing a broad collar"
+    ],
+    "description": [
+      "宽项圈贴着男子的胸口，一只手臂斜向下伸到石板边缘。前胸和肩部用浅浮雕刻成，翻面还能看到双腿的习作。",
+      "A broad collar follows the curve of the chest. One arm reaches down to the edge of the slab. The sculptor modelled the chest and shoulders in low relief and used the other face to study a pair of legs."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000009852/0000729254_OG.JPG",
+    "credit": "© 2013 Musée du Louvre / Département des Antiquités égyptiennes",
+    "pixels": [
+      1500,
+      1219
+    ],
+    "measuredCm": [
+      {
+        "height": 14.5,
+        "width": 14.0,
+        "thickness": 2.8
+      }
+    ],
+    "width": 0.14,
+    "depth": 0.027999999999999997
+  },
+  {
+    "id": 1779,
+    "n": "334",
+    "ark": "cl010011690",
+    "inv": "E 11133 1",
+    "height": 0.195,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "后期至托勒密时期（推定）",
+      "Late to Ptolemaic Period (attributed)"
+    ],
+    "title": [
+      "国王腰身浮雕习作",
+      "Study of a king in a kilt"
+    ],
+    "description": [
+      "短裙的下缘呈圆弧形，衣带旁垂下象征王权的兽尾。这件残存的躯干习作着重刻画了手臂、腰部和裙边的衔接。",
+      "The curved hem of a short kilt and the animal tail at the waist belong to the dress of a king. The surviving fragment shows how the sculptor brought the contours of the arm, waist and cloth together."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000011690/0000579409_OG.JPG",
+    "credit": "© 2013 Musée du Louvre / Département des Antiquités égyptiennes",
+    "pixels": [
+      1021,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 19.5,
+        "width": 11.0,
+        "thickness": 2.2
+      }
+    ],
+    "width": 0.11,
+    "depth": 0.022000000000000002
+  },
+  {
+    "id": 1780,
+    "n": "334",
+    "ark": "cl010008469",
+    "inv": "E 15590",
+    "height": 0.295,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十八王朝",
+      "Dynasty 18"
+    ],
+    "title": [
+      "绘有哈托尔圣牛杯的浮雕",
+      "Relief of a cup with the Hathor cow"
+    ],
+    "description": [
+      "莲花形的杯上立着一头母牛，头顶日轮和双羽，显出女神哈托尔的身份。石面仍能分辨出红、绿、蓝和白色的颜料。",
+      "A cow stands above a lotus cup. The sun disc and pair of ostrich feathers on her head identify the goddess Hathor. Red, green, blue and white pigments survive on the raised limestone relief."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000008469/0000060647_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      894,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 29.5,
+        "width": 16.5
+      }
+    ],
+    "width": 0.165
+  },
+  {
+    "id": 1781,
+    "n": "334",
+    "ark": "cl010015953",
+    "inv": "E 11551",
+    "height": 0.245,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "公元前 589 至 570 年",
+      "589–570 BC"
+    ],
+    "title": [
+      "神祇迎接阿普里斯王的方格画稿",
+      "Gridded drawing of King Apries among the gods"
+    ],
+    "description": [
+      "石面上的方格间，一位披豹皮的国王站在诸神中间。鹰首神蒙图向他递出象征生命的安卡符号。象形文字中保留了阿普里斯的两组王名。",
+      "A faint grid crosses the drawing of a king in a leopard skin flanked by gods. Falcon-headed Montu holds out the ankh, the sign of life. Hieroglyphs preserve the throne name and birth name of Apries."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000015953/0000060715_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1218
+    ],
+    "measuredCm": [
+      {
+        "height": 24.5,
+        "width": 29.5,
+        "thickness": 3.6
+      }
+    ],
+    "width": 0.295,
+    "depth": 0.036000000000000004
+  },
+  {
+    "id": 1782,
+    "n": "334",
+    "ark": "cl010213541",
+    "inv": "E 33167",
+    "height": 0.36,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "阿蒙涅姆赫特三世时期",
+      "Reign of Amenemhat III"
+    ],
+    "title": [
+      "刻有阿蒙涅姆赫特三世王名的石座",
+      "Limestone block bearing the name of Amenemhat III"
+    ],
+    "description": [
+      "三列象形文字提到阿蒙涅姆赫特三世、索贝克与荷鲁斯。刻痕里还留着含铜的绿色颜料。这块厚重的石灰岩可能曾承托雕像，也可能用作供桌。",
+      "Three columns of hieroglyphs name Amenemhat III, Sobek and Horus. Traces of a copper-based green pigment remain in the incisions. The heavy limestone block may have supported a statue or served as an offering table."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000213541/0000348637_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1198
+    ],
+    "measuredCm": [
+      {
+        "height": 36.0,
+        "width": 43.5,
+        "depth": 39.0
+      }
+    ],
+    "width": 0.435,
+    "depth": 0.39
+  },
+  {
+    "id": 1783,
+    "n": "334",
+    "ark": "cl010022343",
+    "inv": "E 13991",
+    "height": 0.55,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十八王朝末至第十九王朝",
+      "Late Dynasty 18 to Dynasty 19"
+    ],
+    "title": [
+      "门框上的内弗尔霍特普夫妇",
+      "Neferhotep and his wife on a doorjamb"
+    ],
+    "description": [
+      "两人并肩坐着，女子把手搭在男子肩头。裙子的细褶一直垂到脚边，与男子短袖上的褶纹相呼应。铭文称内弗尔霍特普为工队长。",
+      "A woman rests her hand on the shoulder of the man seated beside her. The fine pleats of her gown echo those on his short sleeves. An inscription identifies Neferhotep as a foreman."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000022343/0000371219_OG.JPG",
+    "credit": "© 2015 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 55.0,
+        "width": 32.0,
+        "thickness": 20.0
+      }
+    ],
+    "width": 0.32,
+    "depth": 0.2
+  },
+  {
+    "id": 1784,
+    "n": "334",
+    "ark": "cl010024401",
+    "inv": "E 13989",
+    "height": 0.725,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "拉美西斯二世时期",
+      "Reign of Ramesses II"
+    ],
+    "title": [
+      "持叉铃奏乐的女子与王室神像",
+      "A woman playing sistra before a royal couple"
+    ],
+    "description": [
+      "圆顶石碑上层，女子双手各执一柄叉铃，向端坐的阿蒙霍特普一世和雅赫摩斯·奈弗尔塔利奏乐。下层亲属依次列队。红黑两色的画线与初刻的凹痕同时保留下来。",
+      "In the upper register a woman plays two sistra before the seated Amenhotep I and Ahmose-Nefertari. A procession of relatives fills the lower register. Red and black drawing lines remain beside the first engraved strokes on this unfinished stele."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000024401/0000080204_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1044,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 72.5,
+        "width": 49.5
+      }
+    ],
+    "width": 0.495
+  },
+  {
+    "id": 1785,
+    "n": "334",
+    "ark": "cl010022869",
+    "inv": "N 200",
+    "height": 1.53,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "塞索斯特里斯一世时期",
+      "Reign of Senusret I"
+    ],
+    "title": [
+      "埃姆哈特的假门石碑",
+      "False-door stele of Emhat"
+    ],
+    "description": [
+      "层层内收的石框围成一扇象征性的门。上方的埃姆哈特坐在供桌前，门上刻有一对乌加特眼。纵行铭文向阿努比斯与奥西里斯祈求供奉。",
+      "Successive recesses frame a symbolic doorway. Emhat sits at an offering table above it, and a pair of wedjat eyes looks out from the door. Vertical lines of text invoke Anubis and Osiris in an offering formula."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000022869/0000145195_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      986,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 153.0,
+        "width": 85.0,
+        "thickness": 20.0
+      }
+    ],
+    "width": 0.85,
+    "depth": 0.2
+  },
+  {
+    "id": 1786,
+    "n": "334",
+    "ark": "cl010013749",
+    "inv": "E 12074",
+    "height": 0.6,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十八王朝早期",
+      "Early Dynasty 18"
+    ],
+    "title": [
+      "莲花纹长颈陶罐",
+      "Tall jar with lotus bands"
+    ],
+    "description": [
+      "高挑的罐身向下收成尖底。白色陶衣上，一道道红黑细线把莲花、花瓣与短线纹分隔开来。",
+      "The tall body tapers to a pointed base. Fine red and black lines divide the lotus flowers, petals and short painted strokes into bands against a white slip."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000013749/0000579927_OG.JPG",
+    "credit": "© 2013 Musée du Louvre / Département des Antiquités égyptiennes",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 60.0,
+        "diameter": 16.0
+      }
+    ],
+    "width": 0.16,
+    "diameter": 0.16
+  },
+  {
+    "id": 1787,
+    "n": "334",
+    "ark": "cl010007719",
+    "inv": "N 882 8",
+    "height": 0.287,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "新王国",
+      "New Kingdom"
+    ],
+    "title": [
+      "花瓣与生命符号纹陶罐",
+      "Jar painted with petals and signs of life"
+    ],
+    "description": [
+      "一圈圈花瓣和圆点将陶罐分成数道纹带，蓝、红与深棕色交替出现。花纹间还能找到象形文字中代表生命的安卡符号。",
+      "Petals and circles form bands of blue, red and dark brown around the jar. Among the painted motifs is the ankh, the hieroglyph for life."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007719/0000060746_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1050,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 28.7,
+        "diameter": 23.0
+      }
+    ],
+    "width": 0.23,
+    "diameter": 0.23
+  },
+  {
+    "id": 1788,
+    "n": "334",
+    "ark": "cl010006636",
+    "inv": "E 11265",
+    "height": 0.348,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "阿玛尔纳时期至第十八王朝末",
+      "Amarna Period to late Dynasty 18"
+    ],
+    "title": [
+      "绘有沼泽与水鸟的陶瓶",
+      "Vessel painted with ducks in the marshes"
+    ],
+    "description": [
+      "鸭子穿行在纸莎草和莲花之间。陶工用赭色、红色、黑色与蓝色描画沼泽景物，让交叠的植物沿着曲面铺展开来。",
+      "Ducks move among stems of papyrus and lotus. Ochre, red, black and blue carry this marsh scene around the curving surface of the pot."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006636/0000061727_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 34.8
+      }
+    ]
+  },
+  {
+    "id": 1789,
+    "n": "334",
+    "ark": "cl010072964",
+    "inv": "E 21817",
+    "height": 0.24,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "公元前 1388 至 1295 年",
+      "1388–1295 BC"
+    ],
+    "title": [
+      "花瓣纹收腰陶瓶",
+      "Waisted vessel with painted petals"
+    ],
+    "description": [
+      "宽阔的瓶口下方，器身先向内收紧，再鼓成卵形。横向的彩带围住一圈直立花瓣，凸显了瓶身最饱满的部分。",
+      "Below a wide mouth the vessel narrows sharply before swelling into an oval body. Painted bands frame a row of upright petals around its fullest part."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000072964/0001279882_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 24.0,
+        "diameter": 11.5
+      }
+    ],
+    "width": 0.115,
+    "diameter": 0.115
+  },
+  {
+    "id": 1790,
+    "n": "334",
+    "ark": "cl010010098",
+    "inv": "N 882 1",
+    "height": 0.263,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "拉美西斯时期",
+      "Ramesside Period"
+    ],
+    "title": [
+      "莲花与花环纹双耳罐",
+      "Two-handled jar painted with lotuses and garlands"
+    ],
+    "description": [
+      "红、黄、绿和深浅两种蓝色组成繁密的花环。成排的花瓣顺着罐腹的弧度排列，两侧的把手像从花丛间伸出。",
+      "Garlands in red, yellow, green and two shades of blue encircle the vessel. Rows of petals follow the swelling body, with a handle rising through the decoration on either side."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010098/0000074810_OG.JPG",
+    "credit": "© 2010 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1173,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 26.3,
+        "diameter": 13.7
+      }
+    ],
+    "width": 0.13699999999999998,
+    "diameter": 0.13699999999999998
+  },
+  {
+    "id": 1791,
+    "n": "334",
+    "ark": "cl010007589",
+    "inv": "N 882 4",
+    "height": 0.303,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "托勒密时期",
+      "Ptolemaic Period"
+    ],
+    "title": [
+      "网格与植物纹双耳罐",
+      "Two-handled jar with latticework and plants"
+    ],
+    "description": [
+      "乳白色陶衣上，棕色线条在罐身上部交织成网格。下方一圈枝叶向两侧舒展，与肩部成对的小耳相呼应。",
+      "Brown lines cross in a lattice on the upper part of this cream-slipped jar. Sprays of foliage spread out below the pair of small handles at the shoulder."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007589/0000060745_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 30.3,
+        "diameter": 14.5
+      }
+    ],
+    "width": 0.145,
+    "diameter": 0.145
+  },
+  {
+    "id": 1792,
+    "n": "334",
+    "ark": "cl010030054",
+    "inv": "E 30421",
+    "height": 0.165,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "公元前 3800 至 3600 年",
+      "3800–3600 BC"
+    ],
+    "title": [
+      "红陶直筒瓶",
+      "Slender red pottery bottle"
+    ],
+    "description": [
+      "瓶口微微外撇，细长的瓶身在下部稍稍鼓起。磨光的砖红色陶面沿着瓶身映出柔和的亮光。",
+      "The rim flares slightly above a long body that swells near the base. A soft sheen runs down the polished brick-red clay."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000030054/0000060752_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 16.5,
+        "diameter": 5.9
+      }
+    ],
+    "width": 0.059000000000000004,
+    "diameter": 0.059000000000000004
+  },
+  {
+    "id": 1793,
+    "n": "334",
+    "ark": "cl010009650",
+    "inv": "E 22532",
+    "height": 0.17,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "公元前 3600 至 3200 年",
+      "3600–3200 BC"
+    ],
+    "title": [
+      "黑口红陶罐",
+      "Black-topped red jar"
+    ],
+    "description": [
+      "黑色从罐口向肩部晕开，衬出下方温暖的红色陶身。这种黑口红陶是埃及史前涅伽达文化的代表性器物。",
+      "Black spreads from the rim towards the shoulder, setting off the warm red of the body. This contrast is characteristic of black-topped pottery from Egypt’s prehistoric Naqada culture."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000009650/0000060753_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 17.0,
+        "diameter": 9.5
+      }
+    ],
+    "width": 0.095,
+    "diameter": 0.095
+  },
+  {
+    "id": 1794,
+    "n": "334",
+    "ark": "cl010372493",
+    "inv": "AF 13703",
+    "height": 0.135,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "公元前 3800 至 3600 年",
+      "3800–3600 BC"
+    ],
+    "title": [
+      "黑口卵形红陶罐",
+      "Small black-topped ovoid jar"
+    ],
+    "description": [
+      "漆黑的口沿与红色陶身相接，深色区域的下缘起伏不齐。器腹向下逐渐收窄，留下一个小巧的平底。",
+      "A dark band at the rim meets the red clay in an uneven line. The egg-shaped body narrows towards a small flat base."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000372493/0001279885_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 13.5
+      }
+    ]
+  },
+  {
+    "id": 1795,
+    "n": "334",
+    "ark": "cl010010629",
+    "inv": "E 16577 BIS",
+    "height": 0.13,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第六王朝",
+      "Dynasty 6"
+    ],
+    "title": [
+      "磨光红陶罐",
+      "Polished red vessel"
+    ],
+    "description": [
+      "罐身略宽于器高，轮廓低而圆。陶工先在胎体上涂布细泥浆，再磨出平滑的红色表面。它出自埃及第六王朝的遗存。",
+      "Slightly wider than it is tall, the pot has a low, rounded profile. A coat of fine clay slip was polished to give the surface its red sheen. The vessel dates to the Sixth Dynasty."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010629/0000060751_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1148,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 13.0,
+        "diameter": 14.0
+      }
+    ],
+    "width": 0.14,
+    "diameter": 0.14
+  },
+  {
+    "id": 1796,
+    "n": "334",
+    "ark": "cl010372495",
+    "inv": "E 22517",
+    "height": 0.08900000000000001,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "年代未详",
+      "Undated"
+    ],
+    "title": [
+      "黑色亮面小罐",
+      "Small glossy black jar"
+    ],
+    "description": [
+      "不到九厘米高的小罐有着饱满的圆腹，短颈上方翻出薄薄的口沿。亮黑色的表面使罐肩的弧线格外醒目。",
+      "Less than nine centimetres tall, the jar has a round body, a short neck and a thin projecting rim. Its glossy black finish catches the light at the shoulder."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000372495/0001279617_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1120,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 8.9
+      }
+    ]
+  },
+  {
+    "id": 1797,
+    "n": "334",
+    "ark": "cl010008796",
+    "inv": "E 21863",
+    "height": 0.2,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "早王朝时期",
+      "Early Dynastic Period"
+    ],
+    "title": [
+      "粉褐色卵形罐",
+      "Ovoid jar of pinkish clay"
+    ],
+    "description": [
+      "这件早王朝时期的陶罐高二十厘米，直径约十一厘米。罐身从肩部向下收拢，粉褐色陶土显出流畅的卵形轮廓。",
+      "This Early Dynastic jar stands twenty centimetres high and measures about eleven across. The pinkish clay body narrows below the shoulder in a long, egg-shaped curve."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000008796/0000060756_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1099,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 20.0,
+        "diameter": 11.0
+      }
+    ],
+    "width": 0.11,
+    "diameter": 0.11
+  },
+  {
+    "id": 1798,
+    "n": "334",
+    "ark": "cl010013493",
+    "inv": "E 21804",
+    "height": 0.105,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "可能为中王国时期",
+      "Possibly Middle Kingdom"
+    ],
+    "title": [
+      "刻有网格的穿孔小罐",
+      "Pierced jar with incised latticework"
+    ],
+    "description": [
+      "罐肩一圈细密的斜线交叉成网，旁边点缀着小圆点。粉色的陶胎上另有四个穿孔。",
+      "Fine diagonal cuts cross to form a band of latticework around the shoulder. Small dots complete the pattern. Four holes pierce the pink clay."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000013493/0000060586_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1022
+    ],
+    "measuredCm": [
+      {
+        "height": 10.5,
+        "diameter": 12.8
+      }
+    ],
+    "width": 0.128,
+    "diameter": 0.128
+  },
+  {
+    "id": 1799,
+    "n": "334",
+    "ark": "cl010021634",
+    "inv": "E 5808",
+    "height": 0.175,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第三中间期至第二十六王朝",
+      "Third Intermediate Period to Dynasty 26"
+    ],
+    "title": [
+      "贝斯神面陶壶",
+      "Jug with the face of Bes"
+    ],
+    "description": [
+      "圆鼓的壶腹上显出贝斯神的脸。眉眼和胡须由刻线与贴上的小块陶泥组成，壶柄藏在面孔背后。",
+      "The face of Bes emerges from the rounded body of the jug. Incised lines and small pieces of applied clay form the brows, eyes and beard. The handle sits behind the face."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000021634/0000060585_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 17.5,
+        "width": 10.0
+      }
+    ],
+    "width": 0.1
+  },
+  {
+    "id": 1800,
+    "n": "334",
+    "ark": "cl010019151",
+    "inv": "N 938",
+    "height": 0.2,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "新王国",
+      "New Kingdom"
+    ],
+    "title": [
+      "刻有胡伊名字的陶制仿器",
+      "Model vessel inscribed for Huy"
+    ],
+    "description": [
+      "这件仿制陶器带有把手和圈足，细颈之下是浑圆的器腹。红褐色表面施有彩绘和光亮的涂层，象形文字中可读出胡伊的名字。",
+      "This model has a handle, a foot and a rounded body below a narrow neck. Paint and a glossy coating cover the reddish-brown clay. The hieroglyphs give the name Huy."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000019151/0000060743_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 20,
+        "diameter": 13.4
+      }
+    ],
+    "width": 0.134,
+    "diameter": 0.134
+  },
+  {
+    "id": 1801,
+    "n": "334",
+    "ark": "cl010007720",
+    "inv": "N 1278",
+    "height": 0.145,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "新王国",
+      "New Kingdom"
+    ],
+    "title": [
+      "绘有红色供奉铭文的陶罐",
+      "Pot with a red offering inscription"
+    ],
+    "description": [
+      "波浪线绕过圆鼓的罐身。白底上写着红色象形文字，组成祈求供物的祭祀用语。",
+      "Wavy lines run around the rounded body of this New Kingdom pot. Red hieroglyphs stand out against a white ground and form a prayer for offerings."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007720/0000060741_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1045,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 14.5,
+        "diameter": 10.0
+      }
+    ],
+    "width": 0.1,
+    "diameter": 0.1
+  },
+  {
+    "id": 1802,
+    "n": "334",
+    "ark": "cl010013057",
+    "inv": "N 936",
+    "height": 0.157,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "拉美西斯时期至第二十一王朝（推定）",
+      "Ramesside Period to Dynasty 21 (attributed)"
+    ],
+    "title": [
+      "仿玻璃垂花纹罐",
+      "Pot with a festoon pattern imitating glass"
+    ],
+    "description": [
+      "黑、白、红三色纹带垂成连续的弧形，模仿玻璃器上的装饰。罐颈已经缺失，罐身上的象形文字仍保留着阿蒙神船主管佩尼蒙的名字。",
+      "Bands of black, white and red dip into loops that imitate the decoration of glass vessels. The neck is lost, but the hieroglyphs preserve the name of Penimen, overseer of the barque of Amun."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000013057/0000060742_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1138,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 15.7,
+        "diameter": 11.1
+      }
+    ],
+    "width": 0.111,
+    "diameter": 0.111
+  },
+  {
+    "id": 1803,
+    "n": "334",
+    "ark": "cl010029009",
+    "inv": "E 13211",
+    "height": 0.53,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "新王国",
+      "New Kingdom"
+    ],
+    "title": [
+      "陶棺上的面具与胸饰",
+      "Face and chest from a pottery coffin"
+    ],
+    "description": [
+      "逝者双臂交叠在胸前，长发垂至肩部。陶面呈赭红色，手指和衣袖的细节从大块弧面上微微凸起。",
+      "The arms cross over the chest below locks of hair falling to the shoulders. Fingers and cuffs rise in low relief from the curved, red-ochre surface of the coffin."
+    ],
+    "medium": [
+      "陶土",
+      "Terracotta"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000029009/0000584578_OG.JPG",
+    "credit": "© 2013 Musée du Louvre / Département des Antiquités égyptiennes",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 53.0,
+        "width": 39.5,
+        "thickness": 3.0
+      }
+    ],
+    "width": 0.395,
+    "depth": 0.03
+  }
+]

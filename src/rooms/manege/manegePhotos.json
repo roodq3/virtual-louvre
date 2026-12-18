@@ -1,0 +1,53 @@
+{
+  "405": [
+    [
+      "manege21",
+      ["骑术厅 · 2021", "Salle du Manège · 2021"],
+      "© 2021 Musée du Louvre, Dist. GrandPalaisRmn / Nicolas Guiraud",
+      "https://collections.louvre.fr/media/room_image/_E1A7385.jpg",
+      [
+        [1423, 30.36, 53.97],
+        [1424, 34.75, 56.28],
+        [1425, 38.19, 57.18],
+        [1426, 40.22, 56.79],
+        [1427, 72.2, 57.95],
+        [1428, 52.02, 67.44],
+        [1429, 52.36, 55.0],
+        [1430, 52.29, 45.13]
+      ]
+    ],
+    [
+      "manege23",
+      ["窗前的两对雕塑 · 2023", "Two Pairs by the Windows · 2023"],
+      "Tangopaso · Public domain",
+      "https://commons.wikimedia.org/wiki/File:Statues_de_la_salle_du_Man%C3%A8ge_du_Louvre.jpg",
+      [
+        [1423, 29.27, 47.5],
+        [1424, 45.1, 47.22],
+        [1425, 59.69, 51.94],
+        [1426, 67.08, 50.83]
+      ]
+    ],
+    [
+      "manege12",
+      ["砖石拱顶 · 2012", "Brick and Stone Vault · 2012"],
+      "SpirosK · CC BY-SA 2.0",
+      "https://commons.wikimedia.org/wiki/File:Salle_du_Man%C3%A8ge_au_Louvre_(7648906696).jpg",
+      []
+    ],
+    [
+      "manegeCapital20",
+      ["柱头雕饰 · 2016", "Sculpted Capital · 2016"],
+      "Darafsh · CC BY-SA 3.0",
+      "https://commons.wikimedia.org/wiki/File:Salle_du_Man%C3%A8ge_-_Louvre_-_image_08.jpg",
+      []
+    ],
+    [
+      "manegeCapital30",
+      ["柱头雕饰 · 2016", "Sculpted Capital · 2016"],
+      "Darafsh · CC BY-SA 3.0",
+      "https://commons.wikimedia.org/wiki/File:Salle_du_Man%C3%A8ge_au_Louvre_(698).jpg",
+      []
+    ]
+  ]
+}

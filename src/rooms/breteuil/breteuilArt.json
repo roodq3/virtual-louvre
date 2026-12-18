@@ -1,0 +1,213 @@
+[
+  {
+    "id": 2471,
+    "n": "618",
+    "ark": "cl010074461",
+    "inv": "MNR 572",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "安托万－弗朗索瓦·卡莱",
+      "Antoine-François Callet"
+    ],
+    "date": [
+      "1774 至 1776 年",
+      "1774–1776"
+    ],
+    "medium": [
+      "贴裱于石膏上的画布",
+      "Canvas mounted on plaster"
+    ],
+    "title": [
+      "波旁宫小套间会客厅穹顶画",
+      "Dome painting for the reception room of the Palais Bourbon"
+    ],
+    "description": [
+      "孔代亲王为波旁宫的小套间委托绘制了这幅穹顶画。画中的栏杆围成一圈，鲜红的帷幕越过栏沿，仿佛垂到了观者所在的房间里。画作于 1947 年在柏林的一处仓库中被寻回。",
+      "The Prince of Condé commissioned this dome painting for his private apartments in the Palais Bourbon. A red curtain spills over a painted balustrade into the space of the room below. The painting was recovered from a Berlin depot in 1947."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000074461/0000347025_OG.JPG",
+    "credit": "© 2014 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      584,
+      650
+    ],
+    "measuredCm": [
+      {
+        "diameter": 350.0
+      }
+    ],
+    "diameter": 3.5
+  },
+  {
+    "id": 2472,
+    "n": "618",
+    "ark": "cl010098596",
+    "inv": "OA 5242",
+    "lic": "Public domain",
+    "artist": [
+      "据让－约瑟夫·富库原作",
+      "After Jean Joseph Foucou"
+    ],
+    "date": [
+      "约 1780 年",
+      "c. 1780"
+    ],
+    "medium": [
+      "着色铜、鎏金铜",
+      "Patinated and gilt bronze"
+    ],
+    "title": [
+      "十二枝女像烛台之一",
+      "Figure candelabrum with twelve lights I"
+    ],
+    "description": [
+      "身着古典长衣的女子一臂高举，手中握着缠绕葡萄藤的长杖。鎏金的枝条从杖顶的浅盘向外伸展，最上层的一支烛托收住了整组轮廓。",
+      "A woman in classical dress raises a staff entwined with vines. Gilt branches spread from a shallow dish at its tip and rise in tiers to a single candle socket at the top."
+    ],
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Rotonde_Breteuil_%28Louvre%29.jpg",
+    "credit": "十二枝女像烛台组 · Salle Breteuil, ensemble · Tangopaso, Wikimedia Commons · Public domain",
+    "pixels": [
+      2112,
+      2816
+    ],
+    "measuredCm": [
+      {
+        "height": 144.0,
+        "width": 57.5,
+        "diameter": 30.5
+      }
+    ],
+    "height": 1.44,
+    "width": 0.575,
+    "diameter": 0.305
+  },
+  {
+    "id": 2473,
+    "n": "618",
+    "ark": "cl010098597",
+    "inv": "OA 5243",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "据让－约瑟夫·富库原作",
+      "After Jean Joseph Foucou"
+    ],
+    "date": [
+      "约 1780 年",
+      "c. 1780"
+    ],
+    "medium": [
+      "着色铜、鎏金铜",
+      "Patinated and gilt bronze"
+    ],
+    "title": [
+      "十二枝女像烛台之二",
+      "Figure candelabrum with twelve lights II"
+    ],
+    "description": [
+      "女子将重心落在一条腿上，衣褶随着腰身的倾斜而转折。深色铜像衬出金色长杖，杖顶的十二枝烛托层层向上展开。",
+      "The figure rests her weight on one leg, the folds of her robe following the tilt of her hips. The dark patina of the bronze sets off the gilded staff and the tiers of twelve lights above it."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000098597/0000868434_OG.JPG",
+    "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "pixels": [
+      749,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 141.5,
+        "width": 57.5,
+        "diameter": 30.5
+      }
+    ],
+    "height": 1.415,
+    "width": 0.575,
+    "diameter": 0.305
+  },
+  {
+    "id": 2474,
+    "n": "618",
+    "ark": "cl010104582",
+    "inv": "OA 5244",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "据让－约瑟夫·富库原作",
+      "After Jean Joseph Foucou"
+    ],
+    "date": [
+      "约 1780 年",
+      "c. 1780"
+    ],
+    "medium": [
+      "着色铜、鎏金铜",
+      "Patinated and gilt bronze"
+    ],
+    "title": [
+      "十二枝女像烛台之三",
+      "Figure candelabrum with twelve lights III"
+    ],
+    "description": [
+      "这组烛台曾陈设在巴黎的布吕努瓦府邸。女子所持长杖上盘着葡萄藤，烛枝上的螺旋凹槽将这种回旋的线条一直引向顶端。",
+      "This set of candelabra once stood in the Hôtel de Brunoy in Paris. Vines coil around the staff held by the figure. The spiral fluting of the branches continues that winding movement above her head."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104582/0000868445_OG.JPG",
+    "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "pixels": [
+      661,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 144.0,
+        "width": 57.5,
+        "diameter": 30.5
+      }
+    ],
+    "height": 1.44,
+    "width": 0.575,
+    "diameter": 0.305
+  },
+  {
+    "id": 2475,
+    "n": "618",
+    "ark": "cl010114273",
+    "inv": "OA 5245",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "据让－约瑟夫·富库原作",
+      "After Jean Joseph Foucou"
+    ],
+    "date": [
+      "约 1780 年",
+      "c. 1780"
+    ],
+    "medium": [
+      "着色铜、鎏金铜",
+      "Patinated and gilt bronze"
+    ],
+    "title": [
+      "十二枝女像烛台之四",
+      "Figure candelabrum with twelve lights IV"
+    ],
+    "description": [
+      "两座相配的女像烛台以相反的姿态举杖。烛枝从浅盘向两旁弯出，再向上托起烛座。这组作品曾装点杜伊勒里宫中约瑟芬皇后的会客厅。",
+      "The paired figures raise their staffs in mirror image. Branches curl out from a shallow bowl before turning upwards to hold the candles. The set once furnished a salon in Empress Joséphine’s apartments in the Tuileries Palace."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000114273/0000868446_OG.JPG",
+    "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "pixels": [
+      645,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 141.5,
+        "width": 57.5,
+        "diameter": 30.5
+      }
+    ],
+    "height": 1.415,
+    "width": 0.575,
+    "diameter": 0.305
+  }
+]

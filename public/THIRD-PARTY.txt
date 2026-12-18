@@ -1,0 +1,328 @@
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+Supplementary wall views for the internal study edition
+mollien24.jpg   Shonagon, CC0, 10 September 2024
+https://commons.wikimedia.org/wiki/File:Salle_Mollien_%28salle_700%29_-_Palais_du_Louvre_-_2024.jpg
+mollien10.jpg   vasse nicolas,antoine, CC BY 2.0, 26 February 2010
+https://commons.wikimedia.org/wiki/File:Les_tableaux_magistraux_-_Legros%2C_Gericault_et_autre_Delacroix_-_Mus%C3%A9e_du_Louvre_%284388821245%29.jpg
+daru16.jpg   Mario Leonardo Iñiguez, CC BY 2.0, 27 March 2016
+https://commons.wikimedia.org/wiki/File:Salle_Daru_%2829663932033%29.jpg
+daru19.jpg   Cheng-en Cheng, CC BY-SA 2.0, 25 September 2019
+https://commons.wikimedia.org/wiki/File:Room_75%2C_Louvre_Museum%2C_25_September_2019.jpg
+These views use Wikimedia's 960 pixel image sizes. Interactive points are separate HTML controls.
+https://creativecommons.org/licenses/by/2.0/
+https://creativecommons.org/licenses/by-sa/2.0/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Works 503 and 522. Photographs by Philippe Lelong. CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Saint_Joseph_Charpentier.jpg
+https://commons.wikimedia.org/wiki/File:Ang%C3%A9lique_et_M%C3%A9dor.jpg
+Wikimedia 1920 pixel version with downscaled thumbnails. The image license is unchanged.
+Object-specific attribution and image sources are available in the bilingual catalogue.
+
+Gallery 707. Public domain photograph by Tangopaso, 9 December 2021.
+https://commons.wikimedia.org/wiki/File:Salle_Duch%C3%A2tel_1.jpg
+Ceiling surround. Photograph by Livioandronico2013, CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:The_triumph_of_french_painting_The_apotheosis_of_Poussin%2C_Le_Sueur_and_Le_Brune_-_Louvre.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+The resized photograph and the mapping to the curved coves are shared under the same license.
+Images of RF 265, MI 715, MI 714 and MI 713 © GrandPalaisRmn (musée du Louvre) / Gérard Blot (RF 265) and Michel Urtado (MI 713–715).
+INV 6626 © 2015 Musée du Louvre, Dist. GrandPalaisRmn / Etienne Revault.
+https://collections.louvre.fr/en/ark:/53355/cl010066248
+https://collections.louvre.fr/en/ark:/53355/cl010064959
+https://collections.louvre.fr/en/ark:/53355/cl010064960
+https://collections.louvre.fr/en/ark:/53355/cl010064961
+https://collections.louvre.fr/en/ark:/53355/cl010060953
+
+Source of historical catalogue information: Musée du Louvre, https://collections.louvre.fr/
+Textual records under the Etalab Open Licence. Individual records accessible by their ARK.
+June 2025 snapshot via https://huggingface.co/datasets/Agathe1489/Louvre-ARK
+Selected fields, abridged descriptions, translations, room mappings and search indexes by this project.
+Images are subject to separate rights. The open licence for text does not extend to photographs.
+Terms: https://collections.louvre.fr/en/page/cgu
+
+Galerie d’Apollon • photographs via Wikimedia Commons. Full photographs and reduced textures. Rectification, cropping, repetition, illumination and mapping in the 3D view. Adapted images retain the licences below.
+art/600.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Appolllon_Le_Triomphe_de_Cyb%C3%A8le_par_Guichard.JPG
+art/601.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Callet_-_le_Printemps_ou_Z%C3%A9phyr_et_Flore_couronnant_Cyb%C3%A8le.JPG
+art/602.jpg • Shonagon • PDM https://creativecommons.org/publicdomain/mark/1.0/ • https://commons.wikimedia.org/wiki/File:L%27Hiver_-_Jean-Jacques_Lagren%C3%A9e_-_Mus%C3%A9e_du_Louvre_Peintures_INV_5568.jpg
+art/603.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Le_Brun_Le_Soir_ou_Morph%C3%A9e.JPG
+art/604.jpg • Shonagon • PDM https://creativecommons.org/publicdomain/mark/1.0/ • https://commons.wikimedia.org/wiki/File:L%E2%80%99Eau_ou_Le_Triomphe_de_Neptune_et_d%E2%80%99Amphitrite_-_Charles_Le_Brun_-_Mus%C3%A9e_du_Louvre_Peintures_INV_2902.jpg
+art/605.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Le_Brun_La_Nuit_ou_Diane.JPG
+art/606.jpg • Shonagon • PDM https://creativecommons.org/publicdomain/mark/1.0/ • https://commons.wikimedia.org/wiki/File:L%27Aurore_-_Charles-Louis_M%C3%BCller_-_Mus%C3%A9e_du_Louvre_Peintures_INV_6825_%3B_INV_2955.jpg
+art/607.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Durameau_L%C3%A9t%C3%A9_ou_Ceres_et_ses_compagnes_implorant_le_soleil.JPG
+art/608.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Taraval_-_L%E2%80%99Automne_ou_Le_Triomphe_de_Bacchus_et_d%E2%80%99Ariane.JPG
+art/609.jpg • Shonagon • PDM https://creativecommons.org/publicdomain/mark/1.0/ • https://commons.wikimedia.org/wiki/File:Castor_ou_L%27%C3%89toile_du_matin_-_Antoine_Renou_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7420.jpg
+art/610.jpg • MOSSOT • CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 • https://commons.wikimedia.org/wiki/File:Palais_du_Louvre_-_Galerie_d%27Apollon_-_Delacroix_-_Apollon_terrassant_le_serpent_Python.JPG
+art/611.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Goujon_-_Tapisserie_Gobelins.JPG
+art/612.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Androuet_du_Cerceau_%E2%80%93_Tapisserie_Gobelins.JPG
+art/613.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Sarrazin_-_Tapisserie.JPG
+art/614.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Visconti_%E2%80%93_Tapisserie_Gobelins.JPG
+art/615.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Perrault_%E2%80%93_Tapisserie_Gobelins.JPG
+art/616.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Pilon_-_Tapisserie.JPG
+art/617.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Poussin_%E2%80%93_Tapisserie_Gobelins.JPG
+art/618.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Le_Sueur_-_Tapisserie.JPG
+art/619.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Duperac_-_Tapisserie.JPG
+art/620.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Anguier_-_Tapisserie.JPG
+art/621.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Fran%C3%A7ois_Ier_%E2%80%93_Tapisserie_Gobelins.JPG
+art/622.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Delorme_%E2%80%93_Tapisserie_Gobelins.JPG
+art/623.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Chambiges_Pierre_%E2%80%93_Tapisserie_Gobelins.JPG
+art/624.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Romanelli_%E2%80%93_Tapisserie_Gobelins.JPG
+art/625.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Bullant%E2%80%93_Tapisserie_Gobelins.JPG
+art/626.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Le_Mercier_-_Tapisserie_Gobelins.JPG
+art/627.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_LouisXIV_-_Tapisserie_Gobelins.JPG
+art/628.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Hardouin_Mansart_%E2%80%93_Tapisserie_Gobelins.JPG
+art/629.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Lescot_%E2%80%93_Tapisserie_Gobelins.JPG
+art/630.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Mignard%E2%80%93_Tapisserie_Gobelins.JPG
+art/631.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Coustou_%E2%80%93_Tapisserie_Gobelins.JPG
+art/632.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Coysevox_%E2%80%93_Tapisserie_Gobelins.JPG
+art/633.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Percier_%E2%80%93_Tapisserie_Gobelins.JPG
+art/634.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Henri_IV_-_Tapisserie_Gobelins.JPG
+art/635.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Girardon_%E2%80%93_Tapisserie_Gobelins.JPG
+art/636.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Le_Brun_-_Tapisserie.JPG
+art/637.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Le_N%C3%B4tre_%E2%80%93_Tapisserie_Gobelins.JPG
+art/638.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon-_Louvre_-_Philippe_Auguste_%E2%80%93_Tapisserie_Gobelins.JPG
+textures/ap39.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Louvre_Galerie_Apollon_Grotesque_1.JPG
+textures/ap40.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Louvre_Galerie_Apollon_Grotesque_2.JPG
+textures/ap41.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Louvre_Galerie_Apollon_Grotesque_3.JPG
+textures/ap42.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Louvre_Galerie_Apollon_Grotesque_4.JPG
+textures/ap43.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Louvre_Galerie_Apollon_Grotesque_5.JPG
+textures/ap44.jpg • Faqscl • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Louvre_Galerie_Apollon_Grotesque_6.JPG
+rooms/ap54.jpg • Sailko • CC BY 2.5 https://creativecommons.org/licenses/by/2.5 • https://commons.wikimedia.org/wiki/File:Galleria_d%27apollo_04.JPG
+rooms/ap56.jpg • Mario Leonardo Iñiguez • CC BY 2.0 https://creativecommons.org/licenses/by/2.0 • https://commons.wikimedia.org/wiki/File:General_view_of_the_Galerie_d%27Apollon_%2829998163890%29.jpg
+rooms/ap62.jpg • Thomas Roessler • CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 • https://commons.wikimedia.org/wiki/File:Louvre%2C_Galerie_d%27_Apollon_8541040745_Jpg_%28165453737%29.jpg
+textures/ap79.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2823%29.jpg
+textures/ap81.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2825%29.jpg
+textures/ap82.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2826%29.jpg
+textures/ap87.jpg • Thesupermat • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Paris_-_Palais_du_Louvre_-_PA00085992_-_2015_-_002.jpg
+textures/ap88.jpg • Thesupermat • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Paris_-_Palais_du_Louvre_-_PA00085992_-_2015_-_004.jpg
+textures/ap105.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2807%29.jpg
+textures/ap118.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2820%29.jpg
+textures/ap122.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2828%29.jpg
+textures/ap125.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2832%29.jpg
+textures/ap128.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2835%29.jpg
+textures/ap130.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2837%29.jpg
+textures/ap135.jpg • Neoclassicism Enthusiast • CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 • https://commons.wikimedia.org/wiki/File:Detail_of_the_Galerie_d%27Apollon_%2842%29.jpg
+
+Salon Denon (701). Photographs resized for display. The clerestory projection
+and mirrored centre ornament derived from the first and third photographs
+are available under their respective original licences.
+rooms/denon0.jpg • Mbzt • CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ • https://commons.wikimedia.org/wiki/File:P1080776_Louvre_salle_rwk.JPG
+rooms/denon5.jpg • smerikal • CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ • https://commons.wikimedia.org/wiki/File:Louvres_most_astounding_room_%286235584118%29.jpg
+rooms/denon7.jpg • smerikal • CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ • https://commons.wikimedia.org/wiki/File:Salon_Denon_%286235582484%29.jpg
+rooms/denon8.jpg • Kimberly Vardeman • CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ • https://commons.wikimedia.org/wiki/File:Salon_Denon_%286284452707%29.jpg
+
+Susa (231). Photographs were resized for display. The mappings of the case fronts, lion faces and south window remain under their respective photographic licences.
+rooms/susa-1.jpg • Rama · CC BY-SA 3.0 FR https://creativecommons.org/licenses/by-sa/3.0/fr/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre%2C_room_231%2C_display_case_1_%28P5280658%29.jpg
+rooms/susa-2.jpg • Rama · CC BY-SA 3.0 FR https://creativecommons.org/licenses/by-sa/3.0/fr/ • https://commons.wikimedia.org/wiki/File:Display_2_room_231-P5280650.jpg
+rooms/susa-3.jpg • Rama · CC BY-SA 3.0 FR https://creativecommons.org/licenses/by-sa/3.0/fr/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre%2C_room_231%2C_display_case_3_%28P5280659%29.jpg
+rooms/susa-4.jpg • Rama · CC BY-SA 3.0 FR https://creativecommons.org/licenses/by-sa/3.0/fr/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre%2C_room_231%2C_display_case_4_%28P5280649%29.jpg
+rooms/susa-front.jpg • Onceinawhile · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre_-_Room_231_%28315%29.jpg
+rooms/susa-stone.jpg • Onceinawhile · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ • https://commons.wikimedia.org/wiki/File:Galet_sculpture%2C_SB_6_%282022_312%29.jpg
+art/654-fronts.jpg • Darafsh • CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ • https://commons.wikimedia.org/wiki/File:Statue_de_lion-gardien%2C_SB_98_%281144%29.jpg
+art/655-fronts.jpg • Darafsh • CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ • https://commons.wikimedia.org/wiki/File:Statue_de_lion-gardien%2C_SB_99_%281103%29.jpg
+The Louvre and GrandPalaisRmn images below are reproduced for personal study only. Image rights remain with the respective rights holders.
+rooms/291729-full.jpg • ©I. M. Pei / Musée du Louvre © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/room_image/Salle-231_03.jpg
+art/650.jpg, art/650s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000121485/0001202689_OG.JPG
+art/650-3.jpg, art/650-3s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000121485/0001202764_OG.JPG
+art/650-5.jpg, art/650-5s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000121485/0001202766_OG.JPG
+art/650-8.jpg, art/650-8s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000121485/0001202769_OG.JPG
+art/651.jpg, art/651s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174448/0001202676_OG.JPG
+art/651-1.jpg, art/651-1s.jpg • © 2013 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174448/0000226946_OG.JPG
+art/651-7.jpg, art/651-7s.jpg • © Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville • https://collections.louvre.fr/media/cache/large/0000000021/0000174448/0000226943_OG.JPG
+art/652.jpg, art/652s.jpg • © 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau • https://collections.louvre.fr/media/cache/large/0000000021/0000174482/0000836505_OG.JPG
+art/652-2.jpg, art/652-2s.jpg • © 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau • https://collections.louvre.fr/media/cache/large/0000000021/0000174482/0000836503_OG.JPG
+art/652-1.jpg, art/652-1s.jpg • © 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau • https://collections.louvre.fr/media/cache/large/0000000021/0000174482/0000836498_OG.JPG
+art/652-3.jpg, art/652-3s.jpg • © 2018 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau • https://collections.louvre.fr/media/cache/large/0000000021/0000174482/0000836504_OG.JPG
+art/653.jpg, art/653s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174483/0001202692_OG.JPG
+art/653-19.jpg, art/653-19s.jpg • © 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux • https://collections.louvre.fr/media/cache/large/0000000021/0000174483/0000229515_OG.JPG
+art/653-3.jpg, art/653-3s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174483/0001202771_OG.JPG
+art/653-4.jpg, art/653-4s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174483/0001202772_OG.JPG
+art/654.jpg, art/654s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174520/0001202664_OG.JPG
+art/654-4.jpg, art/654-4s.jpg • © 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux • https://collections.louvre.fr/media/cache/large/0000000021/0000174520/0000230991_OG.JPG
+art/654-1.jpg, art/654-1s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174520/0001202732_OG.JPG
+art/654-3.jpg, art/654-3s.jpg • © 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux • https://collections.louvre.fr/media/cache/large/0000000021/0000174520/0000230990_OG.JPG
+art/655.jpg, art/655s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174521/0001202665_OG.JPG
+art/655-3.jpg, art/655-3s.jpg • © 2008 GrandPalaisRmn (musée du Louvre) / Franck Raux • https://collections.louvre.fr/media/cache/large/0000000021/0000174521/0000230996_OG.JPG
+art/655-1.jpg, art/655-1s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174521/0001202733_OG.JPG
+art/655-5.jpg, art/655-5s.jpg • © Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville • https://collections.louvre.fr/media/cache/large/0000000021/0000174521/0000230993_OG.JPG
+art/656.jpg, art/656s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174596/0001202694_OG.JPG
+art/656-4.jpg, art/656-4s.jpg • © 1998 GrandPalaisRmn (musée du Louvre) / RMN Agence photo • https://collections.louvre.fr/media/cache/large/0000000021/0000174596/0000229746_OG.JPG
+art/656-2.jpg, art/656-2s.jpg • © 2013 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000174596/0000229744_OG.JPG
+art/657.jpg, art/657s.jpg • © 2023 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000180406/0001202677_OG.JPG
+art/657-5.jpg, art/657-5s.jpg • © 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux • https://collections.louvre.fr/media/cache/large/0000000021/0000180406/0000229634_OG.JPG
+art/657-1.jpg, art/657-1s.jpg • © 2013 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000180406/0000232671_OG.JPG
+art/657-3.jpg, art/657-3s.jpg • © 2013 Musée du Louvre, Dist. GrandPalaisRmn / Raphaël Chipault • https://collections.louvre.fr/media/cache/large/0000000021/0000180406/0000232675_OG.JPG
+views/sb14473-side.jpg • Zunkir · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ • https://commons.wikimedia.org/wiki/File:Bracelet_Sb_14473_coupe.jpg
+views/sb14473-top.jpg • ALFGRN · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ • https://commons.wikimedia.org/wiki/File:Indus_bracelet_made_of_Fasciolaria_Trapezium_or_Xandus_Pyrum_imported_to_Susa_in_2600-1700_BCE_LOUVRE_Sb14473.jpg
+views/susa-shelf.jpg • Darafsh · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre%2C_room_231%2C_display_case_4_%281308%29.jpg
+
+Room 602. Reference photographs on Wikimedia Commons
+rooms/royal602.jpg | Tangopaso | 2019-01-16 | Public domain | https://commons.wikimedia.org/?curid=76112192 | Also sampled for valance and cornice textures.
+rooms/ceiling602.jpg | Sandra Soster | 2019-01-20 | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/ | https://commons.wikimedia.org/?curid=122599317 | Resized.
+rooms/parnassus602.jpg | MOSSOT | 2014-06-21 | CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/ | https://commons.wikimedia.org/?curid=33528783 | Resized.
+rooms/east602.jpg | Cheng-en Cheng | 2019-09-25 | CC BY-SA 2.0 | https://creativecommons.org/licenses/by-sa/2.0/ | https://commons.wikimedia.org/?curid=90173429 | Resized. Floor textile uses a perspective-corrected and mirrored detail with adjusted colour. This adapted texture is also licensed under CC BY-SA 2.0.
+Room 602 collection images | Individual credits in the catalogue and research/602-plates.csv | https://collections.louvre.fr/
+
+Room 609 | https://commons.wikimedia.org/?curid=50508996 and https://commons.wikimedia.org/?curid=162913228 | Tangopaso | Public domain | July 2016 and March 2025
+Room 609 | Cabinet views | Rama, Wikimedia Commons | CC BY-SA 3.0 FR | https://creativecommons.org/licenses/by-sa/3.0/fr/ | 12 July 2019 | https://commons.wikimedia.org/?curid=86222734 https://commons.wikimedia.org/?curid=86294860 https://commons.wikimedia.org/?curid=86294865 https://commons.wikimedia.org/?curid=86242552 https://commons.wikimedia.org/?curid=86295533 https://commons.wikimedia.org/?curid=86296982 | thumbnails unmodified, portions displayed in the gallery
+Room 609 | Mounted prism, HG 983,003,0004 | https://commons.wikimedia.org/?curid=86299779 | Rama, Wikimedia Commons | CC BY-SA 3.0 FR | https://creativecommons.org/licenses/by-sa/3.0/fr/ | 12 July 2019 | original photograph
+Room 609 | Catalogue images and decorative panelling details | Credits in research/609-plates.csv | https://collections.louvre.fr/
+
+Room 610 | Marie Leszczynska room, slant-top secretary and flower clock | Tangopaso, Wikimedia Commons | Public domain | 28 February 2018, 6 April 2018 and 27 March 2025 | https://commons.wikimedia.org/?curid=67161644 https://commons.wikimedia.org/?curid=68365711 https://commons.wikimedia.org/?curid=162994056
+Room 610 | Catalogue photographs and details | Credits in research/610-plates.csv | https://collections.louvre.fr/
+Room 611 | Two room views, desk and writing accessories | Tangopaso, Wikimedia Commons | Public domain | 28 February 2018 | https://commons.wikimedia.org/?curid=67184845 https://commons.wikimedia.org/?curid=67184854 https://commons.wikimedia.org/?curid=67184975 https://commons.wikimedia.org/?curid=67185024 https://commons.wikimedia.org/?curid=67185011
+Room 611 | Table à la Bourgogne | Shonagon, Wikimedia Commons | CC0 | 12 October 2023 | https://commons.wikimedia.org/?curid=139312036
+Room 611 | Catalogue photographs and details | Credits in research/611-plates.csv | https://collections.louvre.fr/
+Room 612 | Room with tapestries and fireplace, clock and chair (OA 6566) | Tangopaso, Wikimedia Commons | Public domain | 28 February 2018 | https://commons.wikimedia.org/?curid=67160386 https://commons.wikimedia.org/?curid=67160402 https://commons.wikimedia.org/?curid=67160418
+Room 612 | Green salon and chandelier | BCPBruno1952, Wikimedia Commons | CC0 | 3 October 2025 | https://commons.wikimedia.org/?curid=176181914
+Room 612 | Catalogue photographs and details | Credits in research/612-plates.csv | https://collections.louvre.fr/
+Room 613 | Red commode and writing table, mirror and fireplace | Tangopaso, Wikimedia Commons | Public domain | 29 March 2019 | https://commons.wikimedia.org/?curid=78729467 https://commons.wikimedia.org/?curid=78729508
+Room 613 | Catalogue photographs, mirror, textile and woodwork details | Credits in research/613-plates.csv | https://collections.louvre.fr/
+Room 614 | Galerie Louis XV and portrait of the Dauphin | Tangopaso, Wikimedia Commons | Public domain | 8 February 2019 | https://commons.wikimedia.org/?curid=77243226
+Room 614 | Cabinet details from the gallery photograph 291802 and 189 catalogue photographs | Credits in research/614-plates.csv and Louvre-614.csv | https://collections.louvre.fr/
+Room 615 | Grand salon d'Abondant, mantel and seating | Tangopaso, Wikimedia Commons | Public domain | 28 February 2018 | https://commons.wikimedia.org/?curid=67185077 https://commons.wikimedia.org/?curid=67185139
+Room 615 | Boiseries OA 11234 and 32 accession records | Credits and source URLs in research/615-plates.csv | https://collections.louvre.fr/
+Room 616 | Salle Piranèse | Tangopaso, Wikimedia Commons | Public domain | 10 May 2019 | https://commons.wikimedia.org/?curid=80288766 https://commons.wikimedia.org/?curid=80288814 https://commons.wikimedia.org/?curid=80288884
+Room 616 | 164 collection records | Credits and source URLs in research/616-plates.csv | https://collections.louvre.fr/
+Room 617 | Tangopaso, Wikimedia Commons | Public domain | July 2017, February 2018, May 2019 | https://commons.wikimedia.org/?curid=80288946 https://commons.wikimedia.org/?curid=80288992 https://commons.wikimedia.org/?curid=80289021 https://commons.wikimedia.org/?curid=80289223 https://commons.wikimedia.org/?curid=80289286 https://commons.wikimedia.org/?curid=67238094 https://commons.wikimedia.org/?curid=67238116 https://commons.wikimedia.org/?curid=61657491 https://commons.wikimedia.org/?curid=67238045 https://commons.wikimedia.org/?curid=67228303
+Room 617 | 66 collection records | Credits and source URLs in research/617-plates.csv | https://collections.louvre.fr/
+Room 618 | Dome and installation | Public domain | Tangopaso, Wikimedia Commons https://commons.wikimedia.org/?curid=77243334 (including full installation view for OA 5242) | Antoine-François Callet https://commons.wikimedia.org/?curid=71634267 https://commons.wikimedia.org/?curid=101555464
+Room 618 | 24 collection photographs | Credits and source URLs in research/618-plates.csv | https://collections.louvre.fr/
+Room 618 from Room 620 | Tangopaso, Wikimedia Commons | Public domain | February 2025 | https://commons.wikimedia.org/?curid=159447503
+Rooms 619 & 620 | Historical display, 8 February 2019 | Tangopaso, Wikimedia Commons, public domain | https://commons.wikimedia.org/?curid=77270619 https://commons.wikimedia.org/?curid=77270700
+Rooms 619 & 620 | 271 collection photographs | Individual sources and credits in research/619-plates.csv and research/620-plates.csv | https://collections.louvre.fr/
+Room 621 | Eight museum photographs and two installation views | research/621-plates.csv, research/621-references.csv | https://collections.louvre.fr/
+Passage de Luynes and Riahi | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=161319243 https://commons.wikimedia.org/?curid=134740351 https://commons.wikimedia.org/?curid=159447503
+Room 620 | Case 1A | Individual sources and credits in research/620-tea-plates.csv
+Room 622 | 41 Louvre photographs · individual credits in research/622-plates.csv | https://collections.louvre.fr/
+Chambre de Parade | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=46758461 https://commons.wikimedia.org/?curid=46758532 https://commons.wikimedia.org/?curid=46758568 https://commons.wikimedia.org/?curid=46758591 https://commons.wikimedia.org/?curid=46758681 https://commons.wikimedia.org/?curid=47731400 https://commons.wikimedia.org/?curid=63662980 https://commons.wikimedia.org/?curid=63662990 https://commons.wikimedia.org/?curid=116084720 https://commons.wikimedia.org/?curid=116085190 https://commons.wikimedia.org/?curid=116085242
+Room 623 | 144 Louvre photographs · individual credits in research/623-plates.csv | https://collections.louvre.fr/
+Galerie Basile de Schlichting | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=78757368 https://commons.wikimedia.org/?curid=46427437
+Room 624 | 38 Louvre photographs · individual credits in research/624-plates.csv | https://collections.louvre.fr/
+Room 624 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=135038135
+Room 624 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=135038197
+Room 624 | Shonagon · Wikimedia Commons · CC0 | https://commons.wikimedia.org/?curid=145051359
+Room 624 | Shonagon · Wikimedia Commons · CC0 | https://commons.wikimedia.org/?curid=145051368
+Room 625 | 13 Louvre photographs and one harp view by Tangopaso (public domain) · individual credits in research/625-plates.csv | https://collections.louvre.fr/
+Room 625 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=50509348
+Room 625 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=50509371
+Room 625 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=66771644
+Room 625 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=66771674
+Room 625 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=66771695
+Room 625 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=68365741
+Room 625 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=68366071
+Room 625 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=135166670
+Room 626 | 25 Louvre photographs · individual credits in research/626-plates.csv | https://collections.louvre.fr/
+Room 626 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=67238521
+Room 626 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=67238549
+Room 626 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=68366291
+Room 626 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=68366515
+Room 626 | Shonagon · Wikimedia Commons · CC0 | https://commons.wikimedia.org/?curid=145051360
+Room 627 | 117 Louvre photographs · individual credits in research/627-covers.csv | https://collections.louvre.fr/
+Room 627 | © 2019 Musée du Louvre, Dist. GrandPalaisRmn / Antoine Mongodin | https://collections.louvre.fr/media/room_image/_MG_8759.jpg
+Room 627 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=77270471
+Room 627 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=45743748
+Room 627 | Shonagon · Wikimedia Commons · CC0 | https://commons.wikimedia.org/?curid=144852636
+Room 627 | Shonagon · Wikimedia Commons · CC0 | https://commons.wikimedia.org/?curid=145051365
+Room 627 | Shonagon · Wikimedia Commons · CC0 | https://commons.wikimedia.org/?curid=145051367
+Room 628 | 93 Louvre photographs · individual credits in research/628-covers.csv | https://collections.louvre.fr/
+Room 628 | © 2014 Musée du Louvre, Dist. GrandPalaisRmn / Olivier Ouadah | https://collections.louvre.fr/media/room_image/OO140369.jpg
+Room 628 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=46440769
+Room 628 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=46469662
+Room 628 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=46470776
+Room 628 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=46472983
+Room 628 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=45743865
+Room 629 | 23 Louvre photographs · individual credits in research/629-covers.csv | https://collections.louvre.fr/
+Room 629 | © 2019 Musée du Louvre, Dist. GrandPalaisRmn / Antoine Mongodin | https://collections.louvre.fr/media/room_image/_MG_6236.jpg
+Room 629 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=67267857
+Room 629 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=67267877
+Room 629 | xiquinhosilva · Wikimedia Commons · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/ | https://commons.wikimedia.org/?curid=67416333
+Room 630 | 22 Louvre photographs · individual credits in research/630-covers.csv | https://collections.louvre.fr/
+Room 630 | © 2021 Musée du Louvre, Dist. GrandPalaisRmn / Eric Sander | https://collections.louvre.fr/media/room_image/_ES_5127-Panorama%20ret.jpg
+Room 630 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=77243468
+Room 630 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=47725847
+Room 630 | © 2019 Musée du Louvre, Dist. GrandPalaisRmn / Eric Sander | https://collections.louvre.fr/media/cache/large/0000000021/0000101226/0001113479_OG.JPG
+Room 630 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=47725890
+Room 630 | mickaelschauli · Wikimedia Commons · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/ | https://commons.wikimedia.org/?curid=129249562
+Room 630 | mickaelschauli · Wikimedia Commons · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/ | https://commons.wikimedia.org/?curid=129249569
+Room 631 | 39 Louvre photographs · individual credits in research/631-covers.csv | https://collections.louvre.fr/
+Room 631 | © 2021 Musée du Louvre, Dist. GrandPalaisRmn / Eric Sander | https://collections.louvre.fr/media/room_image/_ES_4861-Panorama-Ret.jpg
+Room 631 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=50509282
+Room 631 | Jean-Pierre Dalbéra from Paris, France · Wikimedia Commons · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/ | https://commons.wikimedia.org/?curid=37213318
+Room 631 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=50509186
+Room 631 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=78757276
+Room 631 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=78757299
+Room 632 | 163 Louvre photographs · individual credits in research/632-covers.csv | https://collections.louvre.fr/
+Room 632 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=46473135
+Room 632 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=45943951
+Room 632 | KimonBerlin · Wikimedia Commons · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/ | https://commons.wikimedia.org/?curid=57506895
+Room 632 | Jean-Pierre Dalbéra from Paris, France · Wikimedia Commons · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/ | https://commons.wikimedia.org/?curid=37213315
+Room 632 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=46805417
+Room 632 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=46805571
+Room 632 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=76112269
+Room 632 | Tangopaso · Wikimedia Commons · Public domain | https://commons.wikimedia.org/?curid=78945272
+Room 632 | mickaelschauli · Wikimedia Commons · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/ | https://commons.wikimedia.org/?curid=129249579
+Room 633 | 246 Louvre photographs · individual credits in research/633-covers.csv | https://collections.louvre.fr/
+Room 633 | © 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps | https://collections.louvre.fr/media/room_image/CD201287.jpg\nRoom 634 | 753 Louvre photographs · credits in research/634-covers.csv | https://collections.louvre.fr/
+Room 634 | © 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps | https://collections.louvre.fr/media/room_image/CD201291.jpg
+Room 635 | 287 Louvre photographs · credits in research/635-covers.csv | https://collections.louvre.fr/
+Room 635 | © 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps | https://collections.louvre.fr/media/room_image/CD100846.jpg
+Room 636 | 441 Louvre photographs · credits in research/636-covers.csv | https://collections.louvre.fr/
+Room 636 | © 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps | https://collections.louvre.fr/media/room_image/CD201308.jpg
+Room 637 | 533 Louvre photographs · credits in research/637-covers.csv | https://collections.louvre.fr/
+Room 637 | © 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps | https://collections.louvre.fr/media/room_image/CD201316.jpg
+Room 638 | 144 Louvre photographs · credits in research/638-covers.csv | https://collections.louvre.fr/
+Room 638 | © 2010 Musée du Louvre, Dist. GrandPalaisRmn / Angèle Dequier | https://collections.louvre.fr/media/room_image/AD100321.jpg
+Room 639 | 102 Louvre photographs · credits in research/639-covers.csv | https://collections.louvre.fr/
+Room 639 | © 2020 Musée du Louvre, Dist. GrandPalaisRmn / Antoine Mongodin | https://collections.louvre.fr/media/room_image/_MG_9949.jpg
+Room 640 | 171 Louvre photographs · credits in research/640-covers.csv | https://collections.louvre.fr/
+Room 640 | © 2020 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps | https://collections.louvre.fr/media/room_image/CD201327.jpg
+Campana | 29 Louvre photographs · individual inventory numbers, sources and credits in research/651-seen.csv through 655-seen.csv | https://collections.louvre.fr/
+Room 651 | Tangopaso · 2019-03-13 · Public domain | https://commons.wikimedia.org/wiki/File:Greek_antiquities_in_the_Louvre_-_Room_44_D201903.jpg
+Room 652 | Tangopaso · 2019-03-13 · Public domain | https://commons.wikimedia.org/wiki/File:Greek_antiquities_in_the_Louvre_-_Room_44_D201903_b.jpg
+Room 653 | Tangopaso · 2019-03-13 · Public domain | https://commons.wikimedia.org/wiki/File:Greek_antiquities_in_the_Louvre_-_Room_42_D201903.jpg
+Room 653 | Tangopaso · 2019-03-13 · Public domain | https://commons.wikimedia.org/wiki/File:Greek_antiquities_in_the_Louvre_-_Room_39_D201903.jpg
+Room 654 | Tangopaso · 2019-03-13 · Public domain | https://commons.wikimedia.org/wiki/File:Greek_antiquities_in_the_Louvre_-_Room_41_D201903.jpg
+Room 655 | Tangopaso · 2019-03-13 · Public domain | https://commons.wikimedia.org/wiki/File:Greek_antiquities_in_the_Louvre_-_Room_40_D201903.jpg
+Campana | 25 additional Louvre images · inventory numbers, sources and credits in research/campana-plates.csv | https://collections.louvre.fr/
+rooms/susa-1-south.jpg • Darafsh · 2016-07-01 · resized · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_1_(1271).jpg
+rooms/susa-2-north.jpg • Darafsh · 2016-07-01 · resized · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_2_(1303).jpg
+rooms/susa-2-tools.jpg • Darafsh · 2016-07-01 · resized · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_2_(1304).jpg
+rooms/susa-2-south.jpg • Darafsh · 2016-07-01 · resized · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ • https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_2_(1305).jpg

@@ -1,0 +1,730 @@
+[
+  {
+    "id": 400,
+    "ark": "cl010067586",
+    "inv": "RF 2010 2",
+    "width": 1.6,
+    "height": 1.0,
+    "ratio": 1.5756302521008403,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000067586/0000135479_OG.JPG",
+    "credit": "© 2010 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1500,
+      952
+    ],
+    "n": "229"
+  },
+  {
+    "id": 402,
+    "ark": "cl010122557",
+    "inv": "AO 19857",
+    "width": 4.36,
+    "height": 4.2,
+    "ratio": 0.75,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122557/0000217141_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "n": "229"
+  },
+  {
+    "id": 403,
+    "ark": "cl010122688",
+    "inv": "AO 19862",
+    "width": 2.18,
+    "height": 5.52,
+    "ratio": 0.7493333333333333,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122688/0000217170_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1124,
+      1500
+    ],
+    "n": "229"
+  },
+  {
+    "id": 404,
+    "ark": "cl010122692",
+    "inv": "AO 19866",
+    "width": 0.55,
+    "height": 1.005,
+    "ratio": 0.7473333333333333,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122692/0000217212_OG.JPG",
+    "credit": "© 2004 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1121,
+      1500
+    ],
+    "n": "229"
+  },
+  {
+    "id": 405,
+    "ark": "cl010122698",
+    "inv": "AO 19873",
+    "width": 2.3,
+    "height": 3.3,
+    "ratio": 0.742,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122698/0000217232_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1113,
+      1500
+    ],
+    "n": "229"
+  },
+  {
+    "id": 406,
+    "ark": "cl010122702",
+    "inv": "AO 19878",
+    "width": 1.78,
+    "height": 2.9,
+    "ratio": 1.2733446519524618,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122702/0000217252_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1500,
+      1178
+    ],
+    "n": "229"
+  },
+  {
+    "id": 407,
+    "ark": "cl010122706",
+    "inv": "AO 19882",
+    "width": 2.43,
+    "height": 2.98,
+    "ratio": 0.906,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122706/0000931493_OG.JPG",
+    "credit": "© 2019 Musée du Louvre, Dist. GrandPalaisRmn / Mathieu Rabeau",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1359,
+      1500
+    ],
+    "n": "229"
+  },
+  {
+    "id": 408,
+    "ark": "cl010122711",
+    "inv": "AO 19888",
+    "width": 2.17,
+    "height": 3.08,
+    "ratio": 0.6993333333333334,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122711/0000217280_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1049,
+      1500
+    ],
+    "n": "229"
+  },
+  {
+    "id": 411,
+    "ark": "cl010122555",
+    "inv": "AO 7374",
+    "width": 0.5,
+    "height": 0.7,
+    "ratio": 0.7753333333333333,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122555/0000224516_OG.JPG",
+    "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1163,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "长须显贵头像",
+      "Head of a bearded dignitary"
+    ],
+    "description": [
+      "层层卷发沿后颈垂下，耳垂下悬着细长的耳饰。胡须的纹路在下巴处突然转成笔直的长线。",
+      "Rows of curls descend to the nape beside a long pendant earring. The lines of the beard straighten sharply beneath the chin."
+    ]
+  },
+  {
+    "id": 412,
+    "ark": "cl010122556",
+    "inv": "AO 7375",
+    "width": 0.45,
+    "height": 0.6,
+    "ratio": 0.8766666666666667,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122556/0001068000_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1315,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "戴耳坠的青年侍从",
+      "Young attendant with a pendant earring"
+    ],
+    "description": [
+      "侍从面朝左侧。光洁的脸颊和后颈层叠的卷发形成对照，耳饰一直垂到发梢。",
+      "The attendant looks left. A smooth cheek contrasts with the stacked curls on the nape, and a long earring reaches down into the hair."
+    ]
+  },
+  {
+    "id": 414,
+    "ark": "cl010122558",
+    "inv": "AO 19858",
+    "width": 4.4,
+    "height": 4.2,
+    "ratio": 0.664,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122558/0000232267_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      996,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "人首翼牛与腿间铭文",
+      "Winged bull with an inscription between its legs"
+    ],
+    "description": [
+      "沿翼牛的长侧面看去，四条牛腿迈开大步。腿间的石面刻满楔形文字，记述萨尔贡二世的王权与事业。",
+      "Four legs stride along the flank of the bull. Cuneiform between them commemorates Sargon II’s kingship and achievements."
+    ]
+  },
+  {
+    "id": 415,
+    "ark": "cl010122684",
+    "inv": "AO 1432",
+    "width": 0.55,
+    "height": 0.72,
+    "ratio": 0.8493333333333334,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122684/0001067988_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1274,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "蓄须的侍从",
+      "Bearded court attendant"
+    ],
+    "description": [
+      "长发在耳后分成一层层卷纹，胡须向下延伸到衣领。鬓发间露出一枚垂坠的耳饰。",
+      "The hair forms tiers of curls behind the ear. A pendant earring emerges between the hair and the beard reaching to the collar."
+    ]
+  },
+  {
+    "id": 416,
+    "ark": "cl010122685",
+    "inv": "AO 19859",
+    "width": 4.21,
+    "height": 4.28,
+    "ratio": 0.9753333333333334,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122685/0000217155_OG.JPG",
+    "credit": "© 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1463,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "五足翼牛",
+      "Five-legged winged bull"
+    ],
+    "description": [
+      "这头守护兽原重约三十吨。人的头颅戴着高冠，巨大的羽翼横过牛背，腿间的平面上还有成行的铭文。",
+      "This guardian weighed about thirty tonnes. A tall crown rises above a human face, wings stretch across the bull’s back and writing fills the space between its legs."
+    ]
+  },
+  {
+    "id": 417,
+    "ark": "cl010122687",
+    "inv": "AO 19861",
+    "width": 1.88,
+    "height": 4.5,
+    "ratio": 0.75,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122687/0000217163_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "制伏狮子的卷发英雄",
+      "Curly-haired hero subduing a lion"
+    ],
+    "description": [
+      "英雄把狮子紧紧夹在身侧，兽爪悬在空中。人物正面直视前方，成排的卷发在双肩上展开。",
+      "The hero grips a lion at his side, its paws suspended above the ground. He looks straight ahead, rows of curls spreading over his shoulders."
+    ]
+  },
+  {
+    "id": 421,
+    "ark": "cl010122691",
+    "inv": "AO 19865",
+    "width": 2.14,
+    "height": 3.3,
+    "ratio": 0.748,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122691/0000233375_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1122,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "手托器皿的有翼神灵",
+      "Winged spirit holding a vessel"
+    ],
+    "description": [
+      "有翼神灵向前伸出双手。长袍从腰部敞开，露出迈步的双腿，层层羽翼填满背后的石面。",
+      "A winged spirit holds out both hands. An open robe reveals the striding legs, and tiers of feathers fill the stone behind the figure."
+    ]
+  },
+  {
+    "id": 429,
+    "ark": "cl010122699",
+    "inv": "AO 19875",
+    "width": 1.0,
+    "height": 3.3,
+    "ratio": 0.7333333333333333,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122699/0000217239_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1100,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "举手的宫廷显贵",
+      "Court dignitary with a raised hand"
+    ],
+    "description": [
+      "显贵抬起右手，另一只手搭在长杖上。耳坠、螺旋手镯和长袍的流苏都刻得十分细密。",
+      "The dignitary raises his right hand and rests the other on a staff. Fine lines describe his earring, spiral bracelet and the fringes of the robe."
+    ]
+  },
+  {
+    "id": 430,
+    "ark": "cl010122700",
+    "inv": "AO 19876",
+    "width": 2.33,
+    "height": 3.22,
+    "ratio": 0.75,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122700/0000217242_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "并行的两名侍从",
+      "Two attendants in procession"
+    ],
+    "description": [
+      "一位侍从留着长须，另一位面颊光洁。两人并排向前，交叠的手臂和衣袍显出队列的前后关系。",
+      "One attendant has a long beard and the other is clean shaven. Overlapping arms and robes suggest the depth of the procession."
+    ]
+  },
+  {
+    "id": 431,
+    "ark": "cl010122701",
+    "inv": "AO 19877",
+    "width": 1.3,
+    "height": 3.28,
+    "ratio": 0.474,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122701/0000217248_OG.JPG",
+    "credit": "© 2012 GrandPalaisRmn (musée du Louvre) / Thierry Ollivier",
+    "pixels": [
+      711,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "宫廷弓手",
+      "Archer at court"
+    ],
+    "description": [
+      "弓手迈步向前，手里的长弓沿身体一侧向上延伸。短袍下露出小腿和系带的凉鞋。",
+      "The archer advances with a long bow rising beside him. A short robe leaves his calves and the straps of his sandals visible."
+    ]
+  },
+  {
+    "id": 433,
+    "ark": "cl010122703",
+    "inv": "AO 19879",
+    "width": 1.74,
+    "height": 2.9,
+    "ratio": 1.2733446519524618,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122703/0001060056_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1500,
+      1178
+    ],
+    "n": "229",
+    "title": [
+      "抬座椅与器皿的侍从",
+      "Attendants carrying a seat and a vessel"
+    ],
+    "description": [
+      "两名侍从用横杆抬起座椅。细长的椅腿和随行器皿在人物轮廓之间形成一组细密的线条。",
+      "Two attendants lift a seat on poles. The slender legs of the furniture and the accompanying vessel create a web of lines between them."
+    ]
+  },
+  {
+    "id": 437,
+    "ark": "cl010122707",
+    "inv": "AO 19883",
+    "width": 2.0,
+    "height": 2.82,
+    "ratio": 0.7613333333333333,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122707/0000217260_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1142,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "牵马的侍从",
+      "Attendant leading horses"
+    ],
+    "description": [
+      "侍从将缰绳收在手里。几匹马的头颈依次重叠，雕刻家只用一层浅浮雕便表现出整支马队。",
+      "The attendant gathers the reins in his hand. Overlapping heads and necks evoke a team of horses in a single shallow layer of stone."
+    ]
+  },
+  {
+    "id": 438,
+    "ark": "cl010122708",
+    "inv": "AO 19884",
+    "width": 2.28,
+    "height": 2.86,
+    "ratio": 0.8353333333333334,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122708/0000217265_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1253,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "搬运战车的侍从",
+      "Attendants carrying a chariot"
+    ],
+    "description": [
+      "两个身穿短袍的男子抬着战车前行。笔直的抬杆横过画面，车轮的辐条在他们身后展开。",
+      "Two men in short tunics carry a chariot. Straight poles cross the composition and wheel spokes fan out behind them."
+    ]
+  },
+  {
+    "id": 442,
+    "ark": "cl010122712",
+    "inv": "AO 19889",
+    "width": 4.09,
+    "height": 3.08,
+    "ratio": 1.3501350135013501,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122712/0000217292_OG.JPG",
+    "credit": "© 1995 GrandPalaisRmn (musée du Louvre) / Hervé Lewandowski",
+    "pixels": [
+      1500,
+      1111
+    ],
+    "n": "229",
+    "title": [
+      "海运雪松木",
+      "Shipping cedar by sea"
+    ],
+    "description": [
+      "船只拖曳长木料驶向岸边。卷曲的水纹之间，鱼、龟和螃蟹与人鱼、翼牛等神话生物共同出现。",
+      "Boats tow long timbers towards the shore. Fish, turtles and crabs share the swirling water with a fish-man and a winged bull."
+    ]
+  },
+  {
+    "id": 443,
+    "ark": "cl010122713",
+    "inv": "AO 19890",
+    "width": 2.3,
+    "height": 2.83,
+    "ratio": 0.7986666666666666,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122713/0000217295_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1198,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "海上船队与水族",
+      "Ships and creatures of the sea"
+    ],
+    "description": [
+      "长长的木料漂浮在船只之间。密集的波纹里还藏着海螺、鱼和带有人的上半身的水中生物。",
+      "Long logs drift among ships. Shells, fish and a creature with a human torso hide in the dense pattern of waves."
+    ]
+  },
+  {
+    "id": 444,
+    "ark": "cl010122714",
+    "inv": "AO 19891",
+    "width": 2.45,
+    "height": 1.97,
+    "ratio": 0.8073333333333333,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122714/0000217301_OG.JPG",
+    "credit": "© 2011 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1211,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "卸下雪松木的队伍",
+      "Unloading cedar logs"
+    ],
+    "description": [
+      "戴圆盔的士兵分组拉动长木料。平行排列的木干和斜坡上的队伍将视线从水边带向陆地。",
+      "Groups of soldiers in rounded helmets haul the timbers. Parallel logs and figures on a slope lead the eye from the water towards land."
+    ]
+  },
+  {
+    "id": 446,
+    "ark": "cl010122716",
+    "inv": "AO 19893",
+    "width": 0.46,
+    "height": 0.54,
+    "ratio": 0.7986666666666666,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122716/0000217305_OG.JPG",
+    "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1198,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "面向右侧的侍从头像",
+      "Attendant looking right"
+    ],
+    "description": [
+      "侍从光洁的下颌向右伸出，发束在后颈翻卷。长耳坠正好落在发卷与脸颊之间。",
+      "A smooth jaw projects to the right as the hair curls at the nape. A pendant earring falls between cheek and curls."
+    ]
+  },
+  {
+    "id": 447,
+    "ark": "cl010122717",
+    "inv": "AO 19894",
+    "width": 0.51,
+    "height": 0.58,
+    "ratio": 0.7886666666666666,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122717/0000217306_OG.JPG",
+    "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1183,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "戴头巾的贡使",
+      "Tribute bearer in a turban"
+    ],
+    "description": [
+      "头巾包住整个头顶，卷曲的胡须紧贴面颊。雕刻家用这两种不同的纹理区分布料与毛发。",
+      "A turban encloses the crown of the head. Closely curled hair covers the cheeks, contrasting with the smooth fabric above it."
+    ]
+  },
+  {
+    "id": 450,
+    "ark": "cl010122721",
+    "inv": "AO 19900",
+    "width": 0.68,
+    "height": 0.83,
+    "ratio": 0.75,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122721/0000217313_OG.JPG",
+    "credit": "© 2006 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "狮爪足圆形祭坛",
+      "Round altar with lion paws"
+    ],
+    "description": [
+      "圆形台面下是三角形支座，三个转角都雕成狮爪。沿台面边缘绕行，可以看到环绕一周的铭文。",
+      "A triangular support carries a round top. Each corner ends in a lion’s paw. An inscription runs around the edge of the tabletop."
+    ]
+  },
+  {
+    "id": 451,
+    "ark": "cl010122722",
+    "inv": "AO 19917",
+    "width": 0.79,
+    "height": 0.82,
+    "ratio": 0.9706666666666667,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122722/0000931506_OG.JPG",
+    "credit": "© 2019 Musée du Louvre, Dist. GrandPalaisRmn / Mathieu Rabeau",
+    "pixels": [
+      1456,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "戴额带的神灵头像",
+      "Head of a spirit wearing a diadem"
+    ],
+    "description": [
+      "一条窄额带穿过浓密的卷发。整齐排列的长须在下巴处与后颈的发卷相接。",
+      "A narrow diadem crosses thick curls. Carefully ordered rows of beard meet the curls descending from the back of the head."
+    ]
+  },
+  {
+    "id": 455,
+    "ark": "cl010122727",
+    "inv": "AO 22195",
+    "width": 0.56,
+    "height": 0.58,
+    "ratio": 0.8006666666666666,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122727/0000922434_OG.JPG",
+    "credit": "© 2003 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1201,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "圆顶发式的青年侍从",
+      "Young attendant with a rounded hairstyle"
+    ],
+    "description": [
+      "青年的头发沿颅顶形成圆弧，到了后颈又分成层层小卷。长耳坠从发间垂下。",
+      "The hair follows the rounded crown of the head and breaks into rows of curls at the nape. A long earring hangs beside the cheek."
+    ]
+  },
+  {
+    "id": 456,
+    "ark": "cl010122728",
+    "inv": "AO 22196",
+    "width": 0.52,
+    "height": 0.54,
+    "ratio": 0.8773333333333333,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122728/0001067994_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1316,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "面向左侧的侍从头像",
+      "Attendant looking left"
+    ],
+    "description": [
+      "这名侍从没有胡须，长发向肩头披开。几条斜线把头发分成前后两组卷纹。",
+      "The clean-shaven attendant looks to the left. Diagonal lines divide the long hair into groups of curls spreading towards the shoulder."
+    ]
+  },
+  {
+    "id": 457,
+    "ark": "cl010122729",
+    "inv": "AO 22197",
+    "width": 0.52,
+    "height": 0.5,
+    "ratio": 1.0,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000122729/0001067995_OG.JPG",
+    "credit": "© 2021 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "pixels": [
+      1500,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "有翼神灵头像残片",
+      "Fragmentary head of a winged spirit"
+    ],
+    "description": [
+      "一簇簇短卷组成浓密的胡须。头顶残存的角冠和耳侧的长坠仍能辨认。",
+      "Clusters of small curls form a dense beard. Parts of the horned crown and the pendant earring are still visible."
+    ]
+  },
+  {
+    "id": 459,
+    "ark": "cl010154431",
+    "inv": "AO 30043",
+    "width": 4.914,
+    "height": 4.953,
+    "ratio": 0.75,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000154431/0000221332_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "n": "229",
+    "title": [
+      "转首人首翼牛石膏翻模",
+      "Plaster cast of a winged bull with a turned head"
+    ],
+    "description": [
+      "巨大的牛身横向展开，人脸却从墙面转向观者。高冠上的两对角、长须和耳坠保留了原作的细节。",
+      "The bull’s body stretches sideways while its human face turns out towards the viewer. The cast preserves two pairs of horns, a long beard and earrings."
+    ]
+  },
+  {
+    "id": 460,
+    "ark": "cl010154545",
+    "inv": "AO 30228",
+    "width": 4.21,
+    "height": 4.28,
+    "ratio": 1.1980830670926517,
+    "lic": "Louvre CGU 4.1.1.2",
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000154545/0000221421_OG.JPG",
+    "credit": "© 2007 GrandPalaisRmn (musée du Louvre) / Franck Raux",
+    "pixels": [
+      1500,
+      1252
+    ],
+    "n": "229",
+    "title": [
+      "向左的人首翼牛石膏翻模",
+      "Plaster cast of a left-facing winged bull"
+    ],
+    "description": [
+      "长翼的羽毛从肩头延伸到臀部。这件翻模保留了原作五条腿的安排，从正面和侧面看各有不同的姿态。",
+      "Long feathers run from shoulder to rump. The cast preserves the five legs that give the guardian different poses from the front and side."
+    ]
+  }
+]

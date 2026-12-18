@@ -1,0 +1,131 @@
+[
+  {
+    "id": 1737,
+    "n": "338",
+    "ark": "cl010010048",
+    "inv": "N 131 A",
+    "width": 1.59,
+    "height": 1.12,
+    "depth": 0.15,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "拉美西斯二世时期",
+      "Reign of Ramesses II"
+    ],
+    "title": [
+      "拉美西斯二世向狮身神像献香与净水",
+      "Ramesses II offering incense and water to the sphinx"
+    ],
+    "description": [
+      "国王戴着蓝冠，向狮身神哈玛基斯举起手持香炉和水壶。浅浮雕保留了王者衣裙前方的三角形褶片。这块石灰岩出自吉萨大狮身人面像两爪之间，位于《梦碑》左侧。",
+      "Wearing the blue crown, the king presents a hand-held censer and a ewer to Harmachis in the form of a sphinx. The triangular apron of the royal kilt stands out in low relief. This limestone block came from the left of the Dream Stela between the paws of the Great Sphinx at Giza."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010048/0001377689_OG.JPG",
+    "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Photographe Inconnu",
+    "pixels": [
+      1500,
+      1000
+    ],
+    "measuredCm": [
+      {
+        "height": 112.0,
+        "length": 159.0,
+        "thickness": 15.0
+      }
+    ]
+  },
+  {
+    "id": 1738,
+    "n": "338",
+    "ark": "cl010010050",
+    "inv": "N 131 B",
+    "width": 1.435,
+    "height": 1.115,
+    "depth": 0.15,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "拉美西斯二世时期",
+      "Reign of Ramesses II"
+    ],
+    "title": [
+      "拉美西斯二世向哈玛基斯献香",
+      "Ramesses II burning incense before Harmachis"
+    ],
+    "description": [
+      "拉美西斯二世头戴条纹头巾，手持香炉，面向卧在台座上的狮身神。台座正面刻成宫殿外墙的样子。石块出自吉萨大狮身人面像两爪之间，位于《梦碑》右侧。",
+      "Ramesses II wears a striped headdress and holds out a censer to Harmachis. The sphinx rests on a pedestal carved to resemble the façade of a palace. This block stood to the right of the Dream Stela between the paws of the Great Sphinx at Giza."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000010050/0001377691_OG.JPG",
+    "credit": "© 2026 GrandPalaisRmn (musée du Louvre) / Photographe Inconnu",
+    "pixels": [
+      1500,
+      1000
+    ],
+    "measuredCm": [
+      {
+        "height": 111.5,
+        "length": 143.5,
+        "thickness": 15.0
+      }
+    ]
+  },
+  {
+    "id": 1739,
+    "n": "337",
+    "ark": "cl010022810",
+    "inv": "N 158",
+    "width": 0.895,
+    "height": 1.845,
+    "depth": 0.45,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "阿蒙涅姆赫特二世在位第八年",
+      "Year 8 of Amenemhat II"
+    ],
+    "title": [
+      "维齐尔塞努斯雷特石碑",
+      "Stela of the vizier Senusret"
+    ],
+    "description": [
+      "这方粉红花岗岩石碑刻有阿蒙涅姆赫特二世在位第八年的纪年。两个人物分列供桌两侧，一人坐着把手臂弯在胸前，另一人持杖站立。铭文列出塞努斯雷特担任过的官职。",
+      "This pink granite stela bears a date in year eight of Amenemhat II. An offering table separates a seated man with his arm bent across his chest from a standing man holding a staff. The inscriptions list the offices held by Senusret."
+    ],
+    "medium": [
+      "粉红花岗岩",
+      "Pink granite"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000022810/0001040834_OG.JPG",
+    "credit": "© 2021 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      929,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 184.5,
+        "width": 89.5,
+        "thickness": 45.0
+      }
+    ]
+  }
+]

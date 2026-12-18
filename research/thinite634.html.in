@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>634 · 早王朝时期 | Early Dynastic Egypt</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #27261f;
+        --olive: #444838;
+        --bronze: #835433;
+        --line: #d3cbbd;
+        background: #f6f3ed;
+        color: var(--ink);
+        font:
+          15px/1.6 system-ui,
+          sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+        color: inherit;
+      }
+      button,
+      select {
+        cursor: pointer;
+      }
+      button {
+        background: none;
+        border: 0;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      input:focus-visible,
+      select:focus-visible {
+        outline: 3px solid #c17230;
+        outline-offset: 2px;
+      }
+      header,
+      main,
+      .line,
+      .toolbar,
+      .byline,
+      #angles {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding: 12px 3.2vw;
+        color: var(--olive);
+      }
+      header b {
+        font: 26px Georgia;
+        letter-spacing: 4px;
+      }
+      header span,
+      .line {
+        font-size: 13px;
+        letter-spacing: 1px;
+      }
+      header button {
+        margin-left: auto;
+        border: 1px solid var(--line);
+        padding: 5px 14px;
+      }
+      main {
+        padding: 24px 3.2vw;
+        align-items: start;
+        gap: 3.4vw;
+      }
+      article {
+        width: 59%;
+        min-width: 0;
+      }
+      aside {
+        flex: 1;
+        min-width: 0;
+        position: sticky;
+        top: 18px;
+      }
+      h1,
+      h2 {
+        font-family: Georgia, 'Songti SC', serif;
+        font-weight: 500;
+        line-height: 1.22;
+        margin: 0 0 16px;
+      }
+      h1 {
+        font-size: clamp(26px, 2.2vw, 36px);
+      }
+      h2 {
+        font-size: clamp(22px, 1.8vw, 30px);
+      }
+      small,
+      .byline,
+      #rights {
+        color: #635d52;
+        font-size: 12px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+      }
+      .byline,
+      .line {
+        justify-content: space-between;
+        margin: 6px 0 16px;
+      }
+      .byline button {
+        white-space: nowrap;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        padding: 4px 0;
+      }
+      .line button {
+        font-size: 21px;
+        line-height: 1.5;
+        width: 36px;
+        border: 1px solid var(--line);
+      }
+      #meta {
+        color: var(--bronze);
+        flex: 1;
+      }
+      #room {
+        position: relative;
+        isolation: isolate;
+      }
+      #photo {
+        width: 100%;
+        display: block;
+      }
+      .pin {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        border: 1px solid #fcf9f1;
+        background: #242620b0;
+        color: #fff9ee;
+        box-shadow: 0 2px 8px #25231888;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        font-size: 14px;
+        line-height: 1;
+      }
+      .pin[data-ark] {
+        transform: translate(-50%, calc(-100% - 17px));
+      }
+      .pin[data-ark]::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 100%;
+        height: 15px;
+        width: 1px;
+        background: #fff9ee;
+        box-shadow: 1px 0 2px #352c1d;
+      }
+      .pin:hover,
+      .pin[aria-pressed='true'] {
+        background: #a4552a;
+        box-shadow: 0 0 0 4px #ffedd161;
+      }
+      .toolbar {
+        gap: 9px;
+        flex-wrap: wrap;
+        margin: 12px 0;
+      }
+      select,
+      input {
+        padding: 7px 10px;
+        border: 1px solid var(--line);
+        background: #fffdfa;
+        min-width: 0;
+      }
+      input {
+        flex: 1;
+        min-width: 100px;
+      }
+      #count {
+        font-size: 13px;
+      }
+      #list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
+        gap: 13px;
+      }
+      .tile {
+        text-align: left;
+        padding: 5px;
+        min-width: 0;
+        font-size: 13px;
+        line-height: 1.45;
+        display: flex;
+        flex-direction: column;
+      }
+      .tile:hover {
+        background: #e9e3d6;
+      }
+      .tile[aria-pressed='true'] {
+        background: #e6ddcd;
+        box-shadow: 0 0 0 1px var(--bronze);
+      }
+      .tile img {
+        width: 100%;
+        height: 115px;
+        object-fit: contain;
+        background: #e7e2d7;
+      }
+      .tile small {
+        margin-top: 6px;
+        display: block;
+      }
+      #large {
+        display: block;
+        width: 100%;
+        padding: 0;
+        cursor: zoom-in;
+        background: #e6e1d6;
+      }
+      #large img {
+        height: clamp(240px, 39vh, 534px);
+        object-fit: contain;
+        display: block;
+        width: 100%;
+      }
+      #angles {
+        justify-content: center;
+        margin: 8px 0;
+        gap: 7px;
+      }
+      #angles button {
+        padding: 2px;
+        border: 1px solid transparent;
+      }
+      #angles [aria-pressed='true'] {
+        border-color: var(--bronze);
+      }
+      #angles img {
+        display: block;
+        height: 42px;
+        width: 46px;
+        object-fit: contain;
+        background: #e6e1d6;
+      }
+      #angles:empty {
+        display: none;
+      }
+      #rights {
+        margin: 7px 0;
+      }
+      p {
+        line-height: 1.84;
+        margin: 10px 0;
+      }
+      a {
+        color: var(--bronze);
+        text-underline-offset: 4px;
+      }
+      dialog {
+        border: 0;
+        padding: 0;
+        width: 100vw;
+        height: 100dvh;
+        max-width: none;
+        max-height: none;
+        background: #181914;
+        color: white;
+        margin: 0;
+      }
+      dialog button {
+        position: fixed;
+        z-index: 2;
+        top: 14px;
+        right: 18px;
+        background: #191a17e3;
+        border: 1px solid #faf7f2aa;
+        padding: 6px 16px;
+      }
+      dialog img {
+        display: block;
+        max-width: 100%;
+        max-height: 100%;
+        margin: auto;
+        cursor: zoom-in;
+      }
+      dialog img.native {
+        max-height: none;
+        max-width: none;
+        cursor: zoom-out;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 800px) {
+        header span {
+          display: none;
+        }
+        main {
+          display: grid;
+          grid-template-columns: 100%;
+          gap: 8px;
+        }
+        article {
+          display: contents;
+        }
+        aside {
+          position: static;
+          grid-row: 5;
+          min-width: 0;
+        }
+        #list {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 5px;
+        }
+        #large img {
+          height: 34vh;
+        }
+        .pin {
+          width: 22px;
+          height: 22px;
+        }
+        h1 {
+          margin-bottom: 6px;
+        }
+        .byline {
+          margin: 0;
+        }
+        .toolbar {
+          margin: 6px 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><b>LOUVRE</b><span id="wing"></span><button id="language"></button></header>
+    <main>
+      <article>
+        <h1></h1>
+        <div id="room"><img id="photo" alt="" /></div>
+        <div class="byline"><span id="owner"></span><button id="enlarge"></button></div>
+        <div class="toolbar">
+          <select id="cases"></select
+          ><input type="search" id="search" /><span id="count" aria-live="polite"></span>
+        </div>
+        <div id="list"></div>
+      </article>
+      <aside>
+        <div class="line"><span id="meta"></span><button id="prev">←</button><button id="next">→</button></div>
+        <h2></h2>
+        <button id="large"><img alt="" /></button>
+        <div id="angles"></div>
+        <div id="rights"></div>
+        <p id="reading"></p>
+        <a id="source" rel="noopener noreferrer" target="_blank"></a>
+      </aside>
+    </main>
+    <dialog><button id="close"></button><img alt="" /></dialog>
+    <script id="plates" type="application/json">
+      __PLATES__
+    </script>
+    <script>
+      const $ = (sel) => document.querySelector(sel)
+      const data = JSON.parse($('#plates').textContent)
+      const room = $('#room'),
+        menu = $('#cases'),
+        search = $('#search'),
+        dialog = $('dialog'),
+        zoom = $('dialog img')
+      let lang = 0,
+        current = data.items[0],
+        filtered = data.items,
+        index = 0
+      const t = (zh, en) => (lang ? en : zh)
+      const set = (sel, text) => ($(sel).textContent = text)
+      const norm = (s) => s.toLowerCase().replace(/[\s·-]/g, '')
+      const caption = (n) =>
+        n === 0
+          ? t('独立陈列', 'Freestanding')
+          : n === -1
+            ? t('研究陈列区', 'Study gallery')
+            : t('展柜 ', 'Case ') + n
+      function angle(i) {
+        index = i
+        const p = current.images[i]
+        $('#large img').src = p.data
+        $('#large img').alt = current.title[lang]
+        set('#rights', p.credit + ' · ' + p.width + ' × ' + p.height)
+        for (const [j, b] of [...$('#angles').children].entries())
+          b.setAttribute('aria-pressed', String(j === i))
+      }
+      function select(obj, view = 0) {
+        current = obj
+        for (const node of document.querySelectorAll('[data-ark]'))
+          node.setAttribute('aria-pressed', String(node.dataset.ark === obj?.ark))
+        $('aside').hidden = !obj
+        if (!obj) return
+        set('#meta', obj.inv + ' · ' + caption(obj.case))
+        set('h2', obj.title[lang])
+        set('#reading', obj.note[lang])
+        $('#source').href = obj.url
+        $('#angles').replaceChildren()
+        if (obj.images.length > 1)
+          obj.images.forEach((p, i) => {
+            const b = document.createElement('button'),
+              img = new Image()
+            b.setAttribute('aria-label', t('图版 ', 'View ') + (i + 1))
+            img.alt = ''
+            img.src = p.data
+            b.append(img)
+            b.onclick = () => angle(i)
+            $('#angles').append(b)
+          })
+        angle(view)
+      }
+      function focusDetail() {
+        if (innerWidth <= 800) $('aside').scrollIntoView({ block: 'start' })
+      }
+      function refresh() {
+        const q = norm(search.value)
+        filtered = data.items.filter(
+          (w) =>
+            (!menu.value || menu.value === String(w.case)) &&
+            norm([w.ark, w.inv, w.fr, ...w.title].join(' ')).includes(q),
+        )
+        set('#count', filtered.length + ' / ' + data.items.length)
+        $('#list').replaceChildren()
+        for (const w of filtered) {
+          const b = document.createElement('button'),
+            img = new Image(),
+            small = document.createElement('small')
+          b.className = 'tile'
+          b.dataset.ark = w.ark
+          img.alt = ''
+          img.loading = 'lazy'
+          img.src = w.images[0].data
+          small.textContent = w.inv
+          b.append(img, small, w.title[lang])
+          b.onclick = () => {
+            select(w)
+            focusDetail()
+          }
+          $('#list').append(b)
+        }
+        if (filtered.includes(current)) select(current, index)
+        else select(filtered[0])
+      }
+      function render() {
+        document.documentElement.lang = lang ? 'en' : 'zh-Hans'
+        set('#wing', t('叙利馆 · 一层', 'SULLY · LEVEL 1'))
+        set('h1', t('634　早王朝时期', '634　Early Dynastic Egypt'))
+        set('#language', t('English', '简体中文'))
+        set('#source', t('卢浮宫馆藏档案 ↗', 'Louvre collection record ↗'))
+        set('#owner', data.room.credit)
+        set('#enlarge', t('放大展厅照片', 'Enlarge gallery photograph'))
+        set('#close', t('关闭 ×', 'Close ×'))
+        $('#photo').alt = $('h1').textContent
+        for (const [sel, value] of [
+          ['#large', t('放大图版', 'Enlarge photograph')],
+          ['#prev', t('上一件', 'Previous work')],
+          ['#next', t('下一件', 'Next work')],
+          ['#cases', t('选择展柜', 'Select case')],
+          ['#search', t('搜索藏号或名称', 'Search title or number')],
+        ])
+          $(sel).setAttribute('aria-label', value)
+        search.placeholder = search.getAttribute('aria-label')
+        const prev = menu.value
+        menu.replaceChildren(new Option(t('全部选件', 'All selections'), ''))
+        for (const n of [0, 2, 3, 5, -1]) menu.add(new Option(caption(n), n))
+        menu.value = prev
+        for (const old of room.querySelectorAll('.pin')) old.remove()
+        for (const p of data.points) {
+          const b = document.createElement('button')
+          const item = data.items.find((w) => w.ark === p.ark)
+          b.className = 'pin'
+          b.textContent = item ? '＋' : '2'
+          b.title = item ? item.title[lang] : caption(2)
+          b.setAttribute('aria-label', b.title)
+          if (item) b.dataset.ark = item.ark
+          b.style.left = (100 * p.x) / data.room.width + '%'
+          b.style.top = (100 * p.y) / data.room.height + '%'
+          b.onclick = () => {
+            search.value = ''
+            menu.value = item ? '' : '2'
+            refresh()
+            if (item) {
+              select(item)
+              focusDetail()
+            } else $('#list').scrollIntoView({ block: 'nearest' })
+          }
+          room.append(b)
+        }
+        refresh()
+      }
+      function advance(d) {
+        if (filtered.length)
+          select(filtered[(filtered.indexOf(current) + d + filtered.length) % filtered.length])
+      }
+      function enlarge(src, alt) {
+        zoom.src = src
+        zoom.alt = alt
+        zoom.classList.remove('native')
+        dialog.showModal()
+        dialog.scrollTop = dialog.scrollLeft = 0
+      }
+      $('#photo').src = data.room.data
+      $('#large').onclick = () => enlarge(current.images[index].data, current.title[lang])
+      $('#enlarge').onclick = () => enlarge(data.room.data, $('h1').textContent)
+      $('#close').onclick = () => dialog.close()
+      zoom.onclick = (e) => {
+        const b = zoom.getBoundingClientRect(),
+          x = (e.clientX - b.left) / b.width,
+          y = (e.clientY - b.top) / b.height
+        zoom.classList.toggle('native')
+        dialog.scrollTo({
+          left: zoom.clientWidth * x - innerWidth / 2,
+          top: zoom.clientHeight * y - innerHeight / 2,
+        })
+      }
+      $('#prev').onclick = () => advance(-1)
+      $('#next').onclick = () => advance(1)
+      $('#language').onclick = () => {
+        lang = 1 - lang
+        render()
+      }
+      menu.onchange = search.oninput = refresh
+      addEventListener('keydown', (e) => {
+        if (dialog.open || /^(INPUT|SELECT)$/.test(e.target.tagName)) return
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') advance(e.key === 'ArrowLeft' ? -1 : 1)
+      })
+      render()
+    </script>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "changed": {
+    "cl010014445": {
+      "location": "Sully, [AE] Salle 644 - Des derniers pharaons égyptiens à Cléopâtre, Vitrine 7",
+      "date": "2026-08-11",
+      "inv": "N 2700",
+      "inventory": [
+        "N 2700",
+        "Durand n°298",
+        "1159",
+        "ED 122"
+      ]
+    },
+    "cl010030295": {
+      "location": "Sully, [AE] Salle 640 - Le Nouvel Empire - Toutankhamon et ses successeurs, [AE] Galerie d'études, Vitrine ge 2",
+      "date": "2026-08-11",
+      "inv": "E 3028",
+      "inventory": [
+        "E 3028",
+        "N 152",
+        "N 5414",
+        "IM 3696",
+        "B 50"
+      ]
+    },
+    "cl010032601": {
+      "location": "Sully, [AE] Salle 640 - Le Nouvel Empire - Toutankhamon et ses successeurs, [AE] Galerie d'études, Vitrine ge 3",
+      "date": "2026-08-11",
+      "inv": "N 882 5",
+      "inventory": [
+        "N 882 5",
+        "Salt n°771 ?"
+      ]
+    },
+    "cl010035813": {
+      "location": "Sully, [AE] Salle 644 - Des derniers pharaons égyptiens à Cléopâtre, Vitrine 7",
+      "date": "2026-08-11",
+      "inv": "E 25983",
+      "inventory": [
+        "E 25983"
+      ]
+    },
+    "cl010240754": {
+      "location": "Sully, [AE] Salle 317 - Les dieux et la magie, Vitrine 1",
+      "date": "2026-03-24",
+      "inv": "N 2272",
+      "inventory": [
+        "N 2272",
+        "LP 2103"
+      ]
+    }
+  },
+  "more": {},
+  "parts": {}
+}

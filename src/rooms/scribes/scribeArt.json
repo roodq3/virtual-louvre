@@ -1,0 +1,595 @@
+[
+  {
+    "id": 1760,
+    "n": "335",
+    "ark": "cl010009497",
+    "inv": "N 43",
+    "height": 0.58,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第五王朝",
+      "Dynasty 5"
+    ],
+    "title": [
+      "盘腿坐着的书记员",
+      "Scribe seated cross-legged"
+    ],
+    "description": [
+      "这位书记员戴着短鬈发假发，身穿下摆呈弧形的短裙。他盘腿而坐，把一卷纸莎草放在膝间。",
+      "A short curly wig frames the scribe’s face. He sits cross-legged in a kilt with a curved hem, holding a papyrus roll across his lap."
+    ],
+    "medium": [
+      "彩绘石灰岩",
+      "Painted limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000009497/0000142476_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1408,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 58.0,
+        "width": 35.0,
+        "depth": 33.0
+      }
+    ],
+    "width": 0.35,
+    "depth": 0.33
+  },
+  {
+    "id": 1761,
+    "n": "335",
+    "ark": "cl010017474",
+    "inv": "E 14321",
+    "height": 0.26,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第四王朝",
+      "Dynasty 4"
+    ],
+    "title": [
+      "正在书写的书记员",
+      "Scribe at work"
+    ],
+    "description": [
+      "石灰岩浮雕上的书记员剃着头，腰间系带，跪在地上书写。他身旁刻出了随手可取的书写用具。",
+      "A shaven-headed scribe kneels to write, a belt around his waist. His writing equipment lies close at hand in this limestone relief."
+    ],
+    "medium": [
+      "石灰岩浅浮雕",
+      "Limestone relief"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000017474/0000075660_OG.JPG",
+    "credit": "© Musée du Louvre, Dist. GrandPalaisRmn / Maurice et Pierre Chuzeville",
+    "pixels": [
+      1500,
+      716
+    ],
+    "measuredCm": [
+      {
+        "height": 26.0,
+        "length": 59.0,
+        "thickness": 15.0
+      }
+    ],
+    "width": 0.59,
+    "depth": 0.15
+  },
+  {
+    "id": 1762,
+    "n": "335",
+    "ark": "cl010421144",
+    "inv": "E 33416",
+    "height": 0.303,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十王朝",
+      "Dynasty 20"
+    ],
+    "title": [
+      "单膝屈起的书记员残像",
+      "Fragmentary statue of a scribe with one knee raised"
+    ],
+    "description": [
+      "书记员屈起一膝，双手放在腿上，手中还握着纸莎草。头像虽已缺失，花岗闪长岩上依然能辨认出短裙和象形文字。",
+      "The scribe sits with one knee raised, his hands resting on his thighs as he holds a papyrus. The head is lost, but the kilt and hieroglyphs remain legible in the granodiorite."
+    ],
+    "medium": [
+      "花岗闪长岩",
+      "Granodiorite"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000421144/0000765006_OG.JPG",
+    "credit": "© 2018 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1208,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 30.3,
+        "width": 27.0,
+        "depth": 28.0
+      }
+    ],
+    "width": 0.27,
+    "depth": 0.28
+  },
+  {
+    "id": 1763,
+    "n": "335",
+    "ark": "cl010014061",
+    "inv": "E 8064",
+    "height": 0.078,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十八王朝中期",
+      "Mid-Dynasty 18"
+    ],
+    "title": [
+      "手执纸莎草的书记员",
+      "Seated man with a papyrus roll"
+    ],
+    "description": [
+      "这尊不足八厘米高的滑石小像表现一位屈膝坐着的男子。他戴鬈发假发，手里握着纸莎草卷。",
+      "Less than eight centimetres tall, this steatite figure sits with one knee raised. He wears a curly wig and holds a papyrus roll."
+    ],
+    "medium": [
+      "滑石",
+      "Steatite"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000014061/0000068705_OG.JPG",
+    "credit": "© 2008 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1099,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 7.8,
+        "width": 3.7,
+        "depth": 5.0
+      }
+    ],
+    "width": 0.037000000000000005,
+    "depth": 0.05
+  },
+  {
+    "id": 1764,
+    "n": "335",
+    "ark": "cl010006515",
+    "inv": "E 5344",
+    "height": 0.049,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "塞提一世至拉美西斯二世时期",
+      "Sety I to Ramesses II"
+    ],
+    "title": [
+      "蓝釉小杯",
+      "Blue faience cup"
+    ],
+    "description": [
+      "杯壁从窄底向外张开，深色的象形文字环绕蓝色釉面。铭文提到塞提一世和拉美西斯二世。",
+      "The walls flare out from a small base. Dark hieroglyphs against the blue glaze name Seti I and Ramesses II."
+    ],
+    "medium": [
+      "釉陶",
+      "Egyptian faience"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006515/0000063699_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1047
+    ],
+    "measuredCm": [
+      {
+        "height": 4.9,
+        "diameter": 6.8
+      }
+    ],
+    "width": 0.068,
+    "diameter": 0.068
+  },
+  {
+    "id": 1765,
+    "n": "335",
+    "ark": "cl010008526",
+    "inv": "N 1723",
+    "height": 0.12,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "年代未详",
+      "Undated"
+    ],
+    "title": [
+      "嵌点纹木质磨光器",
+      "Wooden smoother with dotted decoration"
+    ],
+    "description": [
+      "细柄向下展开成扁平的叶片，片上装饰着一排排浅色圆点。圆点可能由象牙制成。",
+      "A narrow handle widens into a flat blade decorated with rows of pale dots. The dots may be ivory."
+    ],
+    "medium": [
+      "木材与浅色镶嵌",
+      "Wood with light inlay"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000008526/0000059800_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      978,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 12.0,
+        "width": 2.3
+      }
+    ],
+    "width": 0.023
+  },
+  {
+    "id": 1766,
+    "n": "335",
+    "ark": "cl010008527",
+    "inv": "N 3032",
+    "height": 0.09,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "罗马时期",
+      "Roman period"
+    ],
+    "title": [
+      "斑岩研磨块",
+      "Porphyry grinder"
+    ],
+    "description": [
+      "这件深色斑岩工具的两侧略向内收，便于手指握紧。宽阔平整的底面用来研磨材料。",
+      "The sides of this dark porphyry tool curve inwards to give the fingers a grip. Its broad flat underside served as a grinding surface."
+    ],
+    "medium": [
+      "斑岩",
+      "Porphyry"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000008527/0000060277_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1074,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 9.0,
+        "length": 10.1,
+        "width": 6.4
+      }
+    ],
+    "width": 0.10099999999999999,
+    "depth": 0.064
+  },
+  {
+    "id": 1767,
+    "n": "335",
+    "ark": "cl010006513",
+    "inv": "N 3026",
+    "height": 0.524,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "图特摩斯三世时期",
+      "Reign of Thutmose III"
+    ],
+    "title": [
+      "普塔赫梅斯的书写板",
+      "Writing palette of Ptahmose"
+    ],
+    "description": [
+      "这块灰瓦岩书写板长逾半米。板上的男子戴着项圈，穿高腰短裙，左臂弯向胸前。铭文记录了普塔赫梅斯的姓名和头衔。",
+      "More than half a metre long, this greywacke palette shows a man in a collar and high-waisted kilt with his left arm bent across his chest. The text gives the name and titles of Ptahmose."
+    ],
+    "medium": [
+      "杂砂岩",
+      "Greywacke"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006513/0000145197_OG.JPG",
+    "credit": "© 2011 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      798,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 52.4,
+        "width": 7.2,
+        "thickness": 1.6
+      }
+    ],
+    "width": 0.07200000000000001,
+    "depth": 0.016
+  },
+  {
+    "id": 1768,
+    "n": "335",
+    "ark": "cl010006869",
+    "inv": "N 1319",
+    "height": 0.22699999999999998,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "年代未详",
+      "Undated"
+    ],
+    "title": [
+      "棋盘格纹圆筒盒",
+      "Cylindrical box with a chequered pattern"
+    ],
+    "description": [
+      "一圈圈色彩交错的小方格围住木盒，边缘另画有长方形相间的饰带。盒盖上是一朵放射状的花。",
+      "Bands of alternating rectangles border the chequered pattern around this wooden box. A rosette spreads across the lid."
+    ],
+    "medium": [
+      "彩绘木材",
+      "Painted wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006869/0000060006_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      979,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 22.7,
+        "diameter": 11.0
+      }
+    ],
+    "width": 0.11,
+    "diameter": 0.11
+  },
+  {
+    "id": 1769,
+    "n": "335",
+    "ark": "cl010027713",
+    "inv": "N 273",
+    "height": 1.94,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "公元前 238 年",
+      "238 BC"
+    ],
+    "title": [
+      "《卡诺普斯法令》石碑",
+      "Stele of the Decree of Canopus"
+    ],
+    "description": [
+      "石碑弧顶雕有带翼日轮，左侧已经残缺。法令以象形文字、世俗体和希腊文三种文字刻写。",
+      "A winged sun disc occupies the rounded top of the stele, whose left side is lost. The decree appears in hieroglyphs, Demotic and Greek."
+    ],
+    "medium": [
+      "玄武岩",
+      "Basalt"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000027713/0001133587_OG.JPG",
+    "credit": "© 2022 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      747,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 194.0,
+        "width": 45.0,
+        "thickness": 30.5
+      }
+    ],
+    "width": 0.45,
+    "depth": 0.305
+  },
+  {
+    "id": 1770,
+    "n": "335",
+    "ark": "cl010012763",
+    "inv": "E 15117",
+    "height": 0.35,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "蒙图霍特普三世时期",
+      "Reign of Mentuhotep III"
+    ],
+    "title": [
+      "建庙仪式中的塞沙特女神",
+      "Seshat at a foundation ceremony"
+    ],
+    "description": [
+      "这块方形石灰岩浮雕表现建筑奠基的仪式。书写与测量女神塞沙特头上的独特标志使人能够辨认出她。",
+      "This square limestone relief depicts a foundation ritual. The distinctive emblem above her head identifies Seshat, goddess of writing and measurement."
+    ],
+    "medium": [
+      "石灰岩浅浮雕",
+      "Limestone relief"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000012763/0000060132_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1414,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 35.0,
+        "width": 35.0,
+        "thickness": 12.0
+      }
+    ],
+    "width": 0.35,
+    "depth": 0.12
+  },
+  {
+    "id": 1771,
+    "n": "335",
+    "ark": "cl010006219",
+    "inv": "E 17496",
+    "height": 0.15,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "后期至托勒密时期",
+      "Late Period to Ptolemaic Period"
+    ],
+    "title": [
+      "戴月轮的狒狒形托特神",
+      "Thoth as a baboon with a lunar disc"
+    ],
+    "description": [
+      "托特神化作一只坐着的狒狒，双手搭在腿上，头顶月轮。台座下方塑出一段小楼梯。",
+      "Thoth appears as a seated baboon with a lunar disc above his head and his hands resting on his thighs. A miniature staircase rises to his platform."
+    ],
+    "medium": [
+      "釉陶、银与金",
+      "Faience, silver and gold"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006219/0000059783_OG.JPG",
+    "credit": "© 2003 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      962,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 15.0,
+        "width": 5.0,
+        "depth": 5.6
+      }
+    ],
+    "width": 0.05,
+    "depth": 0.055999999999999994
+  },
+  {
+    "id": 1772,
+    "n": "335",
+    "ark": "cl010005942",
+    "inv": "E 3610",
+    "height": 0.155,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二中间期末至第十八王朝初",
+      "End of the Second Intermediate Period to early Dynasty 18"
+    ],
+    "title": [
+      "绘有托特神的容器",
+      "Container decorated with Thoth"
+    ],
+    "description": [
+      "一名戴短假发的男子站在朱鹭头的托特神面前。神手中的瓦斯杖是权力的象征。",
+      "A man in a short wig stands before the ibis-headed Thoth. The god holds a was sceptre, an emblem of power."
+    ],
+    "medium": [
+      "釉陶",
+      "Egyptian faience"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000005942/0000063697_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1168,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 15.5,
+        "diameter": 11.9
+      }
+    ],
+    "width": 0.11900000000000001,
+    "diameter": 0.11900000000000001
+  },
+  {
+    "id": 1773,
+    "n": "335",
+    "ark": "cl010009715",
+    "inv": "E 3803",
+    "height": 0.145,
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "后期",
+      "Late Period"
+    ],
+    "title": [
+      "献上乌加特眼的托特神",
+      "Thoth presenting the wedjat eye"
+    ],
+    "description": [
+      "朱鹭头的托特神站立着，双臂戴有臂环，向前献上一只乌加特眼。古埃及人把这种眼形符号与复原和保护联系起来。",
+      "The ibis-headed Thoth stands wearing armlets and presents a wedjat eye. Egyptians associated this sign with restoration and protection."
+    ],
+    "medium": [
+      "铜合金",
+      "Copper alloy"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000009715/0000071731_OG.JPG",
+    "credit": "© 1990 Musée du Louvre, Dist. GrandPalaisRmn / Christian Larrieu",
+    "pixels": [
+      1027,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 14.5
+      }
+    ]
+  }
+]

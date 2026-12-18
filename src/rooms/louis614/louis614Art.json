@@ -1,0 +1,45 @@
+[
+  {
+    "id": 2350,
+    "n": "614",
+    "ark": "cl010061955",
+    "inv": "INV 8174",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "路易·托凯",
+      "Louis Tocqué"
+    ],
+    "date": [
+      "1739 年",
+      "1739"
+    ],
+    "medium": [
+      "布面油画",
+      "Oil on canvas"
+    ],
+    "title": [
+      "书房中的法国王太子路易",
+      "Louis, Dauphin of France, in His Study"
+    ],
+    "description": [
+      "十岁的路易是法国国王路易十五的儿子。蓝色绶带斜过他的红外套。一只手指向地球仪，旁边摊开的书和卷起的图纸也把视线引向王太子的功课。",
+      "The ten-year-old son of Louis XV wears a blue sash across his red coat. He gestures toward a globe. An open book and rolled papers draw attention to the education of a future king."
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000061955/0000403267_OG.JPG",
+    "credit": "© 2016 GrandPalaisRmn (musée du Louvre) / Adrien Didierjean",
+    "pixels": [
+      1120,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 196,
+        "width": 146
+      }
+    ],
+    "height": 1.96,
+    "width": 1.46,
+    "fw": 1.86,
+    "fh": 2.335
+  }
+]

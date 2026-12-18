@@ -1,0 +1,86 @@
+[
+  {
+    "id": 2684,
+    "n": "634",
+    "ark": "cl010012035",
+    "inv": "E 11007",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 3100–2900 年",
+      "3100–2900 BCE"
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "title": [
+      "杰特王石碑",
+      "Stele of King Djet"
+    ],
+    "description": [
+      "隼立在宫殿外墙形的框格上，一条蛇在格中蜿蜒。隼代表荷鲁斯，蛇写出国王的名字。石碑出自阿拜多斯的杰特王墓。",
+      "A falcon perches above a frame patterned like a palace façade. It represents Horus, while the snake inside spells the king’s name. The stele came from Djet’s tomb at Abydos."
+    ],
+    "pixels": [
+      496,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000012035/0000058894_OG.JPG",
+    "credit": "© 2002 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 143.0,
+        "width": 65.5,
+        "thickness": 25.0
+      }
+    ],
+    "height": 1.43,
+    "width": 0.655
+  },
+  {
+    "id": 2685,
+    "n": "634",
+    "ark": "cl010017400",
+    "inv": "E 27157",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "古埃及",
+      "Ancient Egypt"
+    ],
+    "date": [
+      "公元前 2900–2675 年",
+      "2900–2675 BCE"
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "title": [
+      "两位女性的供品碑",
+      "Offering stele of two women"
+    ],
+    "description": [
+      "两位女性各坐在一张牛蹄足凳上，面前摆着供桌。她们的名字和供品清单刻在身旁。两幅并列的场景中，人物抬臂的姿势几乎相同。",
+      "Two women sit on stools with bull’s feet, each before an offering table. Their names and lists of offerings accompany the figures. The raised arms echo one another across the two scenes."
+    ],
+    "pixels": [
+      1500,
+      979
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000017400/0001139497_OG.JPG",
+    "credit": "© 2022 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "measuredCm": [
+      {
+        "height": 31.0,
+        "width": 48.0,
+        "thickness": 10.0
+      }
+    ],
+    "height": 0.31,
+    "width": 0.48
+  }
+]

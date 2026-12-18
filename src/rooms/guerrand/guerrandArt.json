@@ -1,0 +1,276 @@
+[
+  {
+    "id": 2566,
+    "n": "625",
+    "ark": "cl010115975",
+    "inv": "OA 12375",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "克洛迪翁",
+      "Clodion"
+    ],
+    "date": [
+      "约 1770–1780 年",
+      "c. 1770–1780"
+    ],
+    "medium": [
+      "雕花、彩绘和贴金木材",
+      "Carved, painted and gilded wood"
+    ],
+    "title": [
+      "吉马尔府邸护壁构件",
+      "Panelling from the Hôtel Guimard"
+    ],
+    "description": [
+      "浅蓝双扇门上各有一幅圆形人物画，下方成对的小人托起细长的器皿。这套室内装饰还包括门楣、镜框及两侧的窄板，以及装有镜面百叶的窗户。",
+      "Each pale blue door carries a circular scene. Below, paired figures support a slender vessel. The ensemble also includes an overdoor, a mirror surround flanked by narrow panels and a window fitted with mirrored shutters."
+    ],
+    "pixels": [
+      1500,
+      1310
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000115975/0001113483_OG.JPG",
+    "credit": "© 2019 Musée du Louvre, Dist. GrandPalaisRmn / Eric Sander",
+    "measuredCm": [
+      {
+        "height": 315,
+        "width": 120
+      },
+      {
+        "height": 200,
+        "width": 75
+      },
+      {
+        "height": 240,
+        "width": 25
+      },
+      {
+        "height": 300,
+        "width": 130
+      }
+    ],
+    "height": 3.15,
+    "width": 1.2
+  },
+  {
+    "id": 2567,
+    "n": "625",
+    "ark": "cl010100690",
+    "inv": "OA 9940",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "佚名",
+      "Anonymous"
+    ],
+    "date": [
+      "约 1700–1735 年",
+      "c. 1700–1735"
+    ],
+    "medium": [
+      "珐琅铜、鎏金青铜",
+      "Enamelled copper and gilt bronze"
+    ],
+    "title": [
+      "蓝珐琅八枝吊灯",
+      "Eight-light chandelier in blue enamel"
+    ],
+    "description": [
+      "吊灯中央的铜身覆着蓝珐琅，蓝地散布细小的白点。灯枝下方还有金色乐器纹。鎏金铜枝上下起伏，枝上装饰着浮雕女头像。",
+      "White speckles break up the blue enamel on the copper stem. Gold inlays below the arms depict musical instruments. The gilt-bronze branches curve up and down and carry female heads in relief."
+    ],
+    "pixels": [
+      1125,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000100690/0000248317_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "measuredCm": [
+      {
+        "height": 118
+      },
+      {
+        "height": 53,
+        "diameter": 50
+      }
+    ],
+    "height": 1.18,
+    "diameter": 0.5
+  },
+  {
+    "id": 2568,
+    "n": "625",
+    "ark": "cl010211722",
+    "inv": "E 2002 13 3",
+    "lic": "Public domain",
+    "artist": [
+      "让·亨利·纳德曼",
+      "Jean-Henri Naderman"
+    ],
+    "date": [
+      "1787 年",
+      "1787"
+    ],
+    "medium": [
+      "云杉、枫木、椴木、钢",
+      "Spruce, maple, limewood and steel"
+    ],
+    "title": [
+      "纳德曼踏板竖琴",
+      "Pedal harp by Naderman"
+    ],
+    "description": [
+      "让·亨利·纳德曼于 1787 年制作了这架四十弦竖琴。七个主踏板通过挂钩机构让相应的音升高半音。另一个踏板开合共鸣箱背面的五扇小窗，改变琴声的响度。",
+      "Jean-Henri Naderman made this forty-string harp in 1787. Its seven main pedals operate hooks that raise the corresponding notes by a semitone. An additional pedal opens and closes five shutters at the back of the soundbox to alter the volume."
+    ],
+    "pixels": [
+      960,
+      1280
+    ],
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Harpe_%28Louvre%2C_E_2002.13.3%29.jpg/960px-Harpe_%28Louvre%2C_E_2002.13.3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tangopaso · Wikimedia Commons · Public domain",
+    "measuredCm": [
+      {
+        "height": 174.0,
+        "thickness": 46.0
+      }
+    ],
+    "height": 1.74,
+    "thickness": 0.46
+  },
+  {
+    "id": 2569,
+    "n": "625",
+    "ark": "cl010100204",
+    "inv": "OA 8937",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "佚名",
+      "Anonymous"
+    ],
+    "date": [
+      "约 1770 年",
+      "c. 1770"
+    ],
+    "medium": [
+      "鎏金青铜、白色大理石、彩绘",
+      "Gilt bronze, white marble and painted decoration"
+    ],
+    "title": [
+      "转盘座钟",
+      "Clock with a revolving dial"
+    ],
+    "description": [
+      "花瓶形的钟身上绕着白色刻度圈，读时的目光要落在这两道细带上。瓶底的海豚高高翘起尾巴，托住钟身。下方的方座则以深色圆章衬出金色边框。",
+      "Two narrow white bands encircle the vase, carrying the scales used to tell the time. A dolphin turns its tail up beneath the bowl. Dark roundels punctuate the gold frames of the square pedestal below."
+    ],
+    "pixels": [
+      1125,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000100204/0000248464_OG.JPG",
+    "credit": "© 2012 Musée du Louvre, Dist. GrandPalaisRmn / Thierry Ollivier",
+    "measuredCm": [
+      {
+        "height": 44.0,
+        "width": 22.0,
+        "depth": 19.0
+      }
+    ],
+    "height": 0.44,
+    "width": 0.22,
+    "depth": 0.19
+  },
+  {
+    "id": 2570,
+    "n": "625",
+    "ark": "cl010104454",
+    "inv": "OA 10480",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "克洛德·夏尔·索尼耶",
+      "Claude Charles Saunier"
+    ],
+    "date": [
+      "约 1780 年",
+      "c. 1780"
+    ],
+    "medium": [
+      "乌木、鎏金青铜、阿勒颇角砾大理石",
+      "Ebony, gilt bronze and brèche d’Alep marble"
+    ],
+    "title": [
+      "山景漆板柜",
+      "Commode with a mountain landscape"
+    ],
+    "description": [
+      "浅色大理石台面下方，金色花饰沿着柜身排成一列。中央门扇展开一片山景。这件柜子与它的另一半造型相同，山水画面却各不相同。",
+      "A line of gilded flowers runs just below the pale marble top. The central door opens onto a mountain landscape. The two pieces of this pair share a design, yet each door presents a different view."
+    ],
+    "pixels": [
+      1200,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104454/0001366178_OG.JPG",
+    "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Sylvie Chan-Liat",
+    "measuredCm": [
+      {
+        "height": 87.5,
+        "width": 84.0,
+        "depth": 40.0
+      }
+    ],
+    "height": 0.875,
+    "width": 0.84,
+    "depth": 0.4
+  },
+  {
+    "id": 2571,
+    "n": "625",
+    "ark": "cl010104584",
+    "inv": "OA 7624",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "马丁·卡兰、雅克·弗朗索瓦·米科（父）",
+      "Martin Carlin and Jacques-François Micaud, the elder"
+    ],
+    "date": [
+      "约 1774 年",
+      "c. 1774"
+    ],
+    "medium": [
+      "木材、鎏金青铜、大理石、软质瓷",
+      "Wood, gilt bronze, marble and soft-paste porcelain"
+    ],
+    "title": [
+      "塞夫尔瓷板小圆桌",
+      "Small circular table with Sèvres porcelain"
+    ],
+    "description": [
+      "木制小桌的上层嵌有塞夫尔软质瓷。老雅克·弗朗索瓦·米科于 1774 年绘制桌面。三条细腿向下舒展，在脚端微微外翻，围住下方的圆形搁板。",
+      "The upper part of this wooden table incorporates Sèvres soft-paste porcelain. Jacques-François Micaud the Elder painted the top in 1774. Three slender legs enclose a lower circular shelf and turn gently outwards at the feet."
+    ],
+    "pixels": [
+      1125,
+      1500
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104584/0000239022_OG.JPG",
+    "credit": "© 2005 High Museum of Art-Atlanta / Peter Harholdt",
+    "measuredCm": [
+      {
+        "height": 73,
+        "width": 47,
+        "depth": 39.6
+      },
+      {
+        "diameter": 42
+      },
+      {
+        "diameter": 40
+      }
+    ],
+    "height": 0.73,
+    "width": 0.47,
+    "depth": 0.396,
+    "diameter": 0.42
+  }
+]

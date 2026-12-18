@@ -1,0 +1,1644 @@
+[
+  {
+    "id": 1804,
+    "n": "334",
+    "ark": "cl010029136",
+    "inv": "N 5405",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十八王朝末期",
+      "Late Dynasty 18"
+    ],
+    "title": [
+      "金字塔尖顶石碑",
+      "Stela with a pyramidion"
+    ],
+    "description": [
+      "碑顶的三角形下嵌着一段圆弧。弧下的两幅礼拜图左右相对，左边是坐着的奥西里斯，右边是犬首的阿努比斯。下一层描绘丧葬宴饮。",
+      "A curved border sits just below the pointed top. Two worship scenes face one another beneath it, with Osiris seated on the left and the canine-headed Anubis on the right. A funerary meal appears in the register below."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000029136/0000068269_OG.JPG",
+    "credit": "© 2008 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      799,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 117.0,
+        "width": 36.0
+      }
+    ],
+    "plate": 19106487,
+    "mark": [
+      81,
+      427,
+      0,
+      139,
+      170,
+      738
+    ],
+    "eye": [
+      588.588792,
+      223.045
+    ],
+    "height": 1.17,
+    "width": 0.36
+  },
+  {
+    "id": 1805,
+    "n": "334",
+    "ark": "cl010009602",
+    "inv": "E 11144",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "古埃及后期",
+      "Late Period"
+    ],
+    "title": [
+      "石灰岩窗格模型",
+      "Limestone model of a window"
+    ],
+    "description": [
+      "这块不足十厘米高的石灰岩上，工匠刻出一扇窗。窗框、横档和分隔的小格逐层凸起，用很浅的浮雕表现出建筑的纵深。",
+      "A window occupies this limestone slab less than ten centimetres high. The carver varied the height of the frame, crossbars and smaller divisions to suggest architectural depth in shallow relief."
+    ],
+    "medium": [
+      "石灰岩",
+      "Limestone"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000009602/0000063878_OG.JPG",
+    "credit": "© 1999 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      981,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 9.9,
+        "width": 7.8,
+        "thickness": 1.4
+      }
+    ],
+    "plate": 19106487,
+    "mark": [
+      449,
+      481,
+      426,
+      453,
+      473,
+      513
+    ],
+    "eye": [
+      589.205724,
+      223.045
+    ],
+    "height": 0.099,
+    "width": 0.078,
+    "depth": 0.013999999999999999
+  },
+  {
+    "id": 1806,
+    "n": "334",
+    "ark": "cl010036326",
+    "inv": "AF 13701",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "年代未详",
+      "Undated"
+    ],
+    "title": [
+      "木制格窗模型",
+      "Wooden window model"
+    ],
+    "description": [
+      "两列细密的竖条从左右围出中央开口。每列横档将高窗一分为二，光线从窄缝里穿过，在窗后投下整齐的条影。",
+      "Two banks of narrow vertical slats flank an open centre. A rail divides each side in two. The small gaps let light pass through in regular strips."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000036326/0000063876_OG.JPG",
+    "credit": "© 1999 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      981
+    ],
+    "measuredCm": [
+      {
+        "length": 27.5,
+        "width": 16.0,
+        "thickness": 1.1
+      }
+    ],
+    "plate": 19106487,
+    "mark": [
+      515,
+      581,
+      439,
+      537,
+      596,
+      638
+    ],
+    "eye": [
+      589.316369,
+      223.045
+    ],
+    "width": 0.275,
+    "depth": 0.011000000000000001
+  },
+  {
+    "id": 1807,
+    "n": "334",
+    "ark": "cl010006139",
+    "inv": "N 941",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十九王朝，拉美西斯时期",
+      "Dynasty 19, Ramesside period"
+    ],
+    "title": [
+      "白漆木制仿瓶",
+      "White-painted wooden model vessel"
+    ],
+    "description": [
+      "工匠把木头削成上宽下窄的小瓶，在肩部加上一圈深色文字。黄白色的涂层一直覆盖到顶端小小的圆钮。",
+      "A dark band of writing circles the shoulder of this tapering wooden vessel. Cream-coloured paint covers the body and the small rounded knob at the top."
+    ],
+    "medium": [
+      "彩绘木",
+      "Painted wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006139/0001279616_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 13.8,
+        "diameter": 10.2
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      223,
+      250,
+      197,
+      215,
+      249,
+      281
+    ],
+    "eye": [
+      590.09018,
+      223.045
+    ],
+    "height": 0.138,
+    "width": 0.102,
+    "diameter": 0.102
+  },
+  {
+    "id": 1808,
+    "n": "334",
+    "ark": "cl010006476",
+    "inv": "N 1275",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十或第二十一王朝（推定）",
+      "Probably Dynasty 20 or 21"
+    ],
+    "title": [
+      "波纹彩绘木瓶",
+      "Painted wooden vessel with wavy bands"
+    ],
+    "description": [
+      "深绿色瓶身在上端向外舒展，浅色波纹一道道环绕器身。瓶盖上还有一朵从中心向外展开的团花。",
+      "Pale waves run around a dark green body that flares towards the top. A rosette radiates from the centre of the lid."
+    ],
+    "medium": [
+      "彩绘上漆木",
+      "Painted and varnished wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006476/0000060725_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      999,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 23.8,
+        "diameter": 12.4
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      335,
+      212,
+      303,
+      151,
+      368,
+      279
+    ],
+    "eye": [
+      590.277942,
+      223.045
+    ],
+    "height": 0.23800000000000002,
+    "width": 0.124,
+    "diameter": 0.124
+  },
+  {
+    "id": 1809,
+    "n": "334",
+    "ark": "cl010006142",
+    "inv": "N 932",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十或第二十一王朝（推定）",
+      "Probably Dynasty 20 or 21"
+    ],
+    "title": [
+      "仿石纹带柄木壶",
+      "Wooden model jug painted to imitate stone"
+    ],
+    "description": [
+      "这件小壶的细长把手从口沿一直连到鼓起的腹部。黑白色斑点和透明的罩漆使木面显出石材的纹理与光泽，盖面饰花瓣纹。",
+      "A slim handle joins the rim to the rounded belly. Black and white mottling under a coat of varnish gives the wood the grain and sheen of stone. A rosette decorates the lid."
+    ],
+    "medium": [
+      "彩绘上漆木",
+      "Painted and varnished wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006142/0000060724_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 27.1,
+        "diameter": 14
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      456,
+      205,
+      415,
+      127,
+      505,
+      276
+    ],
+    "eye": [
+      590.480792,
+      223.045
+    ],
+    "height": 0.271,
+    "width": 0.14,
+    "diameter": 0.14
+  },
+  {
+    "id": 1810,
+    "n": "334",
+    "ark": "cl010006141",
+    "inv": "N 931 B",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十或第二十一王朝（推定）",
+      "Probably Dynasty 20 or 21"
+    ],
+    "title": [
+      "花盖仿石纹木罐",
+      "Wooden vessel with a floral lid"
+    ],
+    "description": [
+      "宽盖下的短颈过渡到饱满的器身。木胎上先敷灰泥，再绘出黄白相间的石纹，最后罩漆。低头看瓶盖，可以看到一朵花。",
+      "A short neck beneath a broad lid opens into a rounded body. The maker coated the wood with stucco, painted streaks of yellow and white to imitate stone and added varnish. A flower covers the top of the lid."
+    ],
+    "medium": [
+      "木、灰泥、颜料与清漆",
+      "Wood, stucco, paint and varnish"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006141/0000060722_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 21.5
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      589,
+      220,
+      541,
+      154,
+      635,
+      276
+    ],
+    "eye": [
+      590.703759,
+      223.045
+    ],
+    "height": 0.215
+  },
+  {
+    "id": 1811,
+    "n": "334",
+    "ark": "cl010034853",
+    "inv": "E 169",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "新王国",
+      "New Kingdom"
+    ],
+    "title": [
+      "莲花形木杯",
+      "Lotus-shaped wooden cup"
+    ],
+    "description": [
+      "工匠用柽柳木刻出一朵直立的莲花。杯腹收向细长的柄，下端又向外张开，构成小圆足。",
+      "The maker carved tamarisk wood into the shape of a lotus flower. The bowl narrows into a slender stem that flares again at the base to form a small foot."
+    ],
+    "medium": [
+      "柽柳木",
+      "Tamarisk"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000034853/0000060720_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 12.0,
+        "diameter": 5.5
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      707,
+      236,
+      692,
+      202,
+      729,
+      272
+    ],
+    "eye": [
+      590.90158,
+      223.045
+    ],
+    "height": 0.12,
+    "width": 0.055,
+    "diameter": 0.055
+  },
+  {
+    "id": 1812,
+    "n": "334",
+    "ark": "cl010035782",
+    "inv": "AF 13485",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "可能为新王国时期",
+      "Possibly New Kingdom"
+    ],
+    "title": [
+      "嵌象牙的木雕男子残像",
+      "Fragment of a male figure with ivory inlay"
+    ],
+    "description": [
+      "深色的非洲黑木上还留着一段短裙。细小的象牙嵌片与木纹相间，排出腰带和一层层折线纹。",
+      "Part of a man's kilt survives on this piece of African blackwood. Small ivory inlays stand out against the dark grain, forming a waistband and rows of chevrons."
+    ],
+    "medium": [
+      "非洲黑木、象牙",
+      "African blackwood and ivory"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000035782/0001279867_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 12.0,
+        "width": 5.8,
+        "depth": 2.8
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      170,
+      350,
+      151,
+      319,
+      190,
+      384
+    ],
+    "eye": [
+      590.001329,
+      223.045
+    ],
+    "height": 0.12,
+    "width": 0.057999999999999996,
+    "depth": 0.027999999999999997
+  },
+  {
+    "id": 1813,
+    "n": "334",
+    "ark": "cl010023038",
+    "inv": "E 3197 1",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "可能为中王国时期",
+      "Possibly Middle Kingdom"
+    ],
+    "title": [
+      "镂空小箱饰板",
+      "Openwork panel from a small box"
+    ],
+    "description": [
+      "镂空的木板中，浅色的杰德柱在两层格间反复出现。弧顶两端各有一株纸莎草，向中央的护佑符号伸展。",
+      "Pale djed pillars recur across two tiers of this openwork wooden panel. Papyrus plants at either end of the arched top turn towards protective signs in the centre."
+    ],
+    "medium": [
+      "木、疑似骨质镶片",
+      "Wood with possible bone inlays"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000023038/0000069668_OG.JPG",
+    "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1500,
+      979
+    ],
+    "measuredCm": [
+      {
+        "height": 15.0,
+        "length": 20.6,
+        "thickness": 1.0
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      320,
+      354,
+      255,
+      316,
+      381,
+      389
+    ],
+    "eye": [
+      590.252796,
+      223.045
+    ],
+    "height": 0.15,
+    "width": 0.20600000000000002,
+    "depth": 0.01
+  },
+  {
+    "id": 1814,
+    "n": "334",
+    "ark": "cl010037302",
+    "inv": "E 32225",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "年代未详",
+      "Undated"
+    ],
+    "title": [
+      "长方形木箱",
+      "Rectangular wooden chest"
+    ],
+    "description": [
+      "木箱长五十三厘米，平盖一端有一枚小圆钮。沿着正面板材的边缘，可以看清木工把侧板接到前板上的一道道接缝。",
+      "This chest is fifty-three centimetres long. A small knob rises near one end of its flat lid. The joints along the edges show how the carpenter fitted the side boards to the front."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000037302/0000587729_OG.JPG",
+    "credit": "© 2013 Musée du Louvre / Département des Antiquités égyptiennes",
+    "pixels": [
+      1500,
+      1155
+    ],
+    "measuredCm": [
+      {
+        "height": 28.0,
+        "length": 53.0,
+        "width": 34.0
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      260,
+      634,
+      112,
+      546,
+      436,
+      738
+    ],
+    "eye": [
+      590.152209,
+      223.045
+    ],
+    "height": 0.28,
+    "width": 0.53
+  },
+  {
+    "id": 1815,
+    "n": "334",
+    "ark": "cl010029163",
+    "inv": "E 22302",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第十二王朝初期",
+      "Early Dynasty 12"
+    ],
+    "title": [
+      "滑盖木匣",
+      "Wooden box with a sliding lid"
+    ],
+    "description": [
+      "这只小匣的长宽高都在二十厘米上下。盖板嵌在匣口两边的槽里，向一侧滑动便能露出匣内的空间。",
+      "Each side of this almost cubic box measures about twenty centimetres. The lid runs in grooves along the upper edges and slides to one side to reveal the interior."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000029163/0000060726_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1099
+    ],
+    "measuredCm": [
+      {
+        "height": 21.5,
+        "width": 18.8,
+        "depth": 20.5
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      215,
+      919,
+      150,
+      843,
+      280,
+      994
+    ],
+    "eye": [
+      590.076769,
+      223.045
+    ],
+    "height": 0.215,
+    "width": 0.188,
+    "depth": 0.205
+  },
+  {
+    "id": 1816,
+    "n": "334",
+    "ark": "cl010005903",
+    "inv": "AF 9683",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "可能为新王国时期",
+      "Possibly New Kingdom"
+    ],
+    "title": [
+      "黑色木凳",
+      "Black wooden stool"
+    ],
+    "description": [
+      "凳面已经失去，四根凳腿与横撑组成的支架保存下来。车削出的腿脚粗细有致，一圈圈平行细纹在转折处格外清楚。",
+      "The seat is lost, leaving a framework of four legs and horizontal stretchers. The turned legs swell and taper, with fine parallel grooves marking the changes in profile."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000005903/0001106363_OG.JPG",
+    "credit": "© 2021 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1500,
+      1125
+    ],
+    "measuredCm": [
+      {
+        "height": 31.5,
+        "width": 43.0,
+        "thickness": 41.0
+      }
+    ],
+    "plate": 19106488,
+    "mark": [
+      513,
+      936,
+      365,
+      816,
+      658,
+      999
+    ],
+    "eye": [
+      590.576349,
+      223.045
+    ],
+    "height": 0.315,
+    "width": 0.43,
+    "depth": 0.41
+  },
+  {
+    "id": 1817,
+    "n": "334",
+    "ark": "cl010007567",
+    "inv": "N 4060 D",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十二王朝",
+      "Dynasty 22"
+    ],
+    "title": [
+      "伊姆塞特木镶像残片",
+      "Fragment of a wooden inlay of Imsety"
+    ],
+    "description": [
+      "人首神伊姆塞特裹着殓布，双手已经缺失。工匠沿肩、腰和脚的轮廓裁出一整片薄木，胸前的浅色嵌线在腰间交叉。",
+      "Imsety, the human-headed son of Horus, stands wrapped in a shroud. His hands are lost. A thin sheet of wood follows the contours of shoulder, waist and feet, with pale lines crossing below the chest."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007567/0001334824_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      645,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 28.8,
+        "thickness": 0.4
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      73,
+      196,
+      61,
+      128,
+      94,
+      270
+    ],
+    "eye": [
+      591.102047,
+      223.045
+    ],
+    "height": 0.28800000000000003,
+    "depth": 0.004
+  },
+  {
+    "id": 1818,
+    "n": "334",
+    "ark": "cl010007566",
+    "inv": "N 4060 A",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十二王朝",
+      "Dynasty 22"
+    ],
+    "title": [
+      "伊姆塞特木镶像",
+      "Wooden inlay of Imsety"
+    ],
+    "description": [
+      "伊姆塞特是荷鲁斯的四个儿子之一。人首与伸在身前的双手从紧裹的殓布中露出。工匠用几条细线区分头巾、胸饰和交叉的布带。",
+      "Imsety was one of the four sons of Horus. His human head and outstretched hands emerge from a close-fitting shroud. Fine lines distinguish the headdress, collar and crossed bands."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007566/0001346465_OG.JPG",
+    "credit": "© 2025 GrandPalaisRmn (musée du Louvre) / Mathieu Rabeau",
+    "pixels": [
+      952,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 28.8,
+        "thickness": 0.4
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      144,
+      195,
+      121,
+      121,
+      157,
+      269
+    ],
+    "eye": [
+      591.221075,
+      223.045
+    ],
+    "height": 0.28800000000000003,
+    "depth": 0.004
+  },
+  {
+    "id": 1819,
+    "n": "334",
+    "ark": "cl010007568",
+    "inv": "N 4060 B",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十二王朝",
+      "Dynasty 22"
+    ],
+    "title": [
+      "狒狒首神哈皮木镶像",
+      "Wooden inlay of Hapy"
+    ],
+    "description": [
+      "哈皮的长吻使他的侧影格外鲜明。狒狒头下方是一具裹着殓布的直立人身。木片只有四毫米厚，边缘却仔细刻出了双手和双脚。",
+      "A long muzzle gives Hapy a distinctive profile. Beneath the baboon head is a standing human figure wrapped in a shroud. The wood is only four millimetres thick, yet the hands and feet have carefully defined outlines."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007568/0001334823_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      580,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 28.8,
+        "thickness": 0.4
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      208,
+      192,
+      185,
+      121,
+      222,
+      269
+    ],
+    "eye": [
+      591.328367,
+      223.045
+    ],
+    "height": 0.28800000000000003,
+    "depth": 0.004
+  },
+  {
+    "id": 1820,
+    "n": "334",
+    "ark": "cl010007569",
+    "inv": "N 4060 C",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "第二十二王朝",
+      "Dynasty 22"
+    ],
+    "title": [
+      "隼首神凯贝赫塞努夫木镶像",
+      "Wooden inlay of Qebehsenuef"
+    ],
+    "description": [
+      "隼喙短而向下弯曲，头巾两端垂到胸前。凯贝赫塞努夫与三位兄弟共同守护死者，形象常见于古埃及的丧葬器物。",
+      "A short hooked beak identifies the falcon head, and the ends of the headdress fall over the chest. Qebehsenuef and his three brothers guarded the dead and often appear on Egyptian funerary objects."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007569/0001334825_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      682,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 28.8,
+        "thickness": 0.4
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      281,
+      193,
+      258,
+      118,
+      295,
+      267
+    ],
+    "eye": [
+      591.450748,
+      223.045
+    ],
+    "height": 0.28800000000000003,
+    "depth": 0.004
+  },
+  {
+    "id": 1821,
+    "n": "334",
+    "ark": "cl010007766",
+    "inv": "N 4991",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "可能为新王国时期",
+      "Possibly New Kingdom"
+    ],
+    "title": [
+      "佩宽领饰的女子木镶像",
+      "Wooden inlay of a woman with a broad collar"
+    ],
+    "description": [
+      "额带束住三分式假发，下方的宽领饰沿肩颈展开。长裙勾勒出女子直立的身姿。她可能代表女神伊西斯。",
+      "A band holds the three-part wig in place above a broad collar. A long dress follows the outline of the standing woman. She may represent the goddess Isis."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007766/0000060733_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      922,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 26.2,
+        "thickness": 0.6
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      350,
+      184,
+      335,
+      115,
+      364,
+      253
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.262,
+    "depth": 0.006
+  },
+  {
+    "id": 1822,
+    "n": "334",
+    "ark": "cl010006945",
+    "inv": "E 17447",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "阿蒙霍特普三世时期",
+      "Reign of Amenhotep III"
+    ],
+    "title": [
+      "女子形家具饰件",
+      "Furniture ornament in the form of a woman"
+    ],
+    "description": [
+      "一位女子向前伸出左臂，头上托着一块横木。垂直的发束与长裙的褶线彼此呼应，细看还能辨出额带和莲花蓓蕾。",
+      "A woman extends her left arm beneath a horizontal block. The vertical strands of her wig echo the pleats of her long dress. A headband and a lotus bud add detail to her profile."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000006945/0000060734_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      924,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 24.8,
+        "width": 7.6,
+        "thickness": 1.4
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      427,
+      192,
+      404,
+      129,
+      447,
+      253
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.248,
+    "width": 0.076,
+    "depth": 0.013999999999999999
+  },
+  {
+    "id": 1823,
+    "n": "334",
+    "ark": "cl010035219",
+    "inv": "N 4595",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "古埃及后期",
+      "Late Period"
+    ],
+    "title": [
+      "三件哈索尔女神家具饰件",
+      "Three furniture ornaments with the emblem of Hathor"
+    ],
+    "description": [
+      "三件细长的木饰各有一张正面的女神脸。耳朵向两侧展开，脸和头发上留有金箔。不同程度的磨损让三张脸显出微妙的差别。",
+      "Each slender wooden fitting bears a frontal face of Hathor with ears projecting to either side. Traces of gilding survive on the faces and hair. Uneven wear gives each face a slightly different expression."
+    ],
+    "medium": [
+      "贴金木雕",
+      "Gilded wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000035219/0000061722_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      977
+    ],
+    "measuredCm": [
+      {
+        "height": 11.0,
+        "width": 2.2,
+        "thickness": 0.8
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      536,
+      171,
+      491,
+      143,
+      578,
+      201
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.11,
+    "width": 0.022000000000000002,
+    "depth": 0.008
+  },
+  {
+    "id": 1824,
+    "n": "334",
+    "ark": "cl010008834",
+    "inv": "E 22915",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "新王国",
+      "New Kingdom"
+    ],
+    "title": [
+      "束额带的蓄须男子头像",
+      "Inlay of a bearded man wearing a headband"
+    ],
+    "description": [
+      "额带压住一排排细密的发纹，胡须从下巴向前伸出。工匠将这张侧脸的外缘从木片中裁出，再用颜料强调眉眼和发丝。",
+      "A narrow band crosses the finely patterned hair, and a pointed beard extends from the chin. The maker cut the profile from wood and used paint to bring out the eye, brow and locks of hair."
+    ],
+    "medium": [
+      "彩绘木",
+      "Painted wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000008834/0000061723_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1112,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 3.8,
+        "width": 3.2
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      519,
+      226,
+      510,
+      215,
+      530,
+      239
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.038,
+    "width": 0.032
+  },
+  {
+    "id": 1825,
+    "n": "334",
+    "ark": "cl010008836",
+    "inv": "E 22915",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "新王国",
+      "New Kingdom"
+    ],
+    "title": [
+      "佩耳环的努比亚人头像",
+      "Inlay of a Nubian wearing an earring"
+    ],
+    "description": [
+      "这块木镶片高仅三厘米多。工匠在密集的小卷发下刻出清晰的侧脸，并用一弯耳环衬出颈部的线条。",
+      "This wooden inlay is just over three centimetres high. Beneath tightly patterned curls, the carver defined the face in profile and set the curve of an earring against the neck."
+    ],
+    "medium": [
+      "彩绘木",
+      "Painted wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000008836/0000061724_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1500,
+      1009
+    ],
+    "measuredCm": [
+      {
+        "height": 3.3,
+        "width": 3.1
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      552,
+      228,
+      542,
+      218,
+      563,
+      239
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.033,
+    "width": 0.031
+  },
+  {
+    "id": 1826,
+    "n": "334",
+    "ark": "cl010027763",
+    "inv": "E 12713",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "图特摩斯三世时期",
+      "Reign of Thutmose III"
+    ],
+    "title": [
+      "饰赫努姆神的神龛残板",
+      "Shrine panel with Khnum"
+    ],
+    "description": [
+      "这块狭长的木板由数片残片拼合而成。浅浮雕描绘赫努姆神，在磨损的表面仍能找到装饰神龛时留下的金色痕迹。",
+      "Several fragments join to form this narrow wooden panel. The relief depicts Khnum. Traces of gilding on the worn surface suggest how the shrine once caught the light."
+    ],
+    "medium": [
+      "贴金木浮雕",
+      "Gilded wooden relief"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000027763/0001325395_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      500,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 36.0,
+        "width": 6.5,
+        "thickness": 0.4
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      642,
+      181,
+      622,
+      75,
+      678,
+      329
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.36,
+    "width": 0.065,
+    "depth": 0.004
+  },
+  {
+    "id": 1827,
+    "n": "334",
+    "ark": "cl010532861",
+    "inv": "E 12711",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "图特摩斯三世时期",
+      "Reign of Thutmose III"
+    ],
+    "title": [
+      "饰阿努凯特女神的神龛残片",
+      "Shrine fragment with Anuket"
+    ],
+    "description": [
+      "两片薄木拼成一条狭长的神龛装饰。阿努凯特女神的形象略微高出底面，雕刻的边线沿木纹延伸。",
+      "Two pieces of thin wood preserve a strip of decoration from a shrine. The figure of the goddess Anuket stands just above the background, the carved outlines running with the grain."
+    ],
+    "medium": [
+      "木",
+      "Wood"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000532861/0001325394_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      350,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 23.0,
+        "width": 2.0,
+        "thickness": 0.4
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      698,
+      168,
+      688,
+      88,
+      708,
+      263
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.23,
+    "width": 0.02,
+    "depth": 0.004
+  },
+  {
+    "id": 1828,
+    "n": "334",
+    "ark": "cl010008609",
+    "inv": "E 2704",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "托勒密时期",
+      "Ptolemaic Period"
+    ],
+    "title": [
+      "国王头像家具饰件",
+      "Furniture fitting in the form of a king's head"
+    ],
+    "description": [
+      "国王头戴三分式假发，额前饰有圣蛇。工匠在木雕上配合铜合金和玻璃，让密集的发纹与平滑的面庞呈现不同光泽。",
+      "The king wears a three-part wig with a royal cobra at the forehead. Copper alloy and glass complement the carved wood, giving the closely spaced strands and smooth face different lustres."
+    ],
+    "medium": [
+      "木、铜合金、玻璃",
+      "Wood, copper alloy and glass"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000008609/0000060728_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      1034,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 22.7
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      84,
+      486,
+      48,
+      431,
+      121,
+      550
+    ],
+    "eye": [
+      591.120488,
+      223.045
+    ],
+    "height": 0.22699999999999998
+  },
+  {
+    "id": 1829,
+    "n": "334",
+    "ark": "cl010007217",
+    "inv": "E 2558",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "古埃及后期",
+      "Late Period"
+    ],
+    "title": [
+      "狮首形家具饰件",
+      "Lion-head furniture ornament"
+    ],
+    "description": [
+      "圆耳贴在鬃毛上方，短而宽的鼻口从脸部向前突出。狮首和用来固定它的榫钉都由柽柳木制成。",
+      "Rounded ears sit above the mane, and a broad, short muzzle projects from the face. Both the lion head and the peg that held it in place are made of tamarisk wood."
+    ],
+    "medium": [
+      "柽柳木",
+      "Tamarisk"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000007217/0000333766_OG.JPG",
+    "credit": "© 2014 Musée du Louvre, Dist. GrandPalaisRmn / Benjamin Soligny",
+    "pixels": [
+      1124,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 8.3,
+        "length": 16.5,
+        "width": 9.3
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      323,
+      535,
+      294,
+      512,
+      365,
+      563
+    ],
+    "eye": [
+      591.521158,
+      223.045
+    ],
+    "height": 0.083,
+    "width": 0.165
+  },
+  {
+    "id": 1830,
+    "n": "334",
+    "ark": "cl010009339",
+    "inv": "E 185",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "公元前 399 至 300 年",
+      "399–300 BC"
+    ],
+    "title": [
+      "玛阿特女神镶饰",
+      "Inlay of the goddess Maat"
+    ],
+    "description": [
+      "玛阿特头顶日轮，手持象征生命的安赫符号，蜷坐在高台上。彩绘、镀金和玻璃镶嵌使小像在光线下呈现不同颜色。",
+      "Maat crouches on a high base, a solar disc on her head and the ankh sign of life in her hand. Paint, gilding and inlaid glass bring colour and reflected light to the small figure."
+    ],
+    "medium": [
+      "木、玻璃、金与颜料",
+      "Wood, glass, gold and paint"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000009339/0000060732_OG.JPG",
+    "credit": "© 2005 Musée du Louvre, Dist. GrandPalaisRmn / Christian Décamps",
+    "pixels": [
+      977,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 29.5,
+        "width": 8.5
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      438,
+      484,
+      415,
+      401,
+      464,
+      558
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.295,
+    "width": 0.085
+  },
+  {
+    "id": 1831,
+    "n": "334",
+    "ark": "cl010011412",
+    "inv": "E 605",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "阿玛西斯时期",
+      "Reign of Amasis"
+    ],
+    "title": [
+      "国王向索普杜神献祭的神龛饰板",
+      "Shrine panel with a king making an offering to Sopdu"
+    ],
+    "description": [
+      "国王戴着蓝冠，跪向隼首神索普杜，双手奉上玛阿特女神像。上方的翼日轮横贯画面，绿松石蓝、深蓝和红色玻璃点缀着木雕。",
+      "Wearing the blue crown, a kneeling king presents an image of Maat to the falcon-headed god Sopdu. A winged sun disc spans the upper edge. Turquoise, dark blue and red glass pick out details in the wood."
+    ],
+    "medium": [
+      "木、玻璃与金",
+      "Wood, glass and gold"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000011412/0000062349_OG.JPG",
+    "credit": "© 2006 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1162,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 31.5,
+        "width": 27.5,
+        "thickness": 4.5
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      79,
+      764,
+      0,
+      647,
+      159,
+      900
+    ],
+    "eye": [
+      591.112106,
+      223.045
+    ],
+    "height": 0.315,
+    "width": 0.275,
+    "depth": 0.045
+  },
+  {
+    "id": 1832,
+    "n": "334",
+    "ark": "cl010014613",
+    "inv": "E 5723",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "可能为古埃及后期",
+      "Possibly Late Period"
+    ],
+    "title": [
+      "贝斯神木像",
+      "Wooden figure of Bes"
+    ],
+    "description": [
+      "浓密的胡须衬着贝斯神宽阔的脸，头上戴着平顶冠。木雕原有可以活动的双臂，右臂今已遗失。表面还留有彩绘、玻璃和镀金装饰。",
+      "A thick beard frames the broad face of Bes beneath a flat-topped crown. The figure once had two jointed arms, of which the right is lost. Paint, glass and gilding survive on the wood."
+    ],
+    "medium": [
+      "木、灰泥织物、玻璃",
+      "Wood, stuccoed cloth and glass"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000014613/0001250519_OG.JPG",
+    "credit": "© 2024 Musée du Louvre, Dist. GrandPalaisRmn / Hervé Lewandowski",
+    "pixels": [
+      1125,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "height": 56.0
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      172,
+      800,
+      120,
+      647,
+      218,
+      948
+    ],
+    "eye": [
+      591.268015,
+      223.045
+    ],
+    "height": 0.56
+  },
+  {
+    "id": 1833,
+    "n": "334",
+    "ark": "cl010028294",
+    "inv": "N 2725",
+    "lic": "Musée du Louvre",
+    "artist": [
+      "埃及",
+      "Egypt"
+    ],
+    "date": [
+      "新王国",
+      "New Kingdom"
+    ],
+    "title": [
+      "男子彩绘棺盖",
+      "Coffin lid of a man"
+    ],
+    "description": [
+      "男子双手交叉于胸前，宽领饰和手镯上镶着玻璃。腹部的天空女神努特以贴金浮雕表现，双翼向身体两侧展开。",
+      "The man's hands cross over his chest. Glass inlays decorate his broad collar and bracelets. Below them, the sky goddess Nut spreads her wings across the lid in gilded relief."
+    ],
+    "medium": [
+      "木、玻璃与金",
+      "Wood, glass and gold"
+    ],
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000028294/0000065061_OG.JPG",
+    "credit": "© 2001 Musée du Louvre, Dist. GrandPalaisRmn / Georges Poncet",
+    "pixels": [
+      1026,
+      1500
+    ],
+    "measuredCm": [
+      {
+        "length": 96,
+        "width": 43,
+        "height": 22
+      }
+    ],
+    "plate": 19106482,
+    "mark": [
+      640,
+      895,
+      226,
+      844,
+      749,
+      994
+    ],
+    "eye": [
+      591.525,
+      223.045
+    ],
+    "height": 0.22,
+    "width": 0.96
+  }
+]

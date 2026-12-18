@@ -1,0 +1,88 @@
+{
+  "cl010104730": [
+    {
+      "file": "cl010104730-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "pixels": [
+        1500,
+        1280
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104730/0000868422_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle"
+    },
+    {
+      "file": "cl010104730-2",
+      "label": [
+        "馆藏图 3",
+        "Museum image 3"
+      ],
+      "pixels": [
+        1500,
+        1280
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000104730/0000868425_OG.JPG",
+      "credit": "© 2015 GrandPalaisRmn (musée du Louvre) / Stéphane Maréchalle"
+    }
+  ],
+  "cl010105557": [
+    {
+      "file": "cl010105557-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "pixels": [
+        1454,
+        1500
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000105557/0000240662_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi"
+    },
+    {
+      "file": "cl010105557-2",
+      "label": [
+        "馆藏图 3",
+        "Museum image 3"
+      ],
+      "pixels": [
+        1061,
+        1500
+      ],
+      "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000105557/0000240663_OG.JPG",
+      "credit": "© 2005 GrandPalaisRmn (musée du Louvre) / Jean-Gilles Berizzi"
+    }
+  ],
+  "cl010106489": [
+    {
+      "file": "cl010106489-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "pixels": [
+        587,
+        935
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000106489/0000194415_OG.JPG",
+      "credit": "© 1962 GrandPalaisRmn (musée du Louvre) / Photographe inconnu"
+    }
+  ],
+  "cl010113632": [
+    {
+      "file": "cl010113632-1",
+      "label": [
+        "馆藏图 2",
+        "Museum image 2"
+      ],
+      "pixels": [
+        587,
+        935
+      ],
+      "source": "https://collections.louvre.fr/media/cache/original/0000000021/0000113632/0000188433_OG.JPG",
+      "credit": "© 1984 Musée du Louvre / Département des Objets d'art du Moyen Age, de la Renaissance et des temps modernes"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿柜号,测图宽,测图高,ARK,馆藏号,截取对象,字段,厘米,像素起,像素止,像素每厘米,原始尺寸记录
+1,760,1189,cl010112686,OA 10819,左侧分规外高,Longueur,16.7,538,631,5.569,"Longueur 16,7 cm · Largeur 3,3 cm · Epaisseur 0,6 cm"
+1,760,1189,cl010115374,OA 10821,中间分规外高,Longueur,16.1,539,632,5.776,"Largeur 3,6 cm · Longueur 16,1 cm · Epaisseur 0,6 cm"
+1,760,1189,cl010101036,OA 10820,右侧分规外高,Longueur,14.2,536,616,5.634,"Longueur 14,2 cm · Largeur 3,3 cm · Epaisseur 0,6 cm"
+1,760,1189,cl010101035,OA 10815,竖笔左件,Longueur,16.6,666,759,5.602,"Longueur 16,6 cm · Diamètre 0,8 cm"
+1,760,1189,cl010115614,OA 10809 B,竖笔右件,Longueur,15,671,755,5.600,"Longueur 15 cm · Diamètre 0,8 cm"
+1,760,1189,cl010112708,OA 10796,半圆量角器底边宽度，轮廓候选,Diamètre,10.5,582,641,5.619,"Diamètre 10,5 cm · Longueur 7 cm · Epaisseur 0,1 cm"
+1,760,1189,cl010102878,OA 10748,象限仪底边宽度，轮廓候选,Largeur,9.7,572,626,5.567,"Longueur 10,4 cm · Epaisseur 0,4 cm · Largeur 9,7 cm"
+4,745,1088,cl010115369,OA 10767,下层后排镜筒全高,Hauteur,26.5,763,900,5.170,"Hauteur 26,5 cm · Diamètre 5,5 cm · Hauteur 33,7 cm · Longueur 13 cm · Largeur 12,5 cm · Diamètre 8,5 cm · Hauteur 33,7 cm · Largeur 13 cm · Profondeur 12,5 cm"
+4,745,1088,cl010115369,OA 10767,下层后排木盒全高,Hauteur,33.7,724,889,4.896,"Hauteur 26,5 cm · Diamètre 5,5 cm · Hauteur 33,7 cm · Longueur 13 cm · Largeur 12,5 cm · Diamètre 8,5 cm · Hauteur 33,7 cm · Largeur 13 cm · Profondeur 12,5 cm"
+4,745,1088,cl010115611,OA 10768,下层前排矮台上的黑色圆筒,Hauteur,9.5,910,964,5.684,"Hauteur 9,5 cm · Diamètre 3,5 cm"
+4,745,1088,cl010115612,OA 10769,下层前排圆片到三足支架底端,Hauteur,18.7,874,985,5.936,"Hauteur 18,7 cm · Diamètre 11 cm · Longueur 7,5 cm · Largeur 5,3 cm · Hauteur 3,2 cm"
+4,745,1088,cl010101024,OA 10773,中层横放棱镜，不含两端圆环,Longueur,18,452,547,5.278,"Longueur 18 cm · Largeur 4,3 cm"

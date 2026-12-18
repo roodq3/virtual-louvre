@@ -1,0 +1,332 @@
+.case-links,
+.case-plates,
+.case-count,
+.case-top,
+.case-tools,
+.case-actions,
+.case-top > div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.case-links {
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+.case-links button,
+.case-plates button {
+  text-align: left;
+  justify-content: flex-start;
+  font-size: 14px;
+  line-height: 1.4;
+  min-width: 130px;
+  flex: 1;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 6px;
+  background: #ffffff04;
+}
+.case-links button {
+  min-width: min(235px, 100%);
+}
+.case-links img,
+.case-plates img {
+  width: 56px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+.case-links svg {
+  margin: 0 10px 0 auto;
+}
+.case-links small,
+.case-plates small {
+  display: block;
+  font-size: 12px;
+  color: #c1c7cf;
+  margin-top: 2px;
+}
+.case-plates {
+  padding-top: 14px;
+  overflow-x: auto;
+  flex: none;
+}
+.case-plates .current,
+.case-links button:hover {
+  border-color: #ebc78a91;
+  background: #ebc78a12;
+  color: var(--gold);
+}
+.case-top {
+  justify-content: space-between;
+  flex: none;
+  margin: 0 0 12px;
+  min-height: 30px;
+}
+.case-top strong {
+  font: 500 17px/1.5 var(--serif);
+  letter-spacing: 0.035em;
+}
+.case-back {
+  color: var(--gold);
+  font-size: 14px;
+  min-height: 30px;
+}
+.case-top > div button {
+  height: 30px;
+  width: 34px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+}
+.case-layout {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(324px, 34%);
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr);
+  gap: 18px;
+}
+.case-left {
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #25313a 5%, #0b1016 95%);
+  position: relative;
+}
+.case-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  flex: 1;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+.case-stage:active {
+  cursor: grabbing;
+}
+.case-pins,
+.case-stage img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none;
+  pointer-events: none;
+}
+.case-frame {
+  position: absolute;
+  border: 1.5px solid #ffe3a3;
+  box-shadow:
+    0 0 0 1px #12080095,
+    0 0 9px #0006;
+  border-radius: 5px;
+}
+.case-pins button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  pointer-events: auto;
+}
+.case-pins button:not(.cluster):after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffdb8c;
+  border: 1.5px solid #fff4db;
+  box-shadow:
+    0 0 0 2px #170e03a8,
+    0 1px 7px #0009;
+}
+.case-pins button.chosen:not(.cluster):not(:hover):after {
+  opacity: 0;
+}
+.case-pins button.cluster {
+  border: 1.5px solid #f3d8a2;
+  background: #192533ee;
+  color: #ffe7bb;
+  box-shadow: 0 2px 7px #0008;
+  font:
+    600 12px Arial,
+    sans-serif;
+}
+.case-pins button:hover {
+  background: #fff6d942;
+  box-shadow: 0 0 0 2px #fff6db;
+  z-index: 2;
+}
+.case-tools {
+  justify-content: center;
+  gap: 4px;
+  min-height: 42px;
+  background: #090e14bf;
+  border-top: 1px solid var(--line);
+  padding-top: 4px;
+}
+.case-tools button {
+  min-width: 34px;
+  min-height: 32px;
+  font-size: 12px;
+  padding: 0 7px;
+  border-radius: 14px;
+}
+.case-tools button:hover {
+  background: #fff1;
+}
+.case-tools button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.case-tools output {
+  font-size: 12px;
+  width: 46px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.case-credit {
+  text-align: center;
+  background: #090e14bf;
+  color: #bcc1ca;
+  font-size: 11px;
+  line-height: 1.45;
+  padding: 1px 5px 9px;
+}
+.case-rail {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.case-count,
+.case-index button {
+  justify-content: space-between;
+}
+.case-count {
+  font:
+    14px/1.4 Georgia,
+    serif;
+  letter-spacing: 0.07em;
+  color: var(--gold);
+}
+.case-info {
+  border: 1px solid var(--line);
+  background: linear-gradient(135deg, #ffffff09, #ffffff03);
+  border-radius: 14px;
+  padding: 18px;
+  overflow: auto;
+  max-height: 68%;
+  flex: none;
+}
+.case-info h2 {
+  font-size: 23px;
+  margin: 10px 0;
+}
+.case-info p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #dee2e7;
+  margin: 10px 0 16px;
+}
+.case-actions .primary {
+  font-size: 13px;
+  flex: 1;
+}
+.case-index {
+  position: relative;
+  overflow-y: auto;
+  min-height: 0;
+  flex: 1;
+  margin-top: 12px;
+  scrollbar-color: #465060 transparent;
+  scrollbar-width: thin;
+}
+.case-index button {
+  width: 100%;
+  padding: 11px 12px;
+  text-align: left;
+  line-height: 1.45;
+  font-size: 13px;
+  border-bottom: 1px solid var(--line);
+}
+.case-index button[aria-current] {
+  background: #e0b47615;
+  color: var(--gold);
+  border-radius: 7px;
+}
+.case-index small {
+  text-align: right;
+  font:
+    12px/1.32 Georgia,
+    serif;
+  max-width: 40%;
+}
+@media (max-width: 760px) {
+  .case-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(232px, 1fr) minmax(130px, 0.7fr);
+    gap: 10px;
+    overflow: auto;
+  }
+  .case-rail {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 8px;
+  }
+  .case-info {
+    max-height: none;
+    padding: 10px;
+  }
+  .case-index {
+    margin: 0;
+  }
+  .case-plates {
+    padding-top: 8px;
+  }
+  .case-plates button {
+    min-width: 126px;
+    font-size: 12px;
+  }
+  .case-plates img {
+    width: 36px;
+    height: 34px;
+  }
+  .case-info h2 {
+    font-size: 19px;
+  }
+  .case-top {
+    gap: 4px;
+    margin: 0 0 6px;
+  }
+  .case-top strong {
+    font-size: 14px;
+  }
+  .case-back {
+    font-size: 12px;
+  }
+  .case-index button {
+    padding: 7px;
+    display: block;
+  }
+  .case-index small {
+    display: block;
+    text-align: left;
+    max-width: none;
+  }
+  .case-actions .primary {
+    font-size: 12px;
+    padding: 8px;
+  }
+  #arPages {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  #arPages .ar-go {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+  #arPages > div {
+    gap: 3px;
+  }
+}

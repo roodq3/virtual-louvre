@@ -1,0 +1,178 @@
+[
+  {
+    "id": 300,
+    "ark": "cl010091872",
+    "inv": "MR 1590",
+    "width": 0.724,
+    "height": 2.277,
+    "ratio": 0.391845703125,
+    "source": "https://commons.wikimedia.org/wiki/File:%27Dying_Slave%27_Michelangelo_JBU001.jpg",
+    "credit": "Jörg Bittner Unna",
+    "lic": "CC BY-SA 3.0",
+    "pixels": [
+      1605,
+      4096
+    ],
+    "n": "403"
+  },
+  {
+    "id": 301,
+    "ark": "cl010091871",
+    "inv": "MR 1589",
+    "width": 0.49,
+    "height": 2.15,
+    "ratio": 0.6666666666666666,
+    "source": "https://commons.wikimedia.org/wiki/File:%27Rebellious_Slave%27_Michelangelo_JBU81.jpg",
+    "credit": "Jörg Bittner Unna",
+    "lic": "CC BY-SA 3.0",
+    "pixels": [
+      1920,
+      2880
+    ],
+    "n": "403"
+  },
+  {
+    "id": 302,
+    "ark": "cl010091976",
+    "inv": "MR 1777",
+    "width": 1.68,
+    "height": 1.55,
+    "ratio": 1.1483253588516746,
+    "source": "https://commons.wikimedia.org/wiki/File:0_Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour_-_Canova_-_Louvre_1.JPG",
+    "credit": "Jean-Pol GRANDMONT",
+    "lic": "CC BY 4.0",
+    "pixels": [
+      1920,
+      1672
+    ],
+    "n": "403"
+  },
+  {
+    "id": 304,
+    "ark": "cl010120528",
+    "inv": "AO 17551 A",
+    "width": 0.20600000000000002,
+    "height": 0.525,
+    "ratio": 0.7048458149779736,
+    "source": "https://commons.wikimedia.org/wiki/File:Ebih-ii_en_priere.jpg",
+    "credit": "Applejuice",
+    "lic": "CC BY-SA 4.0",
+    "pixels": [
+      1920,
+      2724
+    ],
+    "n": "234"
+  },
+  {
+    "id": 305,
+    "ark": "cl010092130",
+    "inv": "MR 2075",
+    "width": 1.4,
+    "height": 2.7,
+    "ratio": 0.6666666666666666,
+    "source": "https://collections.louvre.fr/media/cache/large/0000000021/0000092130/0000261841_OG.JPG",
+    "credit": "© 2009 Musée du Louvre, Dist. GrandPalaisRmn / Pierre Philibert",
+    "lic": "Louvre CGU 4.1.1.2",
+    "pixels": [
+      1000,
+      1500
+    ],
+    "n": "105"
+  },
+  {
+    "id": 307,
+    "ark": "cl010064994",
+    "inv": "RF 321",
+    "width": 2.83,
+    "height": 2.11,
+    "ratio": 1.3464235624123422,
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9nus_et_les_trois_Gr%C3%A2ces_offrant_des_pr%C3%A9sents_%C3%A0_une_jeune_fille_-_Sandro_Botticelli_-_Mus%C3%A9e_du_Louvre_Peintures_RF_321.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      1426
+    ],
+    "n": "706"
+  },
+  {
+    "id": 308,
+    "ark": "cl010061690",
+    "inv": "INV 1444",
+    "width": 0.67,
+    "height": 0.705,
+    "ratio": 0.9500247402276101,
+    "source": "https://commons.wikimedia.org/wiki/File:Le_pr%C3%AAteur_et_sa_femme_-_Quentin_Metsys_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1444_%3B_MR_821.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      2021
+    ],
+    "n": "814"
+  },
+  {
+    "id": 309,
+    "ark": "cl010066528",
+    "inv": "RF 259",
+    "width": 0.975,
+    "height": 1.46,
+    "ratio": 0.6701570680628273,
+    "source": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpin%C3%A7on.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      2865
+    ],
+    "n": "940"
+  },
+  {
+    "id": 310,
+    "ark": "cl010059547",
+    "inv": "MI 893",
+    "width": 0.94,
+    "height": 1.64,
+    "ratio": 0.5680473372781065,
+    "source": "https://commons.wikimedia.org/wiki/File:El_patizambo%2C_por_Jos%C3%A9_de_Ribera.jpg",
+    "credit": "Wikimedia Commons",
+    "lic": "PDM",
+    "pixels": [
+      1920,
+      3380
+    ],
+    "n": "718"
+  },
+  {
+    "id": 315,
+    "ark": "cl010096615",
+    "inv": "MR 342",
+    "width": null,
+    "height": 0.68,
+    "ratio": 0.7754442649434572,
+    "source": "https://commons.wikimedia.org/wiki/File:Vierge_%C3%A0_l%27Enfant_dite_de_Jeanne_d%E2%80%99Evreux_-_Mus%C3%A9e_du_Louvre_Objets_d%27Arts_MR_342.jpg",
+    "credit": "Shonagon / Wikimedia Commons",
+    "lic": "CC0",
+    "pixels": [
+      1920,
+      2476
+    ],
+    "n": "503"
+  },
+  {
+    "id": 316,
+    "ark": "cl010062372",
+    "inv": "INV 778",
+    "width": 0.45,
+    "height": 0.63,
+    "ratio": 0.7142857142857143,
+    "pixels": [
+      1920,
+      2785
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg",
+    "credit": "Google Arts & Culture / Wikimedia Commons",
+    "lic": "PDM",
+    "n": "710"
+  }
+]
