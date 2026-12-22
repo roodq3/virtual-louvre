@@ -2068,7 +2068,7 @@ export function guide({ player, tr, t, icon, button, pageHeading }) {
         c.items.length +
         '</summary>' +
         [...new Set(c.items.map((o) => o.detail || null))]
-          .sort((a,b) => [1297,1394,1444,1327,1296,1367,1298].includes(c.ref) ? b.section[0] - a.section[0] || a.section.localeCompare(b.section) : Number(!!a) - Number(!!b))
+          .sort((a,b) => [1297,1394,1444,1327,1296,1367,1298,1272,1271].includes(c.ref) ? b.section[0] - a.section[0] || a.section.localeCompare(b.section) : Number(!!a) - Number(!!b))
           .map((detail) =>
             illustrated({
               ...c,
@@ -2090,6 +2090,7 @@ export function guide({ player, tr, t, icon, button, pageHeading }) {
       // column. Keep labels legible in both and separate close neighbours.
       const radii = markerRadii(marks, x1 - x0, y1 - y0)
       let caption = ''
+      if(c.section && (c.ref===1272 || c.ref===1271)) caption='<h4>'+tr(c.heading)+' · '+c.year+'</h4>'
       if(c.section && c.ref===1298){
         const sections=[
           t('藏宝罐与盖碗','The hoard jar and its cover'),t('雪花石膏杯','Alabaster beakers'),t('圆腹瓶与束腰杯','Round jar and concave beaker'),t('折腹小碟','Carinated dishes'),

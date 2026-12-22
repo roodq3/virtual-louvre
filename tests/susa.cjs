@@ -37,7 +37,12 @@ const { chromium } = require('playwright-core')
     await snap('231')
     for (const w of susa) {
       await key('p')
-      assert.equal(await p.locator('.cabinet-strip button').count(), 4)
+      assert.deepEqual(
+        await p.locator('.cabinet-strip button').evaluateAll((buttons) => buttons.map((b) => b.dataset.do)),
+        ['231-1', '231-1-south', '231-2', '231-2-south', '231-3', '231-3-south', '231-4'].map(
+          (id) => 'case:' + id,
+        ),
+      )
       await click('.placement-key [data-do="visit:' + w.id + '"]')
       const focus = '#target button[data-do="art:' + w.id + '"]'
       await wait(focus)

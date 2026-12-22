@@ -1,3 +1,5 @@
+import { importSection } from '../rooms/susa/susaImports.js'
+import { burialViews, burialMount } from '../rooms/susa/susaBurial.js'
 import { hoardMount, hoardViews } from '../rooms/susa/susaHoard.js'
 import { templeMount } from '../rooms/susa/susaTemple.js'
 import { dailyMount } from '../rooms/susa/susaDaily.js'
@@ -152,11 +154,23 @@ const models = [
     3,
     1272,
     63,
-    ['苏萨的随葬器物', 'Burial goods from Susa'],
+    ['苏萨的随葬器物 · 北面', 'Burial goods from Susa · North'],
     [685.04, 157.45, 2],
-    [1.935, 1.955, 0.58, 0.16],
+    [2.04, 1.98, 0.728, 0.16],
     [232, 277, 1016, 439, 985, 1294, 248, 1555],
-    [685.04, 155.53],
+    [685, 155.04],
+  ],
+  [
+    231,
+    3,
+    1272,
+    63,
+    ['苏萨的随葬器物 · 南面', 'Burial goods from Susa · South'],
+    [685.04, 157.45 + 0.728 / unit, 0],
+    [2.04, 1.98, 0.728, 0.16],
+    [77, 448, 1035, 445, 1026, 1380, 92, 1384],
+    [685.04, 161.1],
+    true,
   ],
   [
     231,
@@ -350,23 +364,25 @@ export const panels = models.map(
         : {}),
       ...(n === 231
         ? {
-            sculpted: ref === 1367 || ref === 1298,
+            sculpted: ref === 1367 || ref === 1298 || ref === 1272,
             photo: '/rooms/susa-' + number + '.jpg',
             source: 'https://commons.wikimedia.org/wiki/File:' + room231[number - 1],
             credit: 'Rama · CC BY-SA 3.0 FR',
             imageHeight: [1100, 1650, 1650, 733.5][number - 1],
-            ...(ref === 1298
-              ? hoardViews[back ? 2 : 0]
-              : back
-                ? {
-                    photo: '/rooms/susa-1-south.jpg',
-                    imageWidth: 1430,
-                    imageHeight: (1100 * 947) / 1430,
-                    credit: 'Darafsh · 2016 · CC BY-SA 3.0',
-                    source:
-                      'https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_1_(1271).jpg',
-                  }
-                : {}),
+            ...(ref === 1272
+              ? burialViews[back ? 1168 : 2017]
+              : ref === 1298
+                ? hoardViews[back ? 2 : 0]
+                : back
+                  ? {
+                      photo: '/rooms/susa-1-south.jpg',
+                      imageWidth: 1430,
+                      imageHeight: (1100 * 947) / 1430,
+                      credit: 'Darafsh · 2016 · CC BY-SA 3.0',
+                      source:
+                        'https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_1_(1271).jpg',
+                    }
+                  : {}),
           }
         : {}),
     }
@@ -412,8 +428,27 @@ export const panels = models.map(
       {
         ...cabinet,
         y: aimHeight,
-        ...(ref === 1298 ? { x: cabinet.x + 0.044, z: cabinet.z - nz * 0.294, y: back ? 1.16 : 1.127 } : {}),
-        ...(ref === 1367 ? { x: cabinet.x - 0.102, z: cabinet.z - nz * 0.264, y: back ? 1.137 : 1.142 } : {}),
+        ...(ref === 1272
+          ? {
+              x: cabinet.x + nz * (back ? 0.089 : -0.006),
+              y: back ? 1.225 : 1.01,
+              z: cabinet.z - nz * 0.325,
+            }
+          : {}),
+        ...(ref === 1298
+          ? {
+              x: cabinet.x + 0.044,
+              z: cabinet.z - nz * 0.294,
+              y: back ? 1.16 : 1.127,
+            }
+          : {}),
+        ...(ref === 1367
+          ? {
+              x: cabinet.x - 0.102,
+              z: cabinet.z - nz * 0.264,
+              y: back ? 1.137 : 1.142,
+            }
+          : {}),
         ...(ref === 1296 ? { x: cabinet.x + 0.015, z: cabinet.z - 0.5, y: 1.188 } : {}),
         ...(ref === 1327 ? { x: cabinet.x - 0.016, z: cabinet.z + 0.52, y: 1.175 } : {}),
         ...(ref === 1444 ? { x: cabinet.x + 0.08, z: cabinet.z + 0.52, y: 1.2 } : {}),
@@ -426,6 +461,12 @@ export const panels = models.map(
     cabinet.items = readings
       .filter((o) => o.ref === ref && Boolean(o.back) === back)
       .map((o) => {
+        if (ref === 1272) {
+          const item = burialMount(o, cabinet, sections)
+          const gap = (back ? [1.075, 0.98, 0.79, 0.75, 0.7] : [1.05, 0.966, 0.79])[item.shape.tier]
+          item.view = aimFrom(item, [item.x / unit, pz + (nz * gap) / unit])
+          return item
+        }
         if (ref === 1298) {
           const item = hoardMount(o, cabinet, sections)
           const gap = (back ? [1.09, 0.97, 0.79, 0.75] : [1.07, 1, 0.88, 0.81, 0.76, 0.73])[item.shape.tier]
@@ -504,6 +545,7 @@ export const panels = models.map(
           height: 0,
           cabinet,
         }
+        if (ref === 1271) item.detail = importSection(cabinet, sections, item.ark)
         // Keep clear of Ebih-Il in 234 and of the window ledge in 235.
         const along =
           ref === 1256

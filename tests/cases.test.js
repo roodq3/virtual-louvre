@@ -103,9 +103,9 @@ test('Cases match the gallery, original vitrine number, object ARKs and credited
   }
   assert.deepEqual(ids.sort(), Object.keys(images).sort())
   assert.equal(ids.length, 2504)
-  assert.equal(objects.size, 851)
+  assert.equal(objects.size, 919)
   assert.equal(cabinets.length, 40)
-  assert.equal(panels.length, 49)
+  assert.equal(panels.length, 50)
 })
 
 test('All detail views and both sides of the Susa I case have walkable approaches and accurate ray picks', () => {

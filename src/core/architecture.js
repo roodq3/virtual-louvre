@@ -1903,7 +1903,7 @@ export async function buildFloor(f, refresh, upper = false) {
           x: w.x,
           z: w.z,
           large,
-          casePiece: !!w.ramCase || w.ref === 1297 || w.ref === 1394 || w.ref === 1444 || w.ref === 1327 || w.ref === 1296 || w.ref === 1367 || w.ref === 1298,
+          casePiece: !!w.ramCase || w.ref === 1297 || w.ref === 1394 || w.ref === 1444 || w.ref === 1327 || w.ref === 1296 || w.ref === 1367 || w.ref === 1298 || w.ref === 1272,
           salon:
             w.kingdom ||
             w.amun ||

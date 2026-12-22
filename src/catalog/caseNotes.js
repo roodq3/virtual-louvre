@@ -81,6 +81,7 @@ import girsu from '../rooms/girsu/girsu.json' with { type: 'json' }
 import sumer from './sumer.json' with { type: 'json' }
 import punic from '../rooms/carthage/carthage.json' with { type: 'json' }
 import { susianaNote } from '../rooms/susa-region/susianaNotes.js'
+import importsNotes from '../rooms/susa/susaImportsNotes.json' with { type: 'json' }
 import burialNotes from '../rooms/susa/susaBurialNotes.json' with { type: 'json' }
 import titles from './caseTitles.json' with { type: 'json' }
 export const caseTitle = (ark) =>
@@ -280,6 +281,7 @@ const contexts = {
 }
 export function caseNote(row) {
   if (readings[row.ark]) return readings[row.ark].description
+  if (importsNotes[row.ark]) return importsNotes[row.ark]
   if (burialNotes[row.ark]) return burialNotes[row.ark]
   if (atelier[row.ark]) return atelier[row.ark].description
   if (wood[row.ark]) return wood[row.ark].description

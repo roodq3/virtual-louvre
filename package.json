@@ -1,6 +1,6 @@
 {
   "name": "louvre-virtual-museum",
-  "version": "2.127.0",
+  "version": "2.128.0",
   "description": "Research-based virtual tour of the Louvre Palace",
   "scripts": {
     "test": "node --test tests/*.test.js",

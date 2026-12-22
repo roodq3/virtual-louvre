@@ -8,9 +8,21 @@
 
 ## 231 厅 · 苏萨随葬器物 3 号柜
 
-[展柜目录](reports/Louvre-231.csv)中 3 号柜共 63 条。新增的 54 组双语说明依据卢浮宫藏品记录中的器名、描述、尺寸和材质字段，按 ARK 对照。例如[羊首杯 SB 4098](https://collections.louvre.fr/ark:/53355/cl010178008)按圆雕材质和长高比例描述，[陶滤器 SB 13831](https://collections.louvre.fr/ark:/53355/cl010186395)区分侧壁开口与足部的两个开口，[三齿铜饰件 SB 14340](https://collections.louvre.fr/ark:/53355/cl010186918)保留发饰和箭头两种解释。9 件既有照片定位沿用原图。其余作品按柜号关联，仅凭展柜目录无法确定层板、左右次序或朝向。
+[展柜目录](reports/Louvre-231.csv)中 3 号柜共 63 条。新增的 54 组双语说明依据卢浮宫藏品记录中的器名、描述、尺寸和材质字段，按 ARK 对照。例如[羊首杯 SB 4098](https://collections.louvre.fr/ark:/53355/cl010178008)按圆雕材质和长高比例描述，[陶滤器 SB 13831](https://collections.louvre.fr/ark:/53355/cl010186395)区分侧壁开口与足部的两个开口，[三齿铜饰件 SB 14340](https://collections.louvre.fr/ark:/53355/cl010186918)保留发饰和箭头两种解释。2.128 版将原来的 9 个照片点位和新增的 51 个点位合为 60 个单件模型。北面 29 件，南面 31 件。两端的大罐在两个方向都能看见，各只计一次。SB 41、2858、10221 仍未能核实具体位置，仅在目录中关联到 3 号柜。
 
-**双尖矛头**　[2016 年展签和台面](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1201).jpg)明确提到矛杆与投矛器。展签按材质分成两组。比对[五件器物的近照](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1205).jpg)与各自馆图，按茎端、肩部、开叉及长度推断左至右依次为 SB 14353、14319、14355、14347、14373。照片由 Darafsh 于 2016 年 7 月 1 日拍摄，CC BY-SA 3.0。此处仅记录图像依据，未推定各件在三维空间内的坐标。
+**双尖矛头**　[2016 年展签和台面](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1201).jpg)明确提到矛杆与投矛器。展签按材质分成两组。比对[五件器物的近照](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1205).jpg)与各自馆图，按茎端、肩部、开叉及长度推断左至右依次为 SB 14353、14319、14355、14347、14373。照片由 Darafsh 于 2016 年 7 月 1 日拍摄，CC BY-SA 3.0。详见[单件位置、尺寸与照片登记](reports/Louvre-SusaBurial.csv)。
+
+**照片与年代**　柜内以 Darafsh 2016 年 7 月 1 日的陈列为主，照片按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 标注。南面使用[全景 1168](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1168).jpg)、[三层陈列架 1207](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1207).jpg)、[工具台 1201](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1201).jpg)及[铜轴钉 1210](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1210).jpg)。北面使用[上层 1223](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1223).jpg)、[中层双罐 1224](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1224).jpg)、[饰针 1225](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1225).jpg)、[铜器 1246](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre,_room_231,_display_case_3_(1246).jpg)。另对照 Rama 于 2017 年 5 月 28 日拍摄的[北面 P5280659](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre%2C_room_231%2C_display_case_3_%28P5280659%29.jpg)，CC BY-SA 3.0 FR。两次拍摄之间，针、斧和大罐旁小件的陈设有变。北面饰针平放，沿用 2016 年照片，四件罐的图上标记取 2017 年照片。大罐正面采用馆藏图，背部彩绘取 1168 可见段。照片的旋转和缩放信息与署名见 public/THIRD-PARTY.txt。
+
+**尺寸复核**　参照[馆方地面层图](https://collections.louvre.fr/en/plan?niveau=0)的 291729 图区、厅内门窗与柜间遮挡。以 SB 13827 高 51 厘米、SB 5885 高 59.7 厘米、SB 2839 高 38 厘米及其他馆藏尺寸作比例尺，对齐 1168、1207 和 P5280659 的玻璃边框、层板、柜底和罐口。柜宽估计约 2.04 米，柜体高约 1.98 米，底座高约 0.16 米。透视拟合的深度约 0.66 米，为容纳 SB 2840 的估算腹径、隔板和托架，场景取 0.728 米。两侧底层与台面高约 0.382 和 0.622 米，北面玻璃层约 1.135 米，南面三层约 0.865、1.123、1.382 米。器壁厚度、不可见面、滤器孔位、饰物悬挂长度和支架按轮廓估算。柜位平面按 ±1.8 米、柜内横向 ±0.12 米、高度 ±0.10 米、纵深 ±0.14 米留作复核范围。这些数值是复查建议，缺少现场测量，不能作为测绘精度或当前展陈的证明。
+
+## 231 厅 · 4 号柜的远方来物
+
+[78 条馆藏记录](reports/Louvre-231.csv)按 ARK 对照馆方名称、器物描述、材质和尺寸，各自编写中英文介绍。原先归为印章的 [SB 9144](https://collections.louvre.fr/ark:/53355/cl010181900)依据馆方器类 vase (fragment) 及蝎纹弧形器壁改为滑石器残片。只有 27 件提供图像点位，余下 51 条保留柜号。历史位置见[展柜登记表](reports/Louvre-cases.csv)。
+
+定位使用 Rama 的[北面照片 P5280649](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre%2C_room_231%2C_display_case_4_%28P5280649%29.jpg)，2017 年 5 月 28 日，CC BY-SA 3.0 FR。以原图 2200 × 1467 为基准，分为八个放大区。右下层原图 (1240, 976) 的浅色瓶与 [SB 11949](https://collections.louvre.fr/ark:/53355/cl010128459) 的细长瓶身、缺口及高径比例相符。SB 87 残像只保留柜级关联。五颗 SB 17751 白纹珠在斜架顶端约 (1050, 664)，下方长珠没有分配到单件。右下杯前有两枚镂空印章，左为六辐轮，右为展翅鹰。用 Darafsh 的[局部照 1308](https://commons.wikimedia.org/wiki/File:Near_Eastern_Antiquities_in_the_Louvre%2C_room_231%2C_display_case_4_%281308%29.jpg)，2016 年，CC BY-SA 3.0，核对双牛滚印、头像、手镯、砝码、蹲猴和五颗白纹珠的展签。两次拍摄的陈列次序有变化。柜内按图像投影，建议位置复核范围 ±0.15 米。没有据此推定背面陈列。
+
+**图像分辨率**　3 号柜 60 件模型对应的独立主图长边均为 1500 像素。4 号柜的 27 个点位中有 25 幅主图长边为 1500 像素。[SB 14473](https://collections.louvre.fr/ark:/53355/cl010187029) 与 [SB 17774](https://collections.louvre.fr/ark:/53355/cl010188675) 的馆方原图分别为 447 × 557 与 558 × 480。两者可另看 4928 × 3264 的 1308 展架照，手镯还有侧面与俯视图。
 
 ## 231 厅 · 苏萨藏宝罐 2 号柜
 
@@ -469,7 +481,7 @@
 
 ## 逐厅盘点规则
 
-`scripts/audit.mjs` 按 ARK 和模型图区编号同时匹配。只匹配到柜号、厅号或仅收入图录的作品保留在待核对表。其中 1,248 行可关联已建模展柜，1,185 条标为“已定位展柜，待核柜内位置”，63 条标为“已定位历史展柜，复查展陈变更”。另有 491 件可确认历史柜号但无法确定柜位。454 个柜内图像点位和 397 件立体展柜选件列入单件匹配数。表内共 28,567 条，含暂时无法对应模型图区的 311 条。分层图上 28,256 条待核对记录中，22,242 条可辨认展柜或分区，28,131 条有本地图片或馆方图片链接（含 21 条较新图片记录）。不同字段可能重叠。410 条已列入精选双语图录，其中 52 条在较新记录里的位置有变。列出这些数据是为了核实图像、位置及陈列年份，不能将整组展柜集中摆放在厅中心，也不能据此断定展品今天还在原处。
+`scripts/audit.mjs` 按 ARK 和模型图区编号同时匹配。只匹配到柜号、厅号或仅收入图录的作品保留在待核对表。其中 1,180 行可关联已建模展柜，1,117 条标为“已定位展柜，待核柜内位置”，63 条标为“已定位历史展柜，复查展陈变更”。另有 491 件可确认历史柜号但无法确定柜位。462 个柜内图像点位和 457 件立体展柜选件列入单件匹配数。表内共 28,499 条，含暂时无法对应模型图区的 311 条。分层图上 28,188 条待核对记录中，22,174 条可辨认展柜或分区，28,063 条有本地图片或馆方图片链接（含 21 条较新图片记录）。不同字段可能重叠。410 条已列入精选双语图录，其中 52 条在较新记录里的位置有变。列出这些数据是为了核实图像、位置及陈列年份，不能将整组展柜集中摆放在厅中心，也不能据此断定展品今天还在原处。
 
 ## 平面与建筑
 

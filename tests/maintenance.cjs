@@ -33,18 +33,18 @@ const { createServer } = require('node:http')
     await p.goto(reviewURL)
     assert.equal(await p.evaluate(() => document.characterSet), 'windows-1252')
     await p.waitForSelector('nav button')
-    assert.equal(await p.locator('nav button').count(), 3059)
+    assert.equal(await p.locator('nav button').count(), 3127)
     for (const [k, count] of [
-      ['installed', 2638],
+      ['installed', 2706],
       ['absent', 421],
       ['changed', 211],
-      ['', 3059],
+      ['', 3127],
     ]) {
       await p.selectOption('#status', k)
       assert.equal(await p.locator('nav button').count(), count)
     }
     await p.selectOption('#room', '231')
-    assert.equal(await p.locator('nav button').count(), 139)
+    assert.equal(await p.locator('nav button').count(), 207)
     await p.selectOption('#room', '232')
     assert.equal(await p.locator('nav button').count(), 252)
     await p.selectOption('#room', '619')
@@ -253,7 +253,7 @@ const { createServer } = require('node:http')
     assert.equal(await p.locator('nav button').count(), 1)
     assert.ok(!existsSync('public/Louvre-maintenance.html') && !existsSync('dist/Louvre-maintenance.html'))
     assert.deepEqual(errors, [])
-    console.log('3059 records, position filters, image pins, local notes, export, reload and restore passed')
+    console.log('3127 records, position filters, image pins, local notes, export, reload and restore passed')
   } finally {
     server.close()
     await b.close()

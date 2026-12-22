@@ -30,7 +30,10 @@ async function visit(batch) {
       '--disable-gpu-rasterization',
     ],
   })
-  const p = await b.newPage({ viewport: { width: 1060, height: 640 }, reducedMotion: 'reduce' })
+  const p = await b.newPage({
+    viewport: { width: 1060, height: 640 },
+    reducedMotion: 'reduce',
+  })
   const errors = []
   p.on('pageerror', (e) => {
     errors.push(e.message)
@@ -51,7 +54,10 @@ async function visit(batch) {
       })
   }
   const key = (k) => p.keyboard.press(k)
-  const aim = (id) => p.waitForSelector('#target [data-do="archive:' + id + '"]', { timeout: 30000 })
+  const aim = (id) =>
+    p.waitForSelector('#target [data-do="archive:' + id + '"]', {
+      timeout: 30000,
+    })
   const click = (sel) => p.locator(sel).first().click()
   try {
     const { panels } = await import('../src/shared/cabinets.js')
@@ -165,7 +171,6 @@ async function visit(batch) {
     assert.match(await p.innerText('.ar-intro'), /六点五厘米/)
     assert.equal(await p.locator('aside [data-do="case:cl010176786"]').count(), 0)
     if (offline) {
-      const { caseNote, caseTitle } = await import('../src/catalog/caseNotes.js')
       for (const [q, ark] of [
         ['羊首形雪花石膏杯', 'cl010178008'],
         ['SB 13831', 'cl010186395'],
@@ -173,10 +178,9 @@ async function visit(batch) {
       ]) {
         await click('[data-do="archiveback"]')
         await p.locator('#archiveQuery').fill(q)
-        const title = caseTitle(ark)
+        const { title, description: desc } = panels.flatMap((c) => c.items).find((w) => w.ark === ark)
         const row = p.locator('.ar-row').filter({ hasText: title[0] })
         await row.first().click({ timeout: 15000 })
-        const desc = caseNote({ ark })
         await p.waitForFunction((txt) => document.querySelector('.ar-intro')?.innerText === txt, desc[0], {
           timeout: 15000,
         })
@@ -188,8 +192,8 @@ async function visit(batch) {
           images[ark].slice(0, 2),
           { timeout: 15000 },
         )
-        assert.equal(await p.locator('aside [data-do="case:231-3"]').count(), 1)
-        assert.equal(await p.locator('aside [data-do="case:' + ark + '"]').count(), 0)
+        assert.equal(await p.locator('aside [data-do="case:231-3"]').count(), 0)
+        assert.equal(await p.locator('aside [data-do="case:' + ark + '"]').count(), 1)
         await shot('burial-' + ark)
         await click('.ar-tools [data-do=lang]')
         await click('[data-do="language:1"]')

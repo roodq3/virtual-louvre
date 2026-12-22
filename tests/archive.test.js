@@ -123,8 +123,8 @@ test('Visitor introductions stay independent of maintenance notes in both langua
       assert.doesNotMatch(text, internal)
     }
   }
-  for (const f of ['archive', 'guide', 'ui', 'hanging', 'trails']) {
-    const code = readFileSync('src/' + f + '.js', 'utf8')
+  for (const file of ['src/catalog/archive.js', 'src/ui/guide.js', 'src/ui/ui.js', 'src/catalog/hanging.js', 'src/ui/trails.js']) {
+    const code = readFileSync(file, 'utf8')
     assert.doesNotMatch(code, internal)
     assert.ok(!code.includes('evidence.mjs'))
   }
@@ -171,7 +171,7 @@ test('The maintenance register reconciles historical and installed works by both
   assert.equal(counts(findRoom(707).key).remaining, 0)
   assert.equal(counts(findRoom(710).key).matched, 31)
   assert.equal(counts(findRoom(711).key).matched, 34)
-  assert.equal(counts(findRoom(231).key).matched, 139)
+  assert.equal(counts(findRoom(231).key).matched, 207)
   assert.equal(counts(findRoom(232).key).matched, 252)
   assert.equal(counts(findRoom(233).key).matched, 30)
   assert.equal(counts(findRoom(235).key).matched, 48)
@@ -260,7 +260,7 @@ test('The maintenance register reconciles historical and installed works by both
   assert.equal(counts(findRoom(343).key).matched, 13)
   assert.equal(counts(findRoom(346).key).matched, 9)
   assert.equal(counts(findRoom(348).key).matched, 14)
-  assert.equal(pending.length, 28567)
+  assert.equal(pending.length, 28499)
 })
 
 test('626. A related vase is searchable as a companion without enlarging the June 2025 snapshot', () => {
@@ -517,4 +517,45 @@ test('231. Each of the 63 burial goods has searchable bilingual copy and an indi
       query,
     )
   }
+})
+
+test('231. The imports case has 78 readings, with links only where an object is identifiable', async () => {
+  const { caseNote, caseTitle } = await import('../src/catalog/caseNotes.js')
+  const { default: notes } = await import('../src/rooms/susa/susaImportsNotes.json', { with: { type: 'json' } })
+  const group = rows.filter((w) => w.ref === 1271)
+  assert.equal(group.length, 78)
+  const mounted = group.filter((w) => w.item)
+  assert.equal(mounted.length, 27)
+  assert.equal(new Set(mounted.map((w) => w.item.detail)).size, 8)
+  assert.deepEqual(
+    Object.keys(notes).sort(),
+    group
+      .filter((w) => !w.item)
+      .map((w) => w.ark)
+      .sort(),
+  )
+  const texts = new Set()
+  for (const row of group) {
+    const title = row.item?.title || caseTitle(row.ark)
+    const body = row.item?.description || caseNote(row)
+    assert.equal(body.length, 2)
+    for (const [index, text] of body.entries()) {
+      assert.ok(text.length > 20 && !texts.has(text), row.ark)
+      assert.doesNotMatch(
+        text,
+        /开发|坐标|误差|重建|复原|模型|定位|展柜|档案显示|calibration|coordinates|reconstruction/i,
+      )
+      texts.add(text)
+      assert.ok(
+        searchEntries(data, findRoom(231).key, '', title[index]).some((r) => r.ark === row.ark),
+        title[index],
+      )
+    }
+  }
+  assert.equal(texts.size, 156)
+  assert.deepEqual(objects.get('cl010128459').mark.slice(0, 2), [620, 488])
+  assert.equal(objects.get('cl010128459').title[1], 'Alabaster flask')
+  assert.equal(objects.has('cl010479081'), false)
+  assert.deepEqual(objects.get('cl010188652').mark.slice(0, 2), [525, 332])
+  assert.match(caseTitle('cl010181900')[0], /蝎纹滑石器/)
 })

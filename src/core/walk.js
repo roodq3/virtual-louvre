@@ -139,7 +139,7 @@ export function visible(p, w) {
         w.reverse ||
         w.radius ||
         w.ref === 1250 ||
-        ((w.ref === 1297 || w.ref===1367 || w.ref===1298) && w.shape && p.zone === w.zone) ||
+        ((w.ref === 1297 || w.ref===1367 || w.ref===1298 || w.ref===1272) && w.shape && p.zone === w.zone) ||
         (p.x - w.x) * w.nx + (p.z - w.z) * w.nz > 0) &&
       (!p.sight || p.sight(w))
     )

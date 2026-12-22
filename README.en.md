@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Once the server starts, open the [Salle des États (Room 711)](http://localhost:3000/?room=711), [Greek Inscriptions (Room 171)](http://localhost:3000/?room=171), [Susa hoard (Room 231, Case 2)](http://localhost:3000/?case=231-2) or the [collection catalogue](http://localhost:3000/?archive=all).
+Once the server starts, open the [Salle des États (Room 711)](http://localhost:3000/?room=711), [Greek Inscriptions (Room 171)](http://localhost:3000/?room=171), [Susa burial goods (Room 231, Case 3)](http://localhost:3000/?case=231-3) or the [collection catalogue](http://localhost:3000/?archive=all).
 
 | Action | Keyboard and mouse |
 | --- | --- |
@@ -27,15 +27,15 @@ Once the server starts, open the [Salle des États (Room 711)](http://localhost:
 
 ## Museum coverage
 
-**v2.127.0** includes 459 reachable destinations. Visitors can inspect 2,638 works across 137 galleries and landings. Destinations include stair landings and spaces that span multiple floors. Some locations still have only a floor plan outline, reference colours or photographs and need detailed reconstruction.
+**v2.128.0** includes 459 reachable destinations. Visitors can inspect 2,706 works across 137 galleries and landings. Destinations include stair landings and spaces that span multiple floors. Some locations still have only a floor plan outline, reference colours or photographs and need detailed reconstruction.
 
 | Area | Levels | Destinations | Destinations with interactive works | Works to inspect |
 | --- | --- | ---: | ---: | ---: |
 | Denon | −1 to 1 | 94 | 43 | 552 |
 | Sully | −1 to 2 | 177 | 77 | 1,111 |
-| Richelieu | −1 to 2 | 187 | 17 | 975 |
+| Richelieu | −1 to 2 | 187 | 17 | 1,043 |
 | Hall Napoléon | −2 | 1 | 0 | 0 |
-| **Total** | **−2 to 2** | **459** | **137** | **2,638** |
+| **Total** | **−2 to 2** | **459** | **137** | **2,706** |
 
 Figures come from the [room register](reports/Louvre-rooms.csv) and [display case register](reports/Louvre-cases.csv). The work count includes individual objects visitors can select in a scene or a display case photograph. A further 421 selected works are available only in the catalogue.
 
@@ -55,9 +55,9 @@ Each task covers the entire museum. Tasks that still need work in some galleries
 
 - [x] **Maps and access** — Generated walls, maps and collision areas from the museum’s floor plans and [checked access at all 459 arrival points](reports/Louvre-layout.csv). Some doors and stairs use prompts to switch scenes.
 - [x] **Room 711 pilot** — Placed 38 works in the [Salle des États](src/rooms/states/), including the *Mona Lisa* and *The Wedding Feast at Cana*. Visitors can approach and inspect them.
-- [x] **Interactive cases** — Added 40 interactive cases with 851 individually selectable objects. Visitors can explore the 68 individual models in [Room 231, Case 2](src/rooms/susa/) from both sides.
+- [x] **Interactive cases** — Added 40 interactive cases with 919 individually selectable objects. In [Room 231](src/rooms/susa/), visitors can walk around Cases 2 and 3 to inspect 68 and 60 individual models respectively. The photograph of Case 4 has 27 selectable objects.
 - [x] **Collection search** — Indexed [250,769 records](reports/Louvre-coverage.csv) from the June 2025 Louvre collection snapshot. Of these, 31,152 include a room field.
-- [x] **Location matching** — Matched 2,585 snapshot records to works in the same room using the collection identifier (ARK) and room number. The [28,567 records awaiting review](reports/Louvre-pending.csv) include historical display changes, so this figure cannot tell us how many objects are missing from today’s displays.
+- [x] **Location matching** — Matched 2,653 snapshot records to works in the same room using the collection identifier (ARK) and room number. The [28,499 records awaiting review](reports/Louvre-pending.csv) include historical display changes, so this figure cannot tell us how many objects are missing from today’s displays.
 - [x] **Bilingual interpretation** — Added English and Chinese descriptions for [2,208 selected works](reports/Louvre-art.csv). [Research notes](research/) keep placement estimates, uncertainty and corrections separate from visitor text.
 - [x] **Media management** — Organised [image manifests](resources/media/) by category with sources, credits and checksums. Look up an image by file path or ARK.
 
@@ -77,7 +77,7 @@ These commands look up an image, test the public edition and check references ac
 
 ## Data and images
 
-The repository includes **693** image files. The manifests link **32,738** more entries to museum images. The development server and `npm run preview` fetch these on demand. Network outages or changed museum URLs may leave some images unavailable. Online images may differ in resolution or cropping from the offline edition, especially the detail projected in Room 233 from image 7-1. Hosting the static build alone does not run Vite’s image service.
+The repository includes **701** image files. The manifests link **32,738** more entries to museum images. The development server and `npm run preview` fetch these on demand. Network outages or changed museum URLs may leave some images unavailable. Online images may differ in resolution or cropping from the offline edition, especially the detail projected in Room 233 from image 7-1. Hosting the static build alone does not run Vite’s image service.
 
 Collection text is available under the Etalab Open Licence. Each image has its own terms. See [third-party credits](public/THIRD-PARTY.txt) and the [museum’s terms](https://collections.louvre.fr/en/page/cgu). The public edition excludes offline packages, maintenance pages, comparison booklets and screenshots that bundle restricted images.
 

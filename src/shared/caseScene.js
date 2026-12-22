@@ -1,4 +1,4 @@
-import { hoardCase, templeCase, dailyCase, plainCase, sialkCase, susaCase } from '../rooms/susa/susaCase.js'
+import { burialCase, hoardCase, templeCase, dailyCase, plainCase, sialkCase, susaCase } from '../rooms/susa/susaCase.js'
 import { urukCase } from '../rooms/girsu/girsuScene.js'
 import { colbert, punicCase } from '../rooms/carthage/carthageScene.js'
 import * as T from 'three'
@@ -33,6 +33,7 @@ export function buildCases(scene, texture, near = () => texture) {
     if (c.sculpted) {
       if (c.ref === 1297) susaCase(scene, c, near(c), targets, mapped)
       else if (c.ref === 1444 || c.ref === 1327) plainCase(scene,c,near(c),targets,mapped)
+      else if (c.ref === 1272) burialCase(scene, c, near(c), targets, mapped)
       else if (c.ref === 1298) hoardCase(scene, c, near(c), targets, mapped)
       else if (c.ref === 1367) templeCase(scene, c, near(c), targets, mapped)
       else if (c.ref === 1296) dailyCase(scene, c, near(c), targets, mapped)

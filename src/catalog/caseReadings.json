@@ -1084,10 +1084,10 @@
     "ref": 1272,
     "ark": "cl010177105",
     "mark": [
-      484,
-      830,
-      48,
-      100
+      290,
+      391,
+      122,
+      199
     ],
     "title": [
       "人形把手陶瓶",
@@ -1102,10 +1102,10 @@
     "ref": 1272,
     "ark": "cl010177107",
     "mark": [
-      702,
-      828,
-      40,
-      78
+      779,
+      370,
+      125,
+      190
     ],
     "title": [
       "高足杯形器座",
@@ -1120,10 +1120,10 @@
     "ref": 1272,
     "ark": "cl010177147",
     "mark": [
-      592,
-      872,
-      30,
-      56
+      531,
+      481,
+      72,
+      103
     ],
     "title": [
       "飞鸟纹彩陶瓶",
@@ -1138,10 +1138,10 @@
     "ref": 1272,
     "ark": "cl010176940",
     "mark": [
-      652,
-      870,
-      22,
-      26
+      676,
+      453,
+      92,
+      91
     ],
     "title": [
       "几何纹陶杯",
@@ -1156,10 +1156,10 @@
     "ref": 1272,
     "ark": "cl010180286",
     "mark": [
-      576,
-      762,
-      20,
-      26
+      548,
+      265,
+      74,
+      68
     ],
     "title": [
       "带圆筒形银坠的项链",
@@ -1174,10 +1174,10 @@
     "ref": 1272,
     "ark": "cl010176920",
     "mark": [
-      544,
-      1110,
-      70,
-      96
+      282,
+      380,
+      159,
+      215
     ],
     "title": [
       "双山羊纹陶罐",
@@ -1192,10 +1192,10 @@
     "ref": 1272,
     "ark": "cl010176921",
     "mark": [
-      704,
-      1090,
-      76,
-      82
+      603,
+      321,
+      173,
+      214
     ],
     "title": [
       "鸟与猎人纹彩陶罐",
@@ -1210,10 +1210,10 @@
     "ref": 1272,
     "ark": "cl010179686",
     "mark": [
-      848,
-      1108,
-      76,
-      124
+      856,
+      1114,
+      142,
+      147
     ],
     "title": [
       "双马科动物纹大陶罐",
@@ -1228,10 +1228,10 @@
     "ref": 1272,
     "ark": "cl010186391",
     "mark": [
-      326,
-      1246,
-      74,
-      130
+      321,
+      1251,
+      152,
+      146
     ],
     "title": [
       "山羊与树木纹大陶罐",
@@ -1240,186 +1240,6 @@
     "description": [
       "罐身上的方形与三角形划分出不同区域。野山羊低头觅食，树木和几何图案一起填满周围的空隙。",
       "Squares and triangles divide the painted surface into fields. An ibex lowers its head to graze, surrounded by trees and geometric patterns."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010177027",
-    "mark": [
-      600,
-      292,
-      10,
-      20
-    ],
-    "title": [
-      "抱膝坐像",
-      "Seated figure clasping the knees"
-    ],
-    "description": [
-      "人物屈膝而坐，手臂环在腿前。刻满条纹的衣服包住下半身，形成一块近乎方形的体量。",
-      "The figure sits with knees drawn up and arms wrapped around the legs. A striped garment encloses the lower body in an almost cubic shape."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010174504",
-    "mark": [
-      464,
-      332,
-      10,
-      12
-    ],
-    "title": [
-      "印度河地区人像头部",
-      "Head of a figure from the Indus region"
-    ],
-    "description": [
-      "这颗雪花石膏头像高七厘米。脸部略呈椭圆形，眉弓、鼻梁和眼眶都由细微的起伏塑成。",
-      "The alabaster head is seven centimetres high. Small changes in the oval surface define the brow, the bridge of the nose and the eye sockets."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010188652",
-    "mark": [
-      522,
-      346,
-      12,
-      18
-    ],
-    "title": [
-      "白纹红玉髓珠",
-      "Carnelian beads with white designs"
-    ],
-    "description": [
-      "五颗红玉髓珠各有细密的白色几何图案。白色的线条沿着珠身环绕，和红褐色的石头形成强烈对比。",
-      "Five carnelian beads carry fine white geometric designs. The lines wrap around each bead in sharp contrast with the reddish stone."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010189382",
-    "mark": [
-      360,
-      292,
-      6,
-      12
-    ],
-    "title": [
-      "几何纹石制粉筒",
-      "Stone cosmetic container"
-    ],
-    "description": [
-      "细长的滑石小筒上雕有波浪纹和人字纹。几道不同方向的刻线，把狭长的表面分成一段段纹带。",
-      "Wavy lines and chevrons cover this narrow steatite container. Changes in the direction of the carving divide the surface into successive bands."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010177143",
-    "mark": [
-      580,
-      420,
-      16,
-      12
-    ],
-    "title": [
-      "波浪纹滑石碗",
-      "Steatite bowl with wavy lines"
-    ],
-    "description": [
-      "小碗的器壁上刻着波浪状线条。连续起伏的线条沿着深色石碗的弧面展开，与平直的碗口相对。",
-      "Incised waves run around the side of this small bowl. Their repeated curves on the dark stone contrast with the level line of the rim."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010182377",
-    "mark": [
-      624,
-      422,
-      12,
-      14
-    ],
-    "title": [
-      "两段式滑石瓶",
-      "Two-part steatite vessel"
-    ],
-    "description": [
-      "这件小瓶由上下两部分组成。圆圈和填满交叉斜线的三角形在瓶身相间排列，沿着接合处形成纹带。",
-      "The small vessel is made in two parts. Circles and triangles filled with cross-hatching alternate around the surface in bands of ornament."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010182385",
-    "mark": [
-      664,
-      412,
-      16,
-      6
-    ],
-    "title": [
-      "四格盒的几何纹盖",
-      "Lid of a four-compartment box"
-    ],
-    "description": [
-      "方形盒盖表面布满细刻的交叉斜线。三角形填纹随边缘转向，把目光引到盒盖中央的小方块。",
-      "Fine diagonal lines cross the face of this square lid. Triangular fields of hatching change direction at the corners and lead the eye towards the centre."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010182374",
-    "mark": [
-      654,
-      500,
-      18,
-      24
-    ],
-    "title": [
-      "房屋形底座铜杯",
-      "Copper cup on a house-shaped stand"
-    ],
-    "description": [
-      "铜杯的方座仿佛一座小屋。四壁开有窗洞，弧形窗楣与上方杯口的曲线彼此呼应。",
-      "The square copper stand resembles a tiny house. Open windows pierce the walls, with curved lintels that echo the rim of the cup above."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010188641",
-    "mark": [
-      462,
-      558,
-      26,
-      20
-    ],
-    "title": [
-      "雪花石膏小柱残部",
-      "Fragment of an alabaster column"
-    ],
-    "description": [
-      "小柱的下部保留了向内收束的曲线。两道纵向沟槽顺着柱身延伸，让光线在表面留下明暗相间的细带。",
-      "The surviving lower part of a small column curves inwards. Two vertical grooves catch the light and trace narrow bands across the surface."
-    ]
-  },
-  {
-    "ref": 1271,
-    "ark": "cl010479081",
-    "mark": [
-      620,
-      488,
-      8,
-      20
-    ],
-    "title": [
-      "普祖尔·因舒希纳克像残部",
-      "Fragment of a statuette of Puzur-Inshushinak"
-    ],
-    "description": [
-      "这件立像残部保留了衣服的边饰和刻在表面的铭文。衣料边缘的平行线和文字紧密相邻。",
-      "The surviving lower part of the standing figure preserves a bordered garment and an inscription. Parallel lines marking the edge of the cloth run close to the signs."
     ]
   },
   {
@@ -16386,6 +16206,1441 @@
     "description": [
       "这只铜碗的口径是高度的四倍。浅弧形的器壁从低矮的底部向外舒展，形成开阔的碗口。",
       "Four times as wide as it is tall, this copper bowl opens out in a shallow curve from a low base to a broad rim."
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186396",
+    "title": [
+      "三角纹卵形陶罐",
+      "Ovoid jar painted with triangles"
+    ],
+    "description": [
+      "罐身上宽下窄，呈卵形。器壁在转折处形成棱角，彩绘的直线和三角形沿曲面展开。",
+      "The body of this egg-shaped jar narrows towards the base. A sharp change of slope interrupts its curve, echoed by the lines and triangles painted across the pottery."
+    ],
+    "mark": [
+      445,
+      1281,
+      38,
+      70
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010174774",
+    "title": [
+      "山羊啃食枝叶纹陶罐",
+      "Painted jar with a browsing ibex"
+    ],
+    "description": [
+      "罐身上，一只野山羊正低头啃食枝叶。画工把动物的姿态和它面前的植物连成了一个觅食的场景。",
+      "An ibex bends to nibble at leaves on the painted surface of this jar. The angle of its head brings the animal and the foliage together in a small scene of feeding."
+    ],
+    "mark": [
+      427,
+      1351,
+      30,
+      51
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010191534",
+    "title": [
+      "宽身带茎燧石箭头",
+      "Broad tanged flint arrowhead"
+    ],
+    "description": [
+      "箭头宽三点三厘米，长度只比宽度多一厘米。宽阔的刃身在基部两侧向内收拢，中间留出的石茎用于装接箭杆。",
+      "At 3.3 centimetres across, this flint point is only one centimetre longer than it is wide. The broad blade draws in on both sides at the base, leaving a central tang to fit into the arrow shaft."
+    ],
+    "mark": [
+      650,
+      544,
+      16,
+      20
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010191531",
+    "title": [
+      "杏仁形燧石箭头",
+      "Almond-shaped flint arrowhead"
+    ],
+    "description": [
+      "石匠敲去细小石片，让两侧弧边在两端相合，勾出杏仁形轮廓。箭头长四点七厘米，宽三点四厘米，刃身相当宽阔。",
+      "Small flakes struck from the flint shaped two curved edges that meet at either end. The resulting almond-shaped point has a broad blade, 3.4 centimetres across and 4.7 centimetres long."
+    ],
+    "mark": [
+      691,
+      544,
+      18,
+      22
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010191533",
+    "title": [
+      "窄身带茎燧石箭头",
+      "Narrow tanged flint arrowhead"
+    ],
+    "description": [
+      "这枚小箭头只有三点四厘米长。打制时，石匠把基部两侧削窄，留下突出的一小段石茎，用来连接箭杆。",
+      "Only 3.4 centimetres long, this flint arrowhead narrows sharply at the base. The knapper removed stone from either side to leave a small projecting tang for attachment to the shaft."
+    ],
+    "mark": [
+      841,
+      502,
+      9,
+      15
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010191532",
+    "title": [
+      "细长燧石箭头",
+      "Slender flint arrowhead"
+    ],
+    "description": [
+      "这枚打制箭头长五点二厘米，宽仅一点三厘米。两侧刃缘围出细长的轮廓，长度正好是宽度的四倍。",
+      "This knapped flint point is 5.2 centimetres long and only 1.3 centimetres wide. The narrow blade enclosed by its two edges is exactly four times as long as it is wide."
+    ],
+    "mark": [
+      859,
+      492,
+      9,
+      25
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186596",
+    "title": [
+      "带孔球头饰针",
+      "Round-headed pin with an eye"
+    ],
+    "description": [
+      "圆珠下方的针杆上开有小孔，细线可以从中穿过。顶端的蓝色球珠可能由青金石制成。全针长十四点七厘米。",
+      "A small eye through the shaft below the bead could take a fine thread. The blue sphere at the head of this 14.7-centimetre pin may be lapis lazuli."
+    ],
+    "mark": [
+      155,
+      865,
+      36,
+      273
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010182140",
+    "title": [
+      "角冠神灵形青铜饰针",
+      "Bronze pin with a horned figure"
+    ],
+    "description": [
+      "一尊头生双角的神灵立在细长的针杆顶端。全针长近十七厘米，最宽处约三厘米。",
+      "A tiny horned spirit crowns the slender shaft of this bronze pin. The figure forms the widest part of an ornament almost 17 centimetres long."
+    ],
+    "mark": [
+      290,
+      963,
+      55,
+      336
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010185675",
+    "title": [
+      "指状宽头青铜饰针",
+      "Bronze pin with a fingered head"
+    ],
+    "description": [
+      "工匠将青铜针的一端锤打成宽片，再沿边缘分出数个手指般的突起。宽头展开近六厘米，下方只留一根细长的针杆。",
+      "Hammering spread one end of this bronze pin into a broad sheet. Finger-like projections divide the edge of the head, which spans almost six centimetres above a narrow shaft."
+    ],
+    "mark": [
+      385,
+      841,
+      44,
+      561
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010187393",
+    "title": [
+      "卷头铜饰针",
+      "Copper pin with a rolled head"
+    ],
+    "description": [
+      "工匠锤打针杆的一端，再将金属卷起，直接用杆身做出针头。卷曲的顶端与下方十多厘米长的直杆形成鲜明对照。",
+      "The maker hammered one end of the copper shaft and curled it over to form the head from the pin itself. The tight roll crowns a long straight shaft."
+    ],
+    "mark": [
+      476,
+      896,
+      20,
+      340
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186597",
+    "title": [
+      "青金石珠头饰针",
+      "Pin capped with a lapis lazuli bead"
+    ],
+    "description": [
+      "一颗青金石珠收住铜针的上端。饰针宽度不足一厘米，在这根长约十五厘米的细针上形成一个醒目的蓝色端点。",
+      "A single lapis lazuli bead caps the copper shaft. Less than a centimetre across, it makes a distinct blue tip to a pin almost 15 centimetres long."
+    ],
+    "mark": [
+      569,
+      881,
+      24,
+      310
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186598",
+    "title": [
+      "灰色大理石圆片头饰针",
+      "Pin with a grey marble disc"
+    ],
+    "description": [
+      "针杆上端的截面呈方形，杆上开有小孔。一截细榫从顶端伸出，把灰色大理石圆片固定在含砷铜针上。",
+      "The upper part of this arsenical copper pin has a square cross-section pierced by a small eye. A slender tang at the top secures a disc of grey marble."
+    ],
+    "mark": [
+      662,
+      870,
+      31,
+      364
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010185674",
+    "title": [
+      "银托青金石球头长针",
+      "Long pin with a ribbed lapis lazuli head"
+    ],
+    "description": [
+      "针头的青金石被磨成球形，表面沿纵向分出一道道凸棱。珠子坐在小巧的银托中，下接细长的铜针，整件长二十二厘米。",
+      "Ribs divide the round lapis lazuli head of this pin into narrow lobes. A small silver cup cradles the stone where it joins the slender copper shaft. The pin is 22 centimetres long."
+    ],
+    "mark": [
+      775,
+      872,
+      43,
+      434
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186788",
+    "title": [
+      "八棱杆长针",
+      "Long pin with an octagonal shaft"
+    ],
+    "description": [
+      "这根铜针长二十五厘米。针杆沿长度方向分出八个窄面，光线落在相邻的面上形成明暗变化。上端收成细榫。",
+      "Eight narrow facets run along this 25-centimetre copper pin. Each catches the light at a different angle. At the upper end the shaft narrows to a tang."
+    ],
+    "mark": [
+      899,
+      874,
+      40,
+      478
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010120435",
+    "title": [
+      "带脊套筒青铜斧",
+      "Bronze socketed axe with a raised ridge"
+    ],
+    "description": [
+      "青铜斧的后端铸出一道凸脊。斧身两边向内弯曲，随后又向刃端张开。套筒上缘由前向后升高，侧面可见这一道斜线。",
+      "A raised ridge marks the back of this cast bronze axe. The sides of the blade curve inward before flaring out towards the cutting edge. In profile the upper rim of the socket rises from front to back."
+    ],
+    "mark": [
+      223,
+      492,
+      97,
+      70
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010184792",
+    "title": [
+      "长身青铜匕首",
+      "Long flat bronze dagger"
+    ],
+    "description": [
+      "这把青铜匕首长三十六点六厘米，最宽处超过七厘米。刃身宽而扁平，两侧的轮廓向尖端逐渐靠拢。",
+      "This bronze dagger measures 36.6 centimetres from end to end. Across the broadest part of its flat blade the two edges are more than seven centimetres apart before narrowing towards the tip."
+    ],
+    "mark": [
+      336,
+      429,
+      57,
+      195
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010180365",
+    "title": [
+      "单面刃长铜凿",
+      "Long copper chisel with a single bevel"
+    ],
+    "description": [
+      "这把铜凿长二十五点八厘米，凿身两面微微鼓起，两侧向刃口张开。刃端只在一面磨出斜坡，另一面延续凿身的走向。",
+      "Both faces of this 25.8-centimetre copper chisel are slightly convex. Its sides spread towards the cutting end, where a bevel on one face forms the edge."
+    ],
+    "mark": [
+      501,
+      446,
+      42,
+      155
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010183509",
+    "title": [
+      "宽刃铜凿",
+      "Copper chisel with a flared edge"
+    ],
+    "description": [
+      "铜凿的两侧向刃端展开，刃口比凿身宽。凿身两面略微隆起，横截面的弧度与正面修长的外形形成呼应。",
+      "The sides of the copper chisel spread towards a broad cutting edge. Both faces of the long shaft bulge slightly, giving it a gently curved cross-section."
+    ],
+    "mark": [
+      662,
+      471,
+      35,
+      126
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010183450",
+    "title": [
+      "平头青铜扁斧",
+      "Flat bronze axe with a straight butt"
+    ],
+    "description": [
+      "斧尾平直，两边从窄小的尾端沿直线逐渐分开，形成宽刃。斧身最厚处约一厘米，厚薄的变化在侧面尤其清楚。",
+      "Two straight sides diverge from the narrow, square-cut butt of this flat bronze axe to form a broad blade. Seen edge-on, the metal reaches a thickness of about one centimetre."
+    ],
+    "mark": [
+      785,
+      480,
+      46,
+      105
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010184789",
+    "title": [
+      "三角形铜短刃",
+      "Triangular copper blade"
+    ],
+    "description": [
+      "这片铜刃长十八点五厘米，宽端有四点五厘米。两边都磨出斜面，向前逐渐收拢，在末端交成一个尖角。",
+      "This short copper blade measures 18.5 centimetres in length and 4.5 across its broad end. Both edges are bevelled and converge to form the tip of the triangle."
+    ],
+    "mark": [
+      912,
+      458,
+      36,
+      115
+    ]
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010184359",
+    "title": [
+      "赭色雪花石膏碗",
+      "Ochre alabaster bowl"
+    ],
+    "description": [
+      "碗壁从平底斜直地向外展开，形成上宽下窄的轮廓。赭色的雪花石膏碗口径十四厘米，约为器高的两倍。",
+      "Straight sides flare out from a flat base on this ochre-coloured alabaster bowl. The rim measures 14 centimetres across, just over twice the height of the vessel."
+    ],
+    "mark": [
+      225,
+      270,
+      130,
+      75
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010178008",
+    "title": [
+      "羊首形雪花石膏杯",
+      "Alabaster vessel in the shape of a ram’s head"
+    ],
+    "description": [
+      "工匠以圆雕手法将雪花石膏刻成公羊的头。整件器物长十五点二厘米，刚好是高度的两倍。侧面最能看出羊首向前伸出的轮廓。",
+      "Carved in the round from alabaster, this vessel takes the form of a ram’s head. At 15.2 centimetres it is twice as long as it is high. The projecting muzzle is easiest to see in profile."
+    ],
+    "mark": [
+      551,
+      272,
+      115,
+      81
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010184370",
+    "title": [
+      "抛光雪花石膏碗",
+      "Polished alabaster bowl"
+    ],
+    "description": [
+      "碗壁向上逐渐敞开，口沿直径十七点五厘米。工匠将雪花石膏表面磨光，斜壁上的光泽随观看角度而变化。",
+      "The walls of this alabaster bowl widen towards a rim 17.5 centimetres across. Light moves over the sloping sides as the polished stone catches it at different angles."
+    ],
+    "mark": [
+      848,
+      247,
+      141,
+      82
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010176945",
+    "title": [
+      "几何纹斜流陶壶",
+      "Geometric jar with an angled spout"
+    ],
+    "description": [
+      "流嘴从器身一侧斜向上伸，给这件陶壶勾出近似茶壶的轮廓。画工用反复排列的几何纹样装饰器身。",
+      "The long, oblique pouring spout gives this vessel a silhouette reminiscent of a teapot. Repeated geometric motifs cover the body of the painted jar."
+    ],
+    "mark": [
+      254,
+      513,
+      121,
+      151
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186835",
+    "title": [
+      "玛瑙、红玉髓与青金石项链",
+      "Necklace of agate, carnelian and lapis lazuli"
+    ],
+    "description": [
+      "项链中最大的一颗珠子是扁平的玛瑙。红玉髓珠有两种形状，二十八颗两头收尖，八颗呈圆筒形。另有十七颗圆筒形的青金石珠。",
+      "A large flat agate is the most prominent bead. The carnelian beads take two forms, 28 tapering at both ends and eight cylindrical. A further 17 cylinders are cut from blue lapis lazuli."
+    ],
+    "mark": [
+      540,
+      495,
+      98,
+      82
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186394",
+    "title": [
+      "长腿鸟纹双锥形小瓶",
+      "Biconical vessel with wading birds"
+    ],
+    "description": [
+      "小瓶的上下两半像两只锥体在最宽处相接。器物高不到五厘米，陶面上仍可辨出涉禽细长的双腿。",
+      "Two tapering halves meet at the widest part of this tiny vessel. The long legs of painted wading birds can be picked out on a body less than five centimetres high."
+    ],
+    "mark": [
+      531,
+      576,
+      40,
+      35
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186395",
+    "title": [
+      "方形带足陶滤器",
+      "Box-shaped pottery filter"
+    ],
+    "description": [
+      "这件方形陶器设有三处出水口。一处开在滤层上方的侧壁，另外两处藏在支起器身的两只立足中，支足也成了水流的通道。",
+      "This box-shaped pottery vessel has three outlets. One opens through a side wall above the filter. The other two pass through the upright supports, which double as feet and channels for the liquid."
+    ],
+    "mark": [
+      833,
+      546,
+      100,
+      89
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010174782",
+    "title": [
+      "条纹带流陶壶",
+      "Striped pottery jar with a spout"
+    ],
+    "description": [
+      "一侧伸出的流嘴用来倾倒液体。壶身绘有条纹，陶面上还有一颗颗微微隆起的小突点。",
+      "A spout projects from one side of this pottery jar for pouring. Small raised points give the surface a texture that complements the painted stripes."
+    ],
+    "mark": [
+      244,
+      810,
+      149,
+      116
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186392",
+    "title": [
+      "水鸟与鱼纹小陶罐",
+      "Small jar with waterbirds and fish"
+    ],
+    "description": [
+      "这只圆腹小罐高八厘米有余。水鸟和鱼同时出现在彩绘中，把水面上下的动物画在同一件陶器上。",
+      "Waterbirds and fish bring together creatures from above and below the water on this painted jar. Its nearly spherical body stands just over eight centimetres high."
+    ],
+    "mark": [
+      504,
+      840,
+      64,
+      68
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010179513",
+    "title": [
+      "扭绞金耳环",
+      "Twisted gold earring"
+    ],
+    "description": [
+      "这枚金耳环的两端宽扁，彼此分开。环身一面平、一面隆起，扭转处交替露出两种表面。合金中约有四分之一是银。",
+      "Broad ends flare apart on this small gold earring. Its twisted band alternately exposes a flat face and a rounded one. Silver accounts for about a quarter of the alloy."
+    ],
+    "mark": [
+      690,
+      887,
+      31,
+      23
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010176923",
+    "title": [
+      "野山羊与棕榈叶纹陶罐",
+      "Jar with ibexes and palm fronds"
+    ],
+    "description": [
+      "这只小陶罐高约十四厘米，腹部浑圆。画工把野山羊和舒展的棕榈叶画在鼓起的器腹上，图案随罐身的弧度转向两侧。",
+      "Ibexes and spreading palm fronds decorate this small painted jar. The rounded belly carries the design around both sides of a vessel just under 14 centimetres tall."
+    ],
+    "mark": [
+      840,
+      818,
+      100,
+      101
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010176836",
+    "title": [
+      "折线纹带刺铜杖头",
+      "Spiked copper mace head"
+    ],
+    "description": [
+      "这件长十五厘米的铜杖头呈管状，突刺从管壁向外伸出。其间的连续折线在狭长的表面上形成锯齿状的纹样。",
+      "Spikes project from the tubular body of this copper mace head. A zigzag pattern echoes their sharp points along the narrow surface, which measures 15 centimetres in length."
+    ],
+    "mark": [
+      165,
+      408,
+      30,
+      102
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010120434",
+    "title": [
+      "斜刃套筒铜斧",
+      "Copper socketed axe with an oblique edge"
+    ],
+    "description": [
+      "斧身下缘起伏，末端的刃口明显倾斜。管状套筒用来安装斧柄。铜的成分与同时期德赫卢兰和美索不达米亚的金属器相近，这把斧可能铸于苏萨以外。",
+      "A winding lower edge leads to a steeply slanting blade. The tubular socket held the haft. The metal resembles that of contemporary pieces from Deh Luran and Mesopotamia, suggesting the axe may have been cast outside Susa."
+    ],
+    "mark": [
+      440,
+      374,
+      103,
+      82
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010182949",
+    "title": [
+      "扁身小铜匕首",
+      "Small flat copper dagger"
+    ],
+    "description": [
+      "这柄小匕首的铜刃扁平。全长还不到十厘米，宽仅一点九厘米，刃身的长度约为宽度的五倍。",
+      "This small copper dagger has a flat blade. At 9.6 centimetres long and just 1.9 centimetres wide, it measures about five times as much along the blade as across it."
+    ],
+    "mark": [
+      199,
+      558,
+      57,
+      18
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186931",
+    "title": [
+      "小型双尖铜矛头",
+      "Small forked copper spearhead"
+    ],
+    "description": [
+      "这件矛头从茎端量到尖端还不到五厘米。细茎末端略微加宽，用来和矛杆相接。两尖之间的凹口只有短短一段。",
+      "A short notch separates the two tips of this small copper spearhead. The tang widens slightly at the end that fitted into the shaft. The whole point measures less than five centimetres."
+    ],
+    "mark": [
+      307,
+      555,
+      10,
+      24
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186875",
+    "title": [
+      "扁茎双尖铜矛头",
+      "Forked copper spearhead with a flattened tang"
+    ],
+    "description": [
+      "这件含砷铜矛头有一对向外张开的肩角。下方的细茎插入矛杆，茎的末梢被压扁。这类短矛可以借助投矛器掷出。",
+      "The shoulders of this arsenical copper point flare outwards above a narrow tang with a flattened tip. The tang fitted into the shaft of a spear that could be cast with a spear-thrower."
+    ],
+    "mark": [
+      346,
+      556,
+      13,
+      29
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186933",
+    "title": [
+      "细长双尖铜矛头",
+      "Slender forked copper spearhead"
+    ],
+    "description": [
+      "一根长而直的细茎几乎占了矛头全长的一半。上端两侧近乎平行，直到靠近尖端才分岔。全长七点一厘米，宽仅一点一厘米。",
+      "A long straight tang accounts for almost half the length of this slender copper spearhead. The blade has nearly parallel sides and divides close to its tip. It is 7.1 centimetres long and only 1.1 centimetres wide."
+    ],
+    "mark": [
+      390,
+      552,
+      9,
+      32
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186925",
+    "title": [
+      "深叉双尖铜矛头",
+      "Deeply forked copper spearhead"
+    ],
+    "description": [
+      "两根长尖之间是一道深深的凹口。凹口底部呈圆弧，两侧的直边一直延伸到近乎方形的肩部，细茎从正中伸出。",
+      "A deep notch with a rounded base separates two long prongs. The straight outer edges of this copper point run down to almost square shoulders, with a narrow tang projecting from the centre."
+    ],
+    "mark": [
+      443,
+      558,
+      14,
+      36
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186951",
+    "title": [
+      "渐收式双尖铜矛头",
+      "Tapered forked copper spearhead"
+    ],
+    "description": [
+      "两尖下方的铜身逐渐收窄，一直延伸到短小的茎端。整体轮廓像一片顶端分岔的叶子，全长六点二厘米。",
+      "Below the two prongs the copper narrows gradually into a short tang. The outline resembles a leaf divided at its tip. This spearhead measures 6.2 centimetres in length."
+    ],
+    "mark": [
+      497,
+      560,
+      10,
+      30
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010182141",
+    "title": [
+      "四件套梳妆用具",
+      "Four grooming implements in a conical case"
+    ],
+    "description": [
+      "一只上宽下窄的金属套把四件细小的梳妆工具收在一起。整套用具高八厘米，宽约一点四厘米。",
+      "A tapering metal case gathers four slender grooming implements together. The set stands eight centimetres high and measures about 1.4 centimetres across."
+    ],
+    "mark": [
+      544,
+      548,
+      12,
+      34
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186918",
+    "title": [
+      "三齿铜饰件",
+      "Three-pronged copper object"
+    ],
+    "description": [
+      "工匠把铜片锤成三角形，在宽边上制出三齿。这件残片可能是插在发间的饰针头，也有一种解释认为它是三齿箭头。",
+      "The maker hammered the copper into a triangle with three teeth along its wide edge. This fragment may have crowned a hairpin. Another interpretation identifies it as a three-pronged arrowhead."
+    ],
+    "mark": [
+      578,
+      556,
+      14,
+      29
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010186605",
+    "title": [
+      "缠铜丝红玉髓饰针",
+      "Pin with a wire-bound carnelian bead"
+    ],
+    "description": [
+      "红玉髓珠外斜绕着一根铜丝，铜丝的两端又缠在穿珠的细榫上。针杆只保留了一段，仍能看清珠子固定在杆上的方式。",
+      "A copper wire crosses the carnelian bead at an angle and coils around the tang on either side. Only part of the shaft survives, leaving the way the bead was secured clearly visible."
+    ],
+    "mark": [
+      623,
+      553,
+      10,
+      32
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010184082",
+    "title": [
+      "三杆梳妆用具套",
+      "Conical grooming case with three rods"
+    ],
+    "description": [
+      "三根细杆至今仍黏连在锥形金属套内。这组梳妆用具长近二十厘米，宽却只有一点六厘米，外形十分细长。",
+      "Three slim rods still adhere to the inside of this tapering metal case. The grooming set is almost 20 centimetres long but only 1.6 centimetres wide."
+    ],
+    "mark": [
+      631,
+      531,
+      88,
+      14
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010184081",
+    "title": [
+      "包金青金石头饰针",
+      "Pin with a gold-clad lapis lazuli head"
+    ],
+    "description": [
+      "饰针顶部的青金石珠下半部包着一层薄金片，露出的蓝色石面与金色相接。针杆如今弯折，细长的杆身也有扭曲。",
+      "A thin sheet of gold covers the lower half of the round lapis lazuli head, meeting the exposed blue stone along its edge. The shaft is now bent back and twisted."
+    ],
+    "mark": [
+      681,
+      553,
+      28,
+      33
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010184072",
+    "title": [
+      "燕尾柄铜镜",
+      "Copper-alloy mirror with a dovetail handle"
+    ],
+    "description": [
+      "这面圆镜的两面弧度不同，一面微凸，另一面微凹。短柄向末端张成燕尾形，在圆形镜身下方伸出两个角。",
+      "The two faces of this round copper-alloy mirror have different curves. One is convex and the other concave. A short handle flares into a dovetail below the disc."
+    ],
+    "mark": [
+      830,
+      547,
+      82,
+      45
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010187900",
+    "title": [
+      "木车轮用铜轴钉",
+      "Copper axle nails for a wooden wheel"
+    ],
+    "description": [
+      "这些铜钉曾用于木制车轮的轮轴部分。每枚长宽约三厘米，留下了车辆木构件之间使用金属连接件的证据。",
+      "These copper nails belonged to the axle assembly of a wooden chariot wheel. Measuring about three centimetres across, they preserve evidence of the metal fittings used in a wooden vehicle."
+    ],
+    "mark": [
+      586,
+      374,
+      445,
+      230
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010183917",
+    "title": [
+      "圈足折腹金属罐",
+      "Carinated metal vessel with a ring foot"
+    ],
+    "description": [
+      "器壁在腹部突然改变斜度，转折处绕成一道清晰的棱。底下另有一圈窄足，把器底托离平面。",
+      "A sharp change in the slope of the walls creates a distinct ridge around the belly of this small metal vessel. Below it, a narrow ring foot lifts the base clear of the surface."
+    ],
+    "mark": [
+      167,
+      1233,
+      25,
+      25
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010185249",
+    "title": [
+      "圆腹圆底铜器",
+      "Copper vessel with a rounded base"
+    ],
+    "description": [
+      "从圆鼓的器腹到微微凸起的底部，铜壁一直保持着弧度。器身高六点一厘米，直径接近十厘米。",
+      "The copper wall follows a continuous curve from the swelling belly to the convex base. The vessel measures nearly ten centimetres across but stands only 6.1 centimetres high."
+    ],
+    "mark": [
+      241,
+      1243,
+      22,
+      20
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010185211",
+    "title": [
+      "底有凸棱的折腹器",
+      "Carinated vessel with a moulded base"
+    ],
+    "description": [
+      "器腹有一道明显的转折，下方另有一圈凸起的底缘。器底中央微微内凹。这件厚实的小器物只有七点七厘米高。",
+      "A sharp bend in the wall marks the belly of this heavy little vessel. A second ridge runs around the moulded base, which curves slightly inwards at the centre."
+    ],
+    "mark": [
+      367,
+      1234,
+      23,
+      26
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010177121",
+    "title": [
+      "人形把手小陶瓶",
+      "Miniature vessel with a figure handle"
+    ],
+    "description": [
+      "小瓶高七点七厘米，连把手也塑成了人形。制作者把小块陶泥贴到器表，又在泥面刻出细线，两种手法留下了凸起和凹入的细节。",
+      "This vessel stands only 7.7 centimetres high, yet its handle takes the form of a figure. Small pieces of applied clay stand proud of the surface alongside lines incised into it."
+    ],
+    "mark": [
+      733,
+      1245,
+      13,
+      21
+    ],
+    "back": true
+  },
+  {
+    "ref": 1272,
+    "ark": "cl010176938",
+    "title": [
+      "彩绘三联陶罐",
+      "Three joined painted pots"
+    ],
+    "description": [
+      "三只无耳小罐连成一体，每只都保留着自己的器口和圆腹。三罐合在一起长二十二厘米，单罐的高度只有八点五厘米。",
+      "Three small handleless pots form a single painted vessel. Each retains its own mouth and rounded belly. Together they measure 22 centimetres across and stand just 8.5 centimetres high."
+    ],
+    "mark": [
+      803,
+      1239,
+      42,
+      26
+    ],
+    "back": true
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010182155",
+    "title": [
+      "砖纹锥台形滑石器",
+      "Tapered steatite vessel with a brickwork pattern"
+    ],
+    "description": [
+      "这件滑石器底宽口窄，器壁向上逐渐内收。工匠把细短的刻痕排成密集的横列，层层叠起，像一圈圈砌好的砖墙。",
+      "The walls of this steatite vessel slope inwards from a broad base to a narrower mouth. Closely spaced rows of short incisions resemble courses of brickwork encircling the vessel."
+    ],
+    "mark": [
+      337,
+      292,
+      11,
+      11
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010189382",
+    "title": [
+      "几何纹石制粉筒",
+      "Stone cosmetic container"
+    ],
+    "description": [
+      "细长的滑石小筒上雕有波浪纹和人字纹。几道不同方向的刻线，把狭长的表面分成一段段纹带。",
+      "Wavy lines and chevrons cover this narrow steatite container. Changes in the direction of the carving divide the surface into successive bands."
+    ],
+    "mark": [
+      360,
+      286,
+      6,
+      12
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010176907",
+    "title": [
+      "编织纹与房屋纹双联滑石器",
+      "Double steatite vessel with basketry and house motifs"
+    ],
+    "description": [
+      "两个圆筒形容器并排相连。一侧斜纹交错，模仿篮筐的编织纹理，另一侧则刻出一座房屋，门窗上方的过梁微微弯曲。",
+      "Two cylindrical containers stand joined side by side. Interlacing diagonal cuts on one imitate woven basketry. The other depicts a house with curved lintels above its door and windows."
+    ],
+    "mark": [
+      389,
+      296,
+      20,
+      9
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010177138",
+    "title": [
+      "滑石雕公羊头",
+      "Steatite head of a ram"
+    ],
+    "description": [
+      "这件出自伊朗东部的圆雕保留了公羊的头和一段颈部。粗大的角沿脸颊向下弯曲，角上的一道道横棱衬出平滑的口鼻。",
+      "Carved in the round in eastern Iran, this sculpture preserves the ram’s head and part of its neck. Deep ridges run across the thick horn as it curves down the cheek beside the smooth muzzle."
+    ],
+    "mark": [
+      369,
+      362,
+      14,
+      13
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010186402",
+    "title": [
+      "双圈点纹双格石盒",
+      "Two-compartment stone box with dotted double circles"
+    ],
+    "description": [
+      "这件从海湾地区传入苏萨的滑石盒，中间有一道厚隔墙，分出两个并排的小格。外壁上，一排排同心双圆环围着各自的中心点。",
+      "A thick partition divides this steatite box from the Gulf region into two compartments. Rows of small concentric rings cover the outside, each pair enclosing a central dot."
+    ],
+    "mark": [
+      396,
+      456,
+      15,
+      12
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010176471",
+    "title": [
+      "刻印度河文字的双牛滚印",
+      "Cylinder seal with two bulls and Indus script"
+    ],
+    "description": [
+      "两头公牛都朝向右方，其中一头低下头，凑近食槽。牛背上方刻着一行印度河文字。这枚滑石滚印制于印度河流域，后来在苏萨出土。",
+      "Two bulls face right, one lowering its head towards a feeding trough. A line of Indus signs runs above their backs. This steatite cylinder seal was made in the Indus Valley and found at Susa."
+    ],
+    "mark": [
+      442,
+      334,
+      5,
+      5
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010199566",
+    "title": [
+      "同心圆纹象牙梳",
+      "Ivory comb with concentric circles"
+    ],
+    "description": [
+      "象牙梳的两面各刻有八组同心圆。每组纹样都以一个小圆点为中心，外面环绕两道圆圈。梳背微微下凹，下缘还留着一排细齿的根部。",
+      "Eight motifs decorate each face of this ivory comb. Each consists of a central dot enclosed by two concentric rings. The back curves gently inwards, and the stubs of fine teeth survive along the lower edge."
+    ],
+    "mark": [
+      519,
+      311,
+      8,
+      7
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010174504",
+    "title": [
+      "印度河地区人像头部",
+      "Head of a figure from the Indus region"
+    ],
+    "description": [
+      "这颗雪花石膏头像高七厘米。脸部略呈椭圆形，眉弓、鼻梁和眼眶都由细微的起伏塑成。",
+      "The alabaster head is seven centimetres high. Small changes in the oval surface define the brow, the bridge of the nose and the eye sockets."
+    ],
+    "mark": [
+      464,
+      333,
+      10,
+      12
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010187029",
+    "title": [
+      "印度洋贝壳手镯",
+      "Bangle made from an Indian Ocean shell"
+    ],
+    "description": [
+      "这只手镯取材于印度洋海螺的螺壳，直径约九厘米。沿着镯圈望去，薄而圆润的边缘渐渐变宽，一侧的内缘还保留着一道缓缓起伏的曲线。",
+      "Made from the shell of an Indian Ocean sea snail, this bangle measures nine centimetres across. Its slender rounded rim broadens on one side, where the inner edge follows a gently undulating curve."
+    ],
+    "mark": [
+      480,
+      356,
+      12,
+      6
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010188675",
+    "title": [
+      "印度河流域的碧玉砝码",
+      "Jasper weight from the Indus Valley"
+    ],
+    "description": [
+      "这枚长方体砝码用碧玉制成，长仅二点八厘米，石面带有细密的平行纹理。它来自印度河流域，出土于苏萨因舒希纳克神庙的一处随葬遗存。",
+      "Fine parallel bands run across this rectangular jasper weight, just 2.8 centimetres long. It came from the Indus Valley and was found in a funerary deposit at the temple of Inshushinak in Susa."
+    ],
+    "mark": [
+      498,
+      358,
+      5,
+      4
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010179685",
+    "title": [
+      "印度河流域的蹲猴小像",
+      "Crouching monkey from the Indus Valley"
+    ],
+    "description": [
+      "这只小猴屈膝蹲坐，双手搭在膝头。石灰岩小像只有 4.5 厘米高，手指和脚趾仍用细细的刻痕一一分开。它制于印度河流域，后来在苏萨出土。",
+      "The monkey crouches with both hands resting on its knees. Though the limestone figure stands just 4.5 cm tall, fine grooves distinguish its fingers and toes. It was made in the Indus Valley and found at Susa."
+    ],
+    "mark": [
+      519,
+      358,
+      6,
+      8
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010188652",
+    "title": [
+      "白纹红玉髓珠",
+      "Carnelian beads with white designs"
+    ],
+    "description": [
+      "五颗红玉髓珠各有细密的白色几何图案。白色的线条沿着珠身环绕，和红褐色的石头形成强烈对比。",
+      "Five carnelian beads carry fine white geometric designs. The lines wrap around each bead in sharp contrast with the reddish stone."
+    ],
+    "mark": [
+      525,
+      332,
+      6,
+      4
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010177027",
+    "title": [
+      "抱膝坐像",
+      "Seated figure clasping the knees"
+    ],
+    "description": [
+      "人物屈膝而坐，手臂环在腿前。刻满条纹的衣服包住下半身，形成一块近乎方形的体量。",
+      "The figure sits with knees drawn up and arms wrapped around the legs. A striped garment encloses the lower body in an almost cubic shape."
+    ],
+    "mark": [
+      600,
+      292,
+      10,
+      20
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010182162",
+    "title": [
+      "斜排点圆纹滑石瓶",
+      "Steatite flask with diagonally paired circles"
+    ],
+    "description": [
+      "小瓶的四角略圆，短颈几乎与肩部连在一起。深色石面上，两个带圆心的刻圈一高一低，浅色刻痕格外醒目。",
+      "The flask has rounded corners and a short neck that almost merges with the shoulders. Two circles with marked centres sit diagonally across the dark stone, their pale grooves standing out clearly."
+    ],
+    "mark": [
+      632,
+      307,
+      7,
+      6
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010177139",
+    "title": [
+      "花叶纹方底滑石小瓶",
+      "Square-based steatite flask with floral decoration"
+    ],
+    "description": [
+      "小瓶从方形的底部逐渐收窄，瓶颈细长，口沿外撇。一朵大花占据器身正面，叶片、羊形动物和几何纹也出现在这件小瓶的装饰中。",
+      "The flask narrows from a square base to a slender neck with a flared lip. A large flower fills one face, and the decoration also includes leaves, a goat-like animal and geometric patterns."
+    ],
+    "mark": [
+      654,
+      295,
+      6,
+      10
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010182158",
+    "title": [
+      "方底长颈滑石瓶",
+      "Long-necked steatite flask with a square base"
+    ],
+    "description": [
+      "这件来自伊朗东部的小瓶由方底向上收窄，细长的颈部刻满平行横线。瓶身正面的三个圆圈各有一个凹点，排成三角形。",
+      "This flask from eastern Iran narrows from a square base to a long neck encircled by parallel grooves. Three dotted circles form a triangle on the front."
+    ],
+    "mark": [
+      661,
+      305,
+      6,
+      9
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010182159",
+    "title": [
+      "直条纹方底滑石瓶",
+      "Square-based steatite flask with vertical grooves"
+    ],
+    "description": [
+      "瓶口微微外撇，几道横纹绕过圆颈。方形瓶身的每一面都像一块小画框，框内填入一排近乎竖直的刻线。",
+      "The rim flares slightly above a series of grooves around the round neck. Rectangular panels filled with nearly vertical strokes decorate the sides of the square body."
+    ],
+    "mark": [
+      678,
+      309,
+      5,
+      7
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010178728",
+    "title": [
+      "高岭土女像护身符",
+      "Female figure amulet in kaolin"
+    ],
+    "description": [
+      "扁平的护身符只有两厘米多高。两肩向外伸出尖角，腰部收窄，衣摆又向两侧展开，几道相叠的折线勾出衣饰。",
+      "Just over two centimetres high, this flat amulet reduces the female figure to a few angular shapes. Pointed shoulders taper to a narrow waist, and nested chevrons mark the flaring skirt."
+    ],
+    "mark": [
+      634,
+      344,
+      5,
+      6
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010182125",
+    "title": [
+      "带公羊坠饰的项链",
+      "Necklace with a ram pendant"
+    ],
+    "description": [
+      "这串项链用苏萨出土的二十七颗扁珠重新串成。长方形、菱形和四瓣形珠片上反复出现圈点纹。下方的公羊身上也有同样的纹样，卷角则凸出于表面。",
+      "Twenty-seven flat beads found at Susa have been restrung as a necklace. A ring-and-dot motif recurs on rectangular, diamond-shaped and four-lobed beads. The ram pendant repeats the pattern on its body, with its curled horn carved in relief."
+    ],
+    "mark": [
+      630,
+      394,
+      24,
+      22
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010177143",
+    "title": [
+      "波浪纹滑石碗",
+      "Steatite bowl with wavy lines"
+    ],
+    "description": [
+      "小碗的器壁上刻着波浪状线条。连续起伏的线条沿着深色石碗的弧面展开，与平直的碗口相对。",
+      "Incised waves run around the side of this small bowl. Their repeated curves on the dark stone contrast with the level line of the rim."
+    ],
+    "mark": [
+      580,
+      420,
+      16,
+      12
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010182377",
+    "title": [
+      "两段式滑石瓶",
+      "Two-part steatite vessel"
+    ],
+    "description": [
+      "这件小瓶由上下两部分组成。圆圈和填满交叉斜线的三角形在瓶身相间排列，沿着接合处形成纹带。",
+      "The small vessel is made in two parts. Circles and triangles filled with cross-hatching alternate around the surface in bands of ornament."
+    ],
+    "mark": [
+      624,
+      422,
+      12,
+      14
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010182385",
+    "title": [
+      "四格盒的几何纹盖",
+      "Lid of a four-compartment box"
+    ],
+    "description": [
+      "方形盒盖表面布满细刻的交叉斜线。三角形填纹随边缘转向，把目光引到盒盖中央的小方块。",
+      "Fine diagonal lines cross the face of this square lid. Triangular fields of hatching change direction at the corners and lead the eye towards the centre."
+    ],
+    "mark": [
+      664,
+      412,
+      16,
+      6
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010128459",
+    "title": [
+      "雪花石膏小瓶",
+      "Alabaster flask"
+    ],
+    "description": [
+      "这件苏萨出土的小瓶高十二点六厘米，直径只有四点六厘米。浅色的雪花石膏上散布着深浅不一的斑纹，细长的瓶身在口沿下方略微收窄。",
+      "Found at Susa, this flask is 12.6 centimetres tall and just 4.6 centimetres in diameter. Darker patches mottle the pale alabaster, and the slender body narrows slightly below the rim."
+    ],
+    "mark": [
+      620,
+      488,
+      8,
+      20
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010182374",
+    "title": [
+      "房屋形底座铜杯",
+      "Copper cup on a house-shaped stand"
+    ],
+    "description": [
+      "铜杯的方座仿佛一座小屋。四壁开有窗洞，弧形窗楣与上方杯口的曲线彼此呼应。",
+      "The square copper stand resembles a tiny house. Open windows pierce the walls, with curved lintels that echo the rim of the cup above."
+    ],
+    "mark": [
+      654,
+      500,
+      18,
+      22
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010187139",
+    "title": [
+      "六辐轮形镂空铜印",
+      "Openwork copper seal in the shape of a six-spoked wheel"
+    ],
+    "description": [
+      "这枚铜印从巴克特里亚传到苏萨，外缘呈起伏的花瓣状。六根辐条从中心伸向轮缘，围出一格格三角形的空隙，如今轮缘已有一段缺失。",
+      "This copper seal came to Susa from Bactria. Six spokes divide the wheel into open triangular compartments, and part of the scalloped rim is missing."
+    ],
+    "mark": [
+      641,
+      518,
+      7,
+      7
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010179697",
+    "title": [
+      "展翅鹰纹铜印",
+      "Copper seal with a spread-winged eagle"
+    ],
+    "description": [
+      "鹰的身体沿着圆印的中轴伸展，双翼一直铺到外圈。细窄的铜棱把羽翼分成一格格空隙，显出左右两翼的轮廓。",
+      "The eagle’s body follows the central axis of the circular seal, its wings reaching out to the rim. Narrow copper ribs divide the wings into open cells that trace the spread of the feathers."
+    ],
+    "mark": [
+      656,
+      519,
+      7,
+      7
+    ]
+  },
+  {
+    "ref": 1271,
+    "ark": "cl010188641",
+    "title": [
+      "雪花石膏小柱残部",
+      "Fragment of an alabaster column"
+    ],
+    "description": [
+      "小柱的下部保留了向内收束的曲线。两道纵向沟槽顺着柱身延伸，让光线在表面留下明暗相间的细带。",
+      "The surviving lower part of a small column curves inwards. Two vertical grooves catch the light and trace narrow bands across the surface."
+    ],
+    "mark": [
+      462,
+      558,
+      26,
+      20
     ]
   }
 ]

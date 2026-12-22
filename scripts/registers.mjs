@@ -48,7 +48,7 @@ const csv = (f, rows) =>
   )
 // If only the cabinet is known, the front navigation link does not establish an object's side.
 const cabinetLabel = (c, item) =>
-  !item && [1298, 1367].includes(c.ref) ? c.title[0].replace(/ · [南北]面$/, '') : c.title[0]
+  !item && [1272, 1298, 1367].includes(c.ref) ? c.title[0].replace(/ · [南北]面$/, '') : c.title[0]
 const round = (n) => (n == null ? '' : +n.toFixed(3))
 csv('reports/Louvre-cases.csv', [
   [
@@ -214,7 +214,7 @@ csv('reports/Louvre-rooms.csv', [
         ? '历史展柜及单件轮廓建模'
         : '历史图录与展厅建模'
       : z.n === '231'
-      ? '1、2 号柜双面立体选件，其余两柜实景定位'
+      ? '1、2、3 号柜双面立体选件，4 号柜实景定位'
       : z.n === '232'
       ? '五柜均有单件模型，另有只定位到展柜的档案'
       : z.n === '233'

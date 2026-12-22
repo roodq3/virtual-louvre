@@ -1,3 +1,5 @@
+import { burialVessel } from './burialVessels.js'
+import { burialFind } from './burialFinds.js'
 import { hoardSolid } from './hoardSolids.js'
 import { templeSolid } from '../susa-region/templeSolids.js'
 import { dailySolid } from '../susa-region/dailySolids.js'
@@ -22,7 +24,7 @@ export function susaGeometry(item) {
       const x = p.getX(i),
         y = p.getY(i),
         z = p.getZ(i)
-      const [u, v, factor] = sample ? sample(x, y, z) : [100, 100, 0]
+      const [u, v, factor] = sample ? sample(x, y, z, i) : [100, 100, 0]
       if (factor < 0) uv.setXY(i, u / 2200, 1 - v / 1817)
       else uv.setXY(i, 0.5 + (u - 100) / (sw * scale), 0.5 - (v - 100) / (sh * scale))
       coverage.push(factor)
@@ -37,7 +39,8 @@ export function susaGeometry(item) {
   }
   const oval = (x, y, z, a, b, c, sample, angle = 0) =>
     include(new T.SphereGeometry(1, 24, 16).scale(a, b, c).rotateZ(angle).translate(x, y, z), sample)
-  if (f.hoard) hoardSolid(f, include)
+  if (f.burial) (f.vessel ? burialVessel : burialFind)(f, include)
+  else if (f.hoard) hoardSolid(f, include)
   else if (f.temple) templeSolid(f, include)
   else if (f.uruk) dailySolid(f, include)
   else if (f.trace) accountSolid(f, include)
@@ -388,14 +391,21 @@ export function susaSlip(image, f, interior = image) {
                 : 0xd3b78b)
   return new T.ShaderMaterial({
     side:
-      f.hoard === 'axe' || f.hoard === 'spout' || f.spout || f.arc || f.uruk === 'bottle'
+      (f.burial && [6809, 2744].includes(f.no)) ||
+      f.hoard === 'axe' ||
+      f.hoard === 'spout' ||
+      f.spout ||
+      f.arc ||
+      f.uruk === 'bottle'
         ? T.DoubleSide
         : T.FrontSide,
     uniforms: {
       plate: { value: image },
       interior: { value: interior },
       clay: { value: new T.Color(tint) },
-      scriptRelief: { value: f.trace || f.temple || f.hoard ? 1 : 0 },
+      scriptRelief: {
+        value: f.trace || f.temple || f.hoard || f.burial ? 1 : 0,
+      },
       metal: { value: f.axe || f.mirror || f.copper ? 1 : 0 },
     },
     vertexShader: `

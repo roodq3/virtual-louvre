@@ -1324,7 +1324,7 @@ for (const c of cabinets)
       note: caseEvidence(c, w),
       installed: true,
       kind: w.shape ? '柜内单件轮廓模型' : '展柜内图像',
-      origin: [1297,1394,1444,1327,1296,1367,1298].includes(c.ref) ? '分层图左上角，单件瞄准中心' : w.shape ? '分层图左上角，单件正面' : '分层图左上角，表面投影',
+      origin: [1297,1394,1444,1327,1296,1367,1298,1272].includes(c.ref) ? '分层图左上角，单件瞄准中心' : w.shape ? '分层图左上角，单件正面' : '分层图左上角，表面投影',
       coordinates: vector([w.x, w.y, w.z]),
       angle: c.angle.toFixed(4),
       pose: vector(w.view),
@@ -1335,6 +1335,8 @@ for (const c of cabinets)
             ? 'src/rooms/akkad/akkad.js · src/catalog/caseReadings.json'
             : c.zone.n === '230'
               ? 'src/rooms/assyria/assyria.js · src/catalog/caseReadings.json'
+              : c.ref === 1272
+                ? 'src/rooms/susa/susaBurial.js · src/rooms/susa/burialVessels.js · src/rooms/susa/burialFinds.js · src/rooms/susa/burialDisplay.js · src/catalog/caseReadings.json'
               : c.ref === 1298
                 ? 'src/rooms/susa/susaHoard.js · src/rooms/susa/hoardSolids.js · src/rooms/susa/hoardDisplay.js · src/catalog/caseReadings.json'
               : c.ref === 1367

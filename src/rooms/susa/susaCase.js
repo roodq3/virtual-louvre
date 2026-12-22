@@ -1,3 +1,5 @@
+import { burialShelves } from './susaBurial.js'
+import { burialCabinet, burialSupport } from './burialDisplay.js'
 import { hoardShelves } from './susaHoard.js'
 import { hoardSupport, hoardCabinet } from './hoardDisplay.js'
 import { templeShelves } from './susaTemple.js'
@@ -147,9 +149,19 @@ function mounts(root, c, texture, targets, shelves) {
       form.close ? '/views/' + item.ark + '-hoard.jpg' : '/objects/' + item.ark + '.jpg',
       form.large ? 1024 : 384,
     )
-    const m = add(root, geometry, susaSlip(image, form, form.basin ? texture(c.photo) : image), u, y, -inset)
+    const interior =
+      form.burial && [13827, 5885].includes(form.no)
+        ? texture('/rooms/susa-3-south.jpg')
+        : form.basin
+          ? texture(c.photo)
+          : image
+    const m = add(root, geometry, susaSlip(image, form, interior), u, y, -inset)
     m.userData = { cabinet: c, item }
     targets.push(m)
+    if (c.ref === 1272) {
+      burialSupport(root, item, m, targets, shelves[tier], shade, contact)
+      continue
+    }
     if (c.ref === 1298) {
       hoardSupport(root, item, m, targets, shelves[tier], shade, contact)
       continue
@@ -519,4 +531,11 @@ export function hoardCase(scene, c, texture, targets, mapped) {
   if (!c.back) frame(root, c)
   hoardCabinet(root, c, texture, targets, mapped, glass())
   mounts(root, c, texture, targets, hoardShelves[Number(c.back)])
+}
+
+export function burialCase(scene, c, texture, targets, mapped) {
+  const root = group(scene, c.x, 0, c.z, c.angle)
+  if (!c.back) frame(root, c)
+  burialCabinet(root, c, texture, targets, mapped, glass())
+  mounts(root, c, texture, targets, burialShelves[Number(c.back)])
 }

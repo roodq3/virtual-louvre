@@ -24,20 +24,12 @@
     "Two reclining human-headed bulls"
   ],
   "cl010120414": [
-    "苏萨出土器物",
-    "Object from Susa"
+    "刻有伊利什马尼题铭的青铜斧刃",
+    "Bronze axe blade with a dedication naming Ilishmani"
   ],
   "cl010120432": [
     "折线纹套筒铜斧",
     "Socketed copper axe with incised zigzags"
-  ],
-  "cl010120434": [
-    "斜刃套筒铜斧",
-    "Copper socketed axe with an oblique edge"
-  ],
-  "cl010120435": [
-    "带脊套筒青铜斧",
-    "Bronze socketed axe with a raised ridge"
   ],
   "cl010120529": [
     "女祈祷者坐像残件",
@@ -168,12 +160,12 @@
     "Limestone stamp seal"
   ],
   "cl010120875": [
-    "折肩罐",
-    "Angular-shouldered pot"
+    "浅蓝釉折肩罐",
+    "Angular-shouldered pot with pale blue glaze"
   ],
   "cl010120878": [
-    "微型容器",
-    "Miniature vessel"
+    "蓝釉椭圆形小碟",
+    "Miniature oval dish with blue glaze"
   ],
   "cl010121088": [
     "陶器",
@@ -590,10 +582,6 @@
   "cl010128002": [
     "两位祈祷者相对的饰板",
     "Plaque with two facing worshippers"
-  ],
-  "cl010128459": [
-    "小瓶",
-    "Small bottle"
   ],
   "cl010132380": [
     "几何纹容器残片",
@@ -1748,64 +1736,56 @@
     "Relief with a banquet and a hunt"
   ],
   "cl010174473": [
-    "浮雕",
-    "Relief"
+    "拉玛女神浅浮雕残片",
+    "Relief fragment showing the goddess Lama"
   ],
   "cl010174497": [
-    "女子胸像",
-    "Bust of a woman"
+    "编发女子胸像",
+    "Bust of a woman with braids"
   ],
   "cl010174498": [
     "祈祷者小像",
     "Statuette of a worshipper"
   ],
   "cl010174506": [
-    "祈祷者胸像",
-    "Bust of a worshipper"
+    "献给纳伦迪的祈祷者胸像",
+    "Bust of a worshipper dedicated to Narundi"
   ],
   "cl010174509": [
-    "普祖尔·因舒希纳克像残部",
-    "Fragment of a statuette of Puzur-Inshushinak"
+    "背刻献辞的普祖尔·因舒希纳克像残部",
+    "Fragment of a figure of Puzur-Inshushinak with a dedication"
   ],
   "cl010174511": [
     "手持容器的祈祷者坐像",
-    "Seated worshipper with a vessel"
+    "Seated worshipper holding a vessel"
   ],
   "cl010174512": [
-    "人物立像",
-    "Standing figure"
+    "双手相合的簇绒衣立像",
+    "Standing figure with clasped hands"
   ],
   "cl010174513": [
-    "人物立像",
-    "Standing figure"
+    "左手屈于胸前的立像",
+    "Standing figure with the left hand at the chest"
   ],
   "cl010174514": [
-    "手捧祭品的人物",
-    "Figure bringing an animal offering"
+    "怀抱动物祭品的蓄须男子",
+    "Bearded man carrying an animal offering"
   ],
   "cl010174516": [
-    "戴锥形帽的头像",
-    "Head with a conical cap"
+    "戴锥形帽的人物头像",
+    "Head wearing a conical cap"
   ],
   "cl010174580": [
-    "刻铭石碑",
-    "Inscribed stele"
-  ],
-  "cl010174774": [
-    "山羊啃食枝叶纹陶罐",
-    "Painted jar with a browsing ibex"
-  ],
-  "cl010174782": [
-    "条纹带流陶壶",
-    "Striped pottery jar with a spout"
+    "纪念奉献给因舒希纳克神的石碑",
+    "Stele commemorating gifts to the god Inshushinak"
   ],
   "cl010175368": [
-    "圆形印章",
-    "Round stamp seal"
+    "双羊纹圆形印章",
+    "Round stamp seal with two caprids"
   ],
   "cl010175701": [
-    "祈祷者滚印",
-    "Cylinder seal with a worshipper"
+    "祈祷者与持杯女神滚印",
+    "Cylinder seal with a worshipper and a goddess holding a cup"
   ],
   "cl010175962": [
     "公牛纹封泥球",
@@ -1843,10 +1823,6 @@
     "人字纹滑石印章",
     "Steatite stamp seal with chevron motif"
   ],
-  "cl010176471": [
-    "双牛滚印",
-    "Cylinder seal with two bulls"
-  ],
   "cl010176556": [
     "几何纹陶印章",
     "Terracotta stamp seal with geometric patterns"
@@ -1859,33 +1835,13 @@
     "弧腹小铜碟",
     "Small round-bottomed copper dish"
   ],
-  "cl010176836": [
-    "折线纹带刺铜杖头",
-    "Spiked copper mace head"
-  ],
   "cl010176884": [
     "石容器",
     "Stone vessel"
   ],
-  "cl010176907": [
-    "双联容器",
-    "Double vessel"
-  ],
-  "cl010176923": [
-    "野山羊与棕榈叶纹陶罐",
-    "Jar with ibexes and palm fronds"
-  ],
-  "cl010176938": [
-    "彩绘三联陶罐",
-    "Three joined painted pots"
-  ],
   "cl010176939": [
     "展翅鸟纹带流陶壶",
     "Spouted jar with outspread birds"
-  ],
-  "cl010176945": [
-    "几何纹斜流陶壶",
-    "Geometric jar with an angled spout"
   ],
   "cl010176984": [
     "绿泥石垂饰",
@@ -1907,29 +1863,17 @@
     "雪花石膏容器",
     "Alabaster vessel"
   ],
-  "cl010177121": [
-    "人形把手小陶瓶",
-    "Miniature vessel with a figure handle"
-  ],
   "cl010177126": [
-    "编织纹圆筒形容器",
-    "Cylindrical vessel with basketry pattern"
+    "编织纹滑石圆筒器",
+    "Cylindrical steatite vessel with a basketry pattern"
   ],
   "cl010177127": [
-    "菱形纹圆筒形容器",
-    "Cylindrical vessel with lozenges"
+    "菱形与砖纹滑石圆筒器",
+    "Cylindrical steatite vessel with diamonds and brickwork"
   ],
   "cl010177137": [
     "公羊纹石灰岩权杖头",
     "Limestone mace head with ram motif"
-  ],
-  "cl010177138": [
-    "公羊头像",
-    "Ram’s head"
-  ],
-  "cl010177139": [
-    "花叶纹小瓶",
-    "Small bottle with a floral design"
   ],
   "cl010177923": [
     "鸟形雪花石膏容器",
@@ -1943,10 +1887,6 @@
     "雪花石膏容器",
     "Gypsum alabaster vessel"
   ],
-  "cl010178008": [
-    "羊首形雪花石膏杯",
-    "Alabaster vessel in the shape of a ram’s head"
-  ],
   "cl010178632": [
     "封泥球",
     "Clay bulla"
@@ -1958,10 +1898,6 @@
   "cl010178639": [
     "陶记账筹码",
     "Terracotta counting token"
-  ],
-  "cl010178728": [
-    "护身符",
-    "Amulet"
   ],
   "cl010178730": [
     "石垂饰",
@@ -2048,64 +1984,48 @@
     "Terracotta counting token"
   ],
   "cl010179441": [
-    "公牛纹圆形印章",
-    "Circular bull seal"
+    "公牛与印度河文字圆印",
+    "Circular seal with a bull and Indus signs"
   ],
   "cl010179459": [
-    "苏萨出土器物",
-    "Object from Susa"
-  ],
-  "cl010179513": [
-    "扭绞金耳环",
-    "Twisted gold earring"
+    "球形铜杖头",
+    "Copper mace head with a globular body"
   ],
   "cl010179599": [
     "大理石印章",
     "Marble stamp seal"
-  ],
-  "cl010179685": [
-    "蹲猴小像",
-    "Squatting monkey"
-  ],
-  "cl010179697": [
-    "展翅鹰纹印章",
-    "Seal with a spread-winged eagle"
   ],
   "cl010180122": [
     "带印记的泥板",
     "Tablet with a seal impression"
   ],
   "cl010180201": [
-    "带印纹的陶片",
-    "Potsherd with a seal impression"
+    "带动物滚印纹的陶片",
+    "Pottery fragment with a cylinder seal impression"
   ],
   "cl010180333": [
-    "封泥",
-    "Clay sealing"
+    "刻有侍酒官名字的封泥",
+    "Clay sealing naming a cupbearer"
   ],
   "cl010180335": [
-    "封印残片",
-    "Fragment of a sealing"
-  ],
-  "cl010180365": [
-    "单面刃长铜凿",
-    "Long copper chisel with a single bevel"
+    "刻有埃什普姆名号的封泥残片",
+    "Fragment of a sealing naming Eshpum"
   ],
   "cl010180440": [
-    "锤",
-    "Hammer"
+    "带三个铆孔的铜锤头",
+    "Copper hammerhead with three rivet holes"
   ],
   "cl010180448": [
-    "锤",
-    "Hammer"
+    "带翼片的青铜锤头",
+    "Bronze hammerhead with a flange"
   ],
   "cl010180540": [
-    "锤",
-    "Hammer"
+    "带椭圆顶盖的青铜锤头",
+    "Bronze hammerhead with an oval cap"
   ],
   "cl010180691": [
-    "奉献物",
-    "Votive offering"
+    "滑石雕发套残件",
+    "Fragment of a carved steatite wig"
   ],
   "cl010180905": [
     "陶记账筹码",
@@ -2132,12 +2052,12 @@
     "Terracotta counting token"
   ],
   "cl010181579": [
-    "苏萨出土器物",
-    "Object from Susa"
+    "弧刃宽身铜斧",
+    "Broad copper axe with a curved edge"
   ],
   "cl010181580": [
-    "苏萨出土器物",
-    "Object from Susa"
+    "束腰铜斧",
+    "Copper axe with a narrow waist"
   ],
   "cl010181869": [
     "鸟形石灰岩垂饰",
@@ -2164,8 +2084,8 @@
     "Steatite pendant"
   ],
   "cl010181900": [
-    "蝎子纹印章",
-    "Stamp seal with a scorpion"
+    "蝎纹滑石器残片",
+    "Fragment of a steatite vessel with a scorpion"
   ],
   "cl010181983": [
     "粉红石灰岩鸟形垂饰",
@@ -2196,116 +2116,44 @@
     "Faience pendant"
   ],
   "cl010182124": [
-    "柄端饰",
-    "Knob"
-  ],
-  "cl010182125": [
-    "带公羊坠饰的项链",
-    "Necklace with ram pendant"
+    "盘蛇纹贝壳柄端饰",
+    "Shell pommel with a coiled snake"
   ],
   "cl010182134": [
-    "泥板",
-    "Tablet"
-  ],
-  "cl010182140": [
-    "角冠神灵形青铜饰针",
-    "Bronze pin with a horned figure"
-  ],
-  "cl010182141": [
-    "四件套梳妆用具",
-    "Four grooming implements in a conical case"
+    "刻有线形埃兰文字的泥板",
+    "Tablet inscribed in Linear Elamite"
   ],
   "cl010182151": [
-    "建筑纹滑石器残片",
-    "Steatite fragment with architectural designs"
-  ],
-  "cl010182155": [
-    "砖纹容器",
-    "Vessel with a brick pattern"
+    "芦苇建筑纹滑石器残片",
+    "Steatite vessel fragment depicting reed architecture"
   ],
   "cl010182157": [
-    "双圈纹容器",
-    "Vessel with double circles"
-  ],
-  "cl010182158": [
-    "小瓶",
-    "Small bottle"
-  ],
-  "cl010182159": [
-    "小瓶",
-    "Small bottle"
+    "双圈点纹束腰滑石器",
+    "Waisted steatite vessel with dotted concentric circles"
   ],
   "cl010182160": [
-    "小瓶",
-    "Small bottle"
-  ],
-  "cl010182162": [
-    "小瓶",
-    "Small bottle"
+    "点圆纹与人字纹小瓶",
+    "Flask with dotted circles and chevrons"
   ],
   "cl010182169": [
-    "双圈点纹杯",
-    "Cup with double ring-and-dot pattern"
+    "双圈点纹滑石杯",
+    "Steatite cup with a band of dotted double circles"
   ],
   "cl010182174": [
-    "建筑纹滑石器残片",
-    "Steatite fragment with architectural designs"
+    "芦苇建筑纹滑石器残片",
+    "Steatite vessel fragment depicting reed architecture"
   ],
   "cl010182187": [
-    "祈祷者立像残部",
-    "Fragmentary standing worshipper"
+    "双手交握的长衣祈祷者",
+    "Worshipper in a long garment with hands clasped"
   ],
   "cl010182188": [
-    "祈祷者立像残部",
-    "Fragmentary standing worshipper"
+    "身穿层叠毛裙的祈祷者",
+    "Worshipper in a tiered fleece skirt"
   ],
   "cl010182189": [
-    "祈祷者立像残部",
-    "Fragmentary standing worshipper"
-  ],
-  "cl010182949": [
-    "扁身小铜匕首",
-    "Small flat copper dagger"
-  ],
-  "cl010183450": [
-    "平头青铜扁斧",
-    "Flat bronze axe with a straight butt"
-  ],
-  "cl010183509": [
-    "宽刃铜凿",
-    "Copper chisel with a flared edge"
-  ],
-  "cl010183917": [
-    "圈足折腹金属罐",
-    "Carinated metal vessel with a ring foot"
-  ],
-  "cl010184072": [
-    "燕尾柄铜镜",
-    "Copper-alloy mirror with a dovetail handle"
-  ],
-  "cl010184081": [
-    "包金青金石头饰针",
-    "Pin with a gold-clad lapis lazuli head"
-  ],
-  "cl010184082": [
-    "三杆梳妆用具套",
-    "Conical grooming case with three rods"
-  ],
-  "cl010184359": [
-    "赭色雪花石膏碗",
-    "Ochre alabaster bowl"
-  ],
-  "cl010184370": [
-    "抛光雪花石膏碗",
-    "Polished alabaster bowl"
-  ],
-  "cl010184789": [
-    "三角形铜短刃",
-    "Triangular copper blade"
-  ],
-  "cl010184792": [
-    "长身青铜匕首",
-    "Long flat bronze dagger"
+    "赤足祈祷者立像残部",
+    "Fragment of a standing barefoot worshipper"
   ],
   "cl010185140": [
     "陶纺轮",
@@ -2319,145 +2167,41 @@
     "陶纺轮",
     "Terracotta spindle whorl"
   ],
-  "cl010185211": [
-    "底有凸棱的折腹器",
-    "Carinated vessel with a moulded base"
-  ],
-  "cl010185249": [
-    "圆腹圆底铜器",
-    "Copper vessel with a rounded base"
-  ],
-  "cl010185674": [
-    "银托青金石球头长针",
-    "Long pin with a ribbed lapis lazuli head"
-  ],
-  "cl010185675": [
-    "指状宽头青铜饰针",
-    "Bronze pin with a fingered head"
-  ],
-  "cl010186392": [
-    "水鸟与鱼纹小陶罐",
-    "Small jar with waterbirds and fish"
-  ],
-  "cl010186394": [
-    "长腿鸟纹双锥形小瓶",
-    "Biconical vessel with wading birds"
-  ],
-  "cl010186395": [
-    "方形带足陶滤器",
-    "Box-shaped pottery filter"
-  ],
-  "cl010186396": [
-    "三角纹卵形陶罐",
-    "Ovoid jar painted with triangles"
-  ],
-  "cl010186402": [
-    "盒",
-    "Box"
-  ],
   "cl010186403": [
-    "房屋形底座圆筒杯",
-    "Cylindrical cup on a house-shaped stand"
-  ],
-  "cl010186596": [
-    "带孔球头饰针",
-    "Round-headed pin with an eye"
-  ],
-  "cl010186597": [
-    "青金石珠头饰针",
-    "Pin capped with a lapis lazuli bead"
-  ],
-  "cl010186598": [
-    "灰色大理石圆片头饰针",
-    "Pin with a grey marble disc"
-  ],
-  "cl010186605": [
-    "缠铜丝红玉髓饰针",
-    "Pin with a wire-bound carnelian bead"
-  ],
-  "cl010186788": [
-    "八棱杆长针",
-    "Long pin with an octagonal shaft"
-  ],
-  "cl010186835": [
-    "玛瑙、红玉髓与青金石项链",
-    "Necklace of agate, carnelian and lapis lazuli"
-  ],
-  "cl010186875": [
-    "扁茎双尖铜矛头",
-    "Forked copper spearhead with a flattened tang"
-  ],
-  "cl010186918": [
-    "三齿铜饰件",
-    "Three-pronged copper object"
-  ],
-  "cl010186925": [
-    "深叉双尖铜矛头",
-    "Deeply forked copper spearhead"
-  ],
-  "cl010186931": [
-    "小型双尖铜矛头",
-    "Small forked copper spearhead"
-  ],
-  "cl010186933": [
-    "细长双尖铜矛头",
-    "Slender forked copper spearhead"
-  ],
-  "cl010186951": [
-    "渐收式双尖铜矛头",
-    "Tapered forked copper spearhead"
-  ],
-  "cl010187029": [
-    "印度洋贝壳手镯",
-    "Bracelet of Indian Ocean shell"
-  ],
-  "cl010187139": [
-    "六辐车轮形印章",
-    "Wheel-shaped seal with six spokes"
-  ],
-  "cl010187393": [
-    "卷头铜饰针",
-    "Copper pin with a rolled head"
+    "屋形镂空底座滑石杯",
+    "Steatite beaker on an openwork house-shaped base"
   ],
   "cl010187401": [
     "狮纹泥质小饰板残片",
     "Fragment of clay plaque with lion motif"
   ],
-  "cl010187900": [
-    "木车轮用铜轴钉",
-    "Copper axle nails for a wooden wheel"
-  ],
   "cl010187912": [
     "原始埃兰文泥板",
     "Proto-Elamite tablet"
-  ],
-  "cl010188675": [
-    "印度河地区砝码",
-    "Weight from the Indus region"
   ],
   "cl010188711": [
     "圆圈纹雪花石膏块状器",
     "Gypsum alabaster block with circle motif"
   ],
   "cl010188731": [
-    "刻铭圆锥",
-    "Inscribed cone"
+    "刻有两行埃兰文字的泥锥",
+    "Clay cone with two lines of Elamite script"
   ],
   "cl010188732": [
-    "刻铭圆锥",
-    "Inscribed cone"
+    "六行线形埃兰文泥锥残片",
+    "Clay cone fragment with six lines of Linear Elamite"
   ],
   "cl010188733": [
-    "刻铭圆锥",
-    "Inscribed cone"
+    "普祖尔·因舒希纳克时期的刻铭泥锥",
+    "Inscribed clay cone from the reign of Puzur-Inshushinak"
   ],
   "cl010188737": [
     "黑曜石挂饰",
     "Obsidian pendant"
   ],
   "cl010189380": [
-    "奠基钉",
-    "Foundation peg"
+    "普祖尔·因舒希纳克的陶质奠基钉",
+    "Terracotta foundation nail of Puzur-Inshushinak"
   ],
   "cl010189960": [
     "三角纹陶器",
@@ -2502,22 +2246,6 @@
   "cl010191279": [
     "几何纹陶质器物（可能为棋盘）",
     "Terracotta possible gaming board with geometric patterns"
-  ],
-  "cl010191531": [
-    "杏仁形燧石箭头",
-    "Almond-shaped flint arrowhead"
-  ],
-  "cl010191532": [
-    "细长燧石箭头",
-    "Slender flint arrowhead"
-  ],
-  "cl010191533": [
-    "窄身带茎燧石箭头",
-    "Narrow tanged flint arrowhead"
-  ],
-  "cl010191534": [
-    "宽身带茎燧石箭头",
-    "Broad tanged flint arrowhead"
   ],
   "cl010192544": [
     "几何纹容器残片",
@@ -2604,28 +2332,24 @@
     "Chisel"
   ],
   "cl010199069": [
-    "纺锤形长珠",
-    "Spindle-shaped bead"
+    "带浅色纹的红玉髓长珠",
+    "Long carnelian bead with pale streaks"
   ],
   "cl010199099": [
-    "纺锤形长珠",
-    "Spindle-shaped bead"
+    "一端带缺口的红玉髓长珠",
+    "Slender carnelian bead with a chipped end"
   ],
   "cl010199100": [
-    "纺锤形长珠",
-    "Spindle-shaped bead"
+    "短纺锤形红玉髓珠",
+    "Short spindle-shaped carnelian bead"
   ],
   "cl010199101": [
-    "成组纺锤形珠",
-    "Group of spindle-shaped beads"
-  ],
-  "cl010199566": [
-    "梳子",
-    "Comb"
+    "三十二颗纺锤形石珠",
+    "Thirty-two spindle-shaped stone beads"
   ],
   "cl010199703": [
-    "纺锤形长珠",
-    "Spindle-shaped bead"
+    "带深色斑的红玉髓长珠",
+    "Long carnelian bead with a dark marking"
   ],
   "cl010204226": [
     "玛瑙与红玉髓项链",
@@ -2714,5 +2438,9 @@
   "cl010409575": [
     "两片建筑纹容器残片",
     "Two fragments with architectural decoration"
+  ],
+  "cl010479081": [
+    "普祖尔·因舒希纳克像残部",
+    "Fragment of a statuette of Puzur-Inshushinak"
   ]
 }
